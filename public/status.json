@@ -1,24 +1,24 @@
 {
   "schema": "itl.status.v2",
   "job": "status",
-  "generated_at_utc": "2026-12-01T22:20:58+00:00",
-  "generated_at_bne": "2026-12-02T08:20:58+10:00",
+  "generated_at_utc": "2026-12-01T23:19:05+00:00",
+  "generated_at_bne": "2026-12-02T09:19:05+10:00",
   "market_state": {
-    "now_syd": "2026-12-02T09:20:58.063866+11:00",
-    "now_bne": "2026-12-02T08:20:58.063866+10:00",
+    "now_syd": "2026-12-02T10:19:05.794506+11:00",
+    "now_bne": "2026-12-02T09:19:05.794506+10:00",
     "trading_day": true,
-    "phase": "pre_open",
+    "phase": "open",
     "session_date": "2026-12-02",
     "open_syd": "2026-12-02T10:00:00+11:00",
     "close_syd": "2026-12-02T16:00:00+11:00",
-    "minutes_to_close": null,
-    "minutes_since_open": null,
+    "minutes_to_close": 340.9034249,
+    "minutes_since_open": 19.0965751,
     "last_completed_session": "2026-12-01",
-    "next_session": "2026-12-02"
+    "next_session": "2026-12-03"
   },
-  "stale_after_utc": "2026-12-02T22:20:58+00:00",
-  "run_id": "46758718949.1",
-  "updated_by": "watchdog",
+  "stale_after_utc": "2026-12-02T23:19:05+00:00",
+  "run_id": "46768476575.1",
+  "updated_by": "live_check",
   "any_stale": false,
   "jobs": {
     "intraday_scan": {
@@ -34,16 +34,16 @@
       "health": "ok"
     },
     "live_check": {
-      "last_attempt_utc": "2026-12-01T04:01:20+00:00",
+      "last_attempt_utc": "2026-12-01T23:19:05+00:00",
       "last_status": "success",
-      "last_run_id": "46572652950.1",
-      "last_success_utc": "2026-12-01T04:01:20+00:00",
+      "last_run_id": "46768476575.1",
+      "last_success_utc": "2026-12-01T23:19:05+00:00",
       "detail": null,
       "expected_every": "trading_day@10:20,12:30,15:00 Sydney",
       "stale": false,
-      "stale_after_utc": "2026-12-02T11:15:00+11:00",
+      "stale_after_utc": "2026-12-03T11:15:00+11:00",
       "health": "ok",
-      "last_session": "2026-12-01"
+      "last_session": "2026-12-02"
     },
     "metrics": {
       "last_attempt_utc": "2026-12-01T06:22:37+00:00",
