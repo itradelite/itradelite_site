@@ -1,24 +1,24 @@
 {
   "schema": "itl.status.v2",
   "job": "status",
-  "generated_at_utc": "2026-12-04T04:59:02+00:00",
-  "generated_at_bne": "2026-12-04T14:59:02+10:00",
+  "generated_at_utc": "2026-12-04T06:21:54+00:00",
+  "generated_at_bne": "2026-12-04T16:21:54+10:00",
   "market_state": {
-    "now_syd": "2026-12-04T15:59:02.644343+11:00",
-    "now_bne": "2026-12-04T14:59:02.644343+10:00",
+    "now_syd": "2026-12-04T17:21:54.016891+11:00",
+    "now_bne": "2026-12-04T16:21:54.016891+10:00",
     "trading_day": true,
-    "phase": "open",
+    "phase": "post_close",
     "session_date": "2026-12-04",
     "open_syd": "2026-12-04T10:00:00+11:00",
     "close_syd": "2026-12-04T16:00:00+11:00",
-    "minutes_to_close": 0.9559276166666667,
-    "minutes_since_open": 359.04407238333334,
-    "last_completed_session": "2026-12-03",
+    "minutes_to_close": null,
+    "minutes_since_open": null,
+    "last_completed_session": "2026-12-04",
     "next_session": "2026-12-07"
   },
-  "stale_after_utc": "2026-12-05T04:59:02+00:00",
-  "run_id": "47270400860.1",
-  "updated_by": "live_check",
+  "stale_after_utc": "2026-12-05T06:21:54+00:00",
+  "run_id": "47279953494.1",
+  "updated_by": "night_scan",
   "any_stale": false,
   "jobs": {
     "intraday_scan": {
@@ -58,15 +58,15 @@
       "health": "ok"
     },
     "night_scan": {
-      "last_attempt_utc": "2026-12-03T06:21:33+00:00",
+      "last_attempt_utc": "2026-12-04T06:21:54+00:00",
       "last_status": "success",
-      "last_run_id": "47048697270.1",
-      "last_success_utc": "2026-12-03T06:21:33+00:00",
-      "last_session": "2026-12-03",
+      "last_run_id": "47279953494.1",
+      "last_success_utc": "2026-12-04T06:21:54+00:00",
+      "last_session": "2026-12-04",
       "detail": "ok",
       "expected_every": "trading_day@16:30 Sydney (retry 18:30); must land by close+3h30",
       "stale": false,
-      "stale_after_utc": "2026-12-04T19:30:00+11:00",
+      "stale_after_utc": "2026-12-07T19:30:00+11:00",
       "health": "ok"
     },
     "preclose_scan": {
