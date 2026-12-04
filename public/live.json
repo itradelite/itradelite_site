@@ -1,23 +1,23 @@
 {
   "schema": "itl.live.v2",
   "job": "live_check",
-  "generated_at_utc": "2026-12-04T04:01:09+00:00",
-  "generated_at_bne": "2026-12-04T14:01:09+10:00",
+  "generated_at_utc": "2026-12-04T04:58:46+00:00",
+  "generated_at_bne": "2026-12-04T14:58:46+10:00",
   "market_state": {
-    "now_syd": "2026-12-04T15:01:09.111700+11:00",
-    "now_bne": "2026-12-04T14:01:09.111700+10:00",
+    "now_syd": "2026-12-04T15:58:46.440383+11:00",
+    "now_bne": "2026-12-04T14:58:46.440383+10:00",
     "trading_day": true,
     "phase": "open",
     "session_date": "2026-12-04",
     "open_syd": "2026-12-04T10:00:00+11:00",
     "close_syd": "2026-12-04T16:00:00+11:00",
-    "minutes_to_close": 58.84813833333333,
-    "minutes_since_open": 301.15186166666666,
+    "minutes_to_close": 1.2259936166666667,
+    "minutes_since_open": 358.77400638333336,
     "last_completed_session": "2026-12-03",
     "next_session": "2026-12-07"
   },
   "stale_after_utc": "2026-12-07T00:15:00+00:00",
-  "run_id": "47263350169.1",
+  "run_id": "47270400860.1",
   "target_session": "2026-12-04",
   "phase": "open",
   "session_closed": false,
@@ -49,8 +49,8 @@
       "stop": 57.42,
       "original_score": 72.0,
       "price_decimals": 2,
-      "live_price": 60.96,
-      "live_time_utc": "2026-12-04T03:45:00+00:00",
+      "live_price": 61.12,
+      "live_time_utc": "2026-12-04T04:45:00+00:00",
       "live_bar_is_complete": true,
       "day_open": 59.97,
       "day_high": 62.87,
@@ -96,7 +96,7 @@
       "verdict": "HOLD",
       "reasons": [
         "Order (trigger 59.79 / limit 60.42) filled at ~59.97 (simulator rule).",
-        "Peak since fill 62.87; trail not active yet; hard stop 57.42. Live 60.96.",
+        "Peak since fill 62.87; trail not active yet; hard stop 57.42. Live 61.12.",
         "Other tracked exit policies: trail_2atr HOLD (trail 57.87), exit by 2027-01-06; trail_1pct EXIT (trail 62.24), exit by 2027-01-06."
       ]
     }
