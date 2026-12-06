@@ -1,10 +1,10 @@
 {
  "schema": "itl.strategy_decay.v2",
- "generated_at_utc": "2026-11-29T03:27:51Z",
+ "generated_at_utc": "2026-12-06T03:42:42Z",
  "as_of": {
-  "data_asof": "2026-11-27",
+  "data_asof": "2026-12-04",
   "first_valid_for": "2026-02-06",
-  "last_valid_for": "2026-11-30",
+  "last_valid_for": "2026-12-07",
   "signal_timing_source": "git_history+file_date_rule_for_files_without_history"
  },
  "policy": {
@@ -1657,8 +1657,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.6137780938271138,
-      0.3841882611889561
+      -0.5867945777869363,
+      0.435916108165659
      ],
      "outside_band": null,
      "position": null
@@ -1669,8 +1669,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.582842162590579,
-      0.4055359817626203
+      -0.6178663829152247,
+      0.3434373577238313
      ],
      "outside_band": null,
      "position": null
@@ -1681,8 +1681,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.5269615111710957,
-      0.4065627552409545
+      -0.6217043272144706,
+      0.34276461223218274
      ],
      "outside_band": null,
      "position": null
@@ -1693,8 +1693,8 @@
      "real_win_rate": 0.5454545454545454,
      "real_mean_r": 0.41030123470774205,
      "band_mean_r": [
-      -0.6138302880175003,
-      0.3717255188903714
+      -0.5110616482450321,
+      0.32964699196591746
      ],
      "outside_band": true,
      "position": "above"
@@ -1705,8 +1705,8 @@
      "real_win_rate": 0.5333333333333333,
      "real_mean_r": 0.27184346217930205,
      "band_mean_r": [
-      -0.5941052742962167,
-      0.31776270321657096
+      -0.5418490022081816,
+      0.2904795465964313
      ],
      "outside_band": false,
      "position": "inside"
@@ -1717,8 +1717,8 @@
      "real_win_rate": 0.4444444444444444,
      "real_mean_r": 0.01906894392441659,
      "band_mean_r": [
-      -0.6384027355268491,
-      0.24313166085005583
+      -0.6465856657477158,
+      0.18313006618589853
      ],
      "outside_band": false,
      "position": "inside"
@@ -1729,8 +1729,8 @@
      "real_win_rate": 0.38095238095238093,
      "real_mean_r": -0.11913199307025779,
      "band_mean_r": [
-      -0.6629135795549718,
-      0.14373427430446495
+      -0.6467370421785024,
+      0.1643929054095644
      ],
      "outside_band": false,
      "position": "inside"
@@ -1741,7 +1741,7 @@
      "real_win_rate": 0.36363636363636365,
      "real_mean_r": -0.16086503954349166,
      "band_mean_r": [
-      -0.6250060871146624,
+      -0.6290781678430509,
       0.0559070502680132
      ],
      "outside_band": false,
@@ -1753,8 +1753,8 @@
      "real_win_rate": 0.36363636363636365,
      "real_mean_r": -0.16086503954349166,
      "band_mean_r": [
-      -0.6288640882201874,
-      0.039924649668455395
+      -0.6409101115058108,
+      0.020366142769135436
      ],
      "outside_band": false,
      "position": "inside"
@@ -1765,8 +1765,8 @@
      "real_win_rate": 0.36363636363636365,
      "real_mean_r": -0.16086503954349166,
      "band_mean_r": [
-      -0.6317115589437746,
-      0.030847694225747433
+      -0.6276229365379358,
+      0.06135962545458825
      ],
      "outside_band": false,
      "position": "inside"
@@ -1777,8 +1777,8 @@
      "real_win_rate": 0.36363636363636365,
      "real_mean_r": -0.16086503954349166,
      "band_mean_r": [
-      -0.5708292005895671,
-      0.08939974220074846
+      -0.5704964025571448,
+      0.07238807805690808
      ],
      "outside_band": false,
      "position": "inside"
@@ -1789,8 +1789,8 @@
      "real_win_rate": 0.36363636363636365,
      "real_mean_r": -0.16086503954349166,
      "band_mean_r": [
-      -0.5581006328218111,
-      0.2186537563011309
+      -0.5349771062270976,
+      0.24627363010340275
      ],
      "outside_band": false,
      "position": "inside"
@@ -1801,8 +1801,8 @@
      "real_win_rate": 0.36363636363636365,
      "real_mean_r": -0.16086503954349166,
      "band_mean_r": [
-      -0.5710493340023967,
-      0.18387168390972652
+      -0.5331856081549438,
+      0.23759341300036757
      ],
      "outside_band": false,
      "position": "inside"
@@ -1813,8 +1813,8 @@
      "real_win_rate": 0.4166666666666667,
      "real_mean_r": -0.013716438370633263,
      "band_mean_r": [
-      -0.5742516249747608,
-      0.21036761400284987
+      -0.4919555596690094,
+      0.25380481308392294
      ],
      "outside_band": false,
      "position": "inside"
@@ -1825,8 +1825,8 @@
      "real_win_rate": 0.3793103448275862,
      "real_mean_r": -0.15315834757929075,
      "band_mean_r": [
-      -0.542620741180015,
-      0.2278211142837273
+      -0.5111668179907282,
+      0.21793302759200311
      ],
      "outside_band": false,
      "position": "inside"
@@ -1837,8 +1837,8 @@
      "real_win_rate": 0.3870967741935484,
      "real_mean_r": -0.15187086590918192,
      "band_mean_r": [
-      -0.5538338785977779,
-      0.23253538361629394
+      -0.550823648199375,
+      0.20889937249805837
      ],
      "outside_band": false,
      "position": "inside"
@@ -1849,8 +1849,8 @@
      "real_win_rate": 0.3793103448275862,
      "real_mean_r": -0.1850640585117068,
      "band_mean_r": [
-      -0.5744437827262593,
-      0.22382552519456614
+      -0.5370192902386187,
+      0.2071340503299798
      ],
      "outside_band": false,
      "position": "inside"
@@ -1861,8 +1861,8 @@
      "real_win_rate": 0.34615384615384615,
      "real_mean_r": -0.34255299556480295,
      "band_mean_r": [
-      -0.5516679051062858,
-      0.2534407774998108
+      -0.5364103241895292,
+      0.2213879133590658
      ],
      "outside_band": false,
      "position": "inside"
@@ -1873,8 +1873,8 @@
      "real_win_rate": 0.3181818181818182,
      "real_mean_r": -0.45127748187638067,
      "band_mean_r": [
-      -0.5516679051062858,
-      0.23368552554301494
+      -0.5516234300387602,
+      0.24296149754336582
      ],
      "outside_band": false,
      "position": "inside"
@@ -1885,8 +1885,8 @@
      "real_win_rate": 0.2777777777777778,
      "real_mean_r": -0.5273579417880412,
      "band_mean_r": [
-      -0.568331768073128,
-      0.24254586522295374
+      -0.5706612632686087,
+      0.2375526976029016
      ],
      "outside_band": false,
      "position": "inside"
@@ -1897,8 +1897,8 @@
      "real_win_rate": 0.3333333333333333,
      "real_mean_r": -0.3838688006756473,
      "band_mean_r": [
-      -0.5528230412028184,
-      0.36075447981239606
+      -0.5398105045744795,
+      0.3281733744879383
      ],
      "outside_band": false,
      "position": "inside"
@@ -1909,8 +1909,8 @@
      "real_win_rate": 0.4166666666666667,
      "real_mean_r": -0.2427515970849831,
      "band_mean_r": [
-      -0.4614175723387304,
-      0.4279474054933174
+      -0.4691208606011116,
+      0.4256421207653151
      ],
      "outside_band": false,
      "position": "inside"
@@ -1921,8 +1921,8 @@
      "real_win_rate": 0.45454545454545453,
      "real_mean_r": -0.17052364995803587,
      "band_mean_r": [
-      -0.4330116101611039,
-      0.5277604150474263
+      -0.426962844516048,
+      0.46102586917348387
      ],
      "outside_band": false,
      "position": "inside"
@@ -1933,8 +1933,8 @@
      "real_win_rate": 0.45454545454545453,
      "real_mean_r": -0.17052364995803587,
      "band_mean_r": [
-      -0.448086311049407,
-      0.5841650714121818
+      -0.4262227732235169,
+      0.5727330256483328
      ],
      "outside_band": false,
      "position": "inside"
@@ -1945,8 +1945,8 @@
      "real_win_rate": 0.45454545454545453,
      "real_mean_r": -0.17052364995803587,
      "band_mean_r": [
-      -0.3765784332824923,
-      0.5771568315986261
+      -0.37635261801400943,
+      0.5968766243099143
      ],
      "outside_band": false,
      "position": "inside"
@@ -1957,8 +1957,8 @@
      "real_win_rate": 0.45454545454545453,
      "real_mean_r": -0.17052364995803587,
      "band_mean_r": [
-      -0.38888617643900847,
-      0.559586261700427
+      -0.4277687841495239,
+      0.595646427522707
      ],
      "outside_band": false,
      "position": "inside"
@@ -1969,8 +1969,8 @@
      "real_win_rate": 0.45454545454545453,
      "real_mean_r": -0.17052364995803587,
      "band_mean_r": [
-      -0.5679546152034716,
-      0.3430177920234284
+      -0.6375045708643888,
+      0.36540695307783255
      ],
      "outside_band": false,
      "position": "inside"
@@ -1981,8 +1981,8 @@
      "real_win_rate": 0.45454545454545453,
      "real_mean_r": -0.17052364995803587,
      "band_mean_r": [
-      -0.6344550896904227,
-      0.28611674750806104
+      -0.679110942244294,
+      0.3564659765297594
      ],
      "outside_band": false,
      "position": "inside"
@@ -1993,8 +1993,8 @@
      "real_win_rate": 0.3333333333333333,
      "real_mean_r": -0.5650662776222236,
      "band_mean_r": [
-      -0.6376628686311938,
-      0.25085569062581503
+      -0.6868119452347162,
+      0.26960067693640594
      ],
      "outside_band": false,
      "position": "inside"
@@ -2005,8 +2005,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.5470024885106177,
-      0.253233610375739
+      -0.5771345805203756,
+      0.22194113642494334
      ],
      "outside_band": null,
      "position": null
@@ -2017,8 +2017,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.6855579911057701,
-      0.24497769893780041
+      -0.6344487505885006,
+      0.20186277855461082
      ],
      "outside_band": null,
      "position": null
@@ -2029,8 +2029,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.6470316507160286,
-      0.25939500100164053
+      -0.6244693948533293,
+      0.252362041106233
      ],
      "outside_band": null,
      "position": null
@@ -2041,8 +2041,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.6355473824100626,
-      0.306365344076119
+      -0.6322192745340335,
+      0.250319746487266
      ],
      "outside_band": null,
      "position": null
@@ -2053,8 +2053,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.5617325512407699,
-      0.3077574362628718
+      -0.5331458328604313,
+      0.2621846664694262
      ],
      "outside_band": null,
      "position": null
@@ -2065,8 +2065,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.52352123580164,
-      0.40140600092205514
+      -0.4132839126360487,
+      0.3235904317266008
      ],
      "outside_band": null,
      "position": null
@@ -2077,8 +2077,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.34096400780296926,
-      0.48816375618196983
+      -0.34489773447323474,
+      0.47324603374742874
      ],
      "outside_band": null,
      "position": null
@@ -2089,8 +2089,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.3023877645714733,
-      0.5408612724842048
+      -0.3010870336277711,
+      0.5360201041367993
      ],
      "outside_band": null,
      "position": null
@@ -2101,8 +2101,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.3350691884513156,
-      0.5442672140634653
+      -0.31140750219814484,
+      0.5240278521474826
      ],
      "outside_band": null,
      "position": null
@@ -2113,8 +2113,8 @@
      "real_win_rate": 0.45454545454545453,
      "real_mean_r": -0.08026385108310767,
      "band_mean_r": [
-      -0.3459975604736619,
-      0.5090040431281272
+      -0.34656980573761753,
+      0.4554220644652206
      ],
      "outside_band": false,
      "position": "inside"
@@ -2125,8 +2125,8 @@
      "real_win_rate": 0.3333333333333333,
      "real_mean_r": -0.2551928683909758,
      "band_mean_r": [
-      -0.3147452081147318,
-      0.5252317198865606
+      -0.3325463231885079,
+      0.5050364536411556
      ],
      "outside_band": false,
      "position": "inside"
@@ -2137,7 +2137,7 @@
      "real_win_rate": 0.3888888888888889,
      "real_mean_r": -0.15027736387237764,
      "band_mean_r": [
-      -0.2785619867191625,
+      -0.3311358000043224,
       0.4797228426754599
      ],
      "outside_band": false,
@@ -2149,8 +2149,8 @@
      "real_win_rate": 0.3333333333333333,
      "real_mean_r": -0.28074349134485815,
      "band_mean_r": [
-      -0.33370005873814534,
-      0.42437083937799586
+      -0.32057668994439537,
+      0.42355592596157365
      ],
      "outside_band": false,
      "position": "inside"
@@ -2161,8 +2161,8 @@
      "real_win_rate": 0.2692307692307692,
      "real_mean_r": -0.31643301605110447,
      "band_mean_r": [
-      -0.3463785562406929,
-      0.34695428163451325
+      -0.35260325183507807,
+      0.3032550530635521
      ],
      "outside_band": false,
      "position": "inside"
@@ -2173,8 +2173,8 @@
      "real_win_rate": 0.2413793103448276,
      "real_mean_r": -0.3605948968044737,
      "band_mean_r": [
-      -0.3808121739392123,
-      0.26137926594355226
+      -0.3908931819846885,
+      0.2570422515721509
      ],
      "outside_band": false,
      "position": "inside"
@@ -2185,8 +2185,8 @@
      "real_win_rate": 0.25806451612903225,
      "real_mean_r": -0.3189641212359109,
      "band_mean_r": [
-      -0.36305643811195204,
-      0.23476799494110398
+      -0.36762245360648094,
+      0.24651572501383376
      ],
      "outside_band": false,
      "position": "inside"
@@ -2197,8 +2197,8 @@
      "real_win_rate": 0.25806451612903225,
      "real_mean_r": -0.3189641212359109,
      "band_mean_r": [
-      -0.36039497572169243,
-      0.222346403433812
+      -0.3467079708839386,
+      0.2319536745382341
      ],
      "outside_band": false,
      "position": "inside"
@@ -2209,8 +2209,8 @@
      "real_win_rate": 0.25806451612903225,
      "real_mean_r": -0.3189641212359109,
      "band_mean_r": [
-      -0.3579336725882726,
-      0.2155122099427846
+      -0.3675624032203669,
+      0.22293441248426119
      ],
      "outside_band": false,
      "position": "inside"
@@ -2221,8 +2221,8 @@
      "real_win_rate": 0.25806451612903225,
      "real_mean_r": -0.3189641212359109,
      "band_mean_r": [
-      -0.35019429915678435,
-      0.1827503934604765
+      -0.37312814558778096,
+      0.2357470153414282
      ],
      "outside_band": false,
      "position": "inside"
@@ -2233,8 +2233,8 @@
      "real_win_rate": 0.25806451612903225,
      "real_mean_r": -0.3189641212359109,
      "band_mean_r": [
-      -0.34512682395294675,
-      0.19819783094617385
+      -0.37054684957412887,
+      0.2352977950462275
      ],
      "outside_band": false,
      "position": "inside"
@@ -2245,8 +2245,8 @@
      "real_win_rate": 0.25806451612903225,
      "real_mean_r": -0.3189641212359109,
      "band_mean_r": [
-      -0.34994990237561796,
-      0.18846385217215234
+      -0.37902892925330306,
+      0.1991613202639409
      ],
      "outside_band": false,
      "position": "inside"
@@ -2257,8 +2257,8 @@
      "real_win_rate": 0.23333333333333334,
      "real_mean_r": -0.36747338652564043,
      "band_mean_r": [
-      -0.40813625264214926,
-      0.06913493506849858
+      -0.4272904851462064,
+      0.11978780075189828
      ],
      "outside_band": false,
      "position": "inside"
@@ -2269,8 +2269,8 @@
      "real_win_rate": 0.2222222222222222,
      "real_mean_r": -0.3774127659332874,
      "band_mean_r": [
-      -0.4547842533875893,
-      0.00038532829965678094
+      -0.4782915196278584,
+      0.05366357539019217
      ],
      "outside_band": false,
      "position": "inside"
@@ -2281,8 +2281,8 @@
      "real_win_rate": 0.3076923076923077,
      "real_mean_r": -0.257946182780111,
      "band_mean_r": [
-      -0.4824154965179422,
-      0.01432646538528149
+      -0.49371591788002117,
+      0.04375612743456882
      ],
      "outside_band": false,
      "position": "inside"
@@ -2293,8 +2293,8 @@
      "real_win_rate": 0.25,
      "real_mean_r": -0.2963747028967028,
      "band_mean_r": [
-      -0.483228795935815,
-      0.03413309852483596
+      -0.5089297088256789,
+      0.06942268762336891
      ],
      "outside_band": false,
      "position": "inside"
@@ -2302,7 +2302,7 @@
    ],
    "verdict": {
     "verdict": "no edge ever distinguishable from noise",
-    "reason": "1/42 scored windows (2%) were ABOVE the random-entry noise band (edge needs >= 15% and whole-sample p < 0.05). CUSUM change-point test p=0.2085. Whole-sample mean R vs random-entry replicates: one-sided p=0.746. Rolling windows overlap, so these fractions are descriptive, not independent tests.",
+    "reason": "1/42 scored windows (2%) were ABOVE the random-entry noise band (edge needs >= 15% and whole-sample p < 0.05). CUSUM change-point test p=0.2085. Whole-sample mean R vs random-entry replicates: one-sided p=0.761. Rolling windows overlap, so these fractions are descriptive, not independent tests.",
     "changepoint": {
      "changepoint_index": 13,
      "statistic": 7.587095343984786,
@@ -2322,11 +2322,11 @@
      "fraction_below_band": 0.0
     },
     "edge_threshold_fraction_above": 0.15,
-    "edge_p": 0.746268656716418,
+    "edge_p": 0.7611940298507462,
     "replicate_mean_r_p5_p50_p95": [
-     -0.3095807065181307,
-     -0.1338216479324038,
-     0.06627674248842176
+     -0.30863328316353905,
+     -0.1157182768407443,
+     0.07664308609262144
     ]
    },
    "hypotheses": [],
@@ -3413,7 +3413,7 @@
      "changepoint_date": "2026-02-24",
      "axjo_volatility_context": {
       "annualized_vol_before": 0.16672222252351365,
-      "annualized_vol_after": 0.16662175433317594,
+      "annualized_vol_after": 0.16662175433317597,
       "axjo_return_before_window": 0.009025252621229995,
       "axjo_return_after_window": -0.07125671147931534
      },
@@ -3454,12 +3454,12 @@
   },
   "MEAN_REVERSION": {
    "archetype": "MEAN_REVERSION",
-   "n_trades": 124,
+   "n_trades": 128,
    "stats": {
-    "n": 124,
-    "mean_r": -0.041973152831351286,
-    "winrate": 0.3629032258064516,
-    "mean_r_gross": 0.0071778999831164205
+    "n": 128,
+    "mean_r": -0.015057525735793142,
+    "winrate": 0.3671875,
+    "mean_r_gross": 0.03415739584997748
    },
    "trades": [
     {
@@ -4701,6 +4701,46 @@
      "ret": 0.002735945702191773,
      "r_gross": 0.05898156051022112,
      "exit_reason": "time"
+    },
+    {
+     "date": "2026-11-23",
+     "symbol": "AMP.AX",
+     "r_5d": 0.8847600683782034,
+     "ret_5d": 0.046800910080714936,
+     "r": 0.8847600683782034,
+     "ret": 0.046800910080714936,
+     "r_gross": 0.9999990463256816,
+     "exit_reason": "time"
+    },
+    {
+     "date": "2026-11-23",
+     "symbol": "PME.AX",
+     "r_5d": 2.4609950428482605,
+     "ret_5d": 0.1306734867860188,
+     "r": 2.4609950428482605,
+     "ret": 0.1306734867860188,
+     "r_gross": 2.4820880245649994,
+     "exit_reason": "time"
+    },
+    {
+     "date": "2026-11-27",
+     "symbol": "RHC.AX",
+     "r_5d": -0.034625608586473816,
+     "ret_5d": -0.001039174217383165,
+     "r": -0.034625608586473816,
+     "ret": -0.001039174217383165,
+     "r_gross": 0.0,
+     "exit_reason": "stop_at_fill"
+    },
+    {
+     "date": "2026-11-30",
+     "symbol": "RHC.AX",
+     "r_5d": -0.033821845733953505,
+     "ret_5d": -0.001039427175695479,
+     "r": -0.033821845733953505,
+     "ret": -0.001039427175695479,
+     "r_gross": 0.0,
+     "exit_reason": "stop_at_fill"
     }
    ],
    "equity_curve": {
@@ -5068,6 +5108,18 @@
      {
       "date": "2026-11-20",
       "equity": 0.9479532904891241
+     },
+     {
+      "date": "2026-11-23",
+      "equity": 0.9814108416013888
+     },
+     {
+      "date": "2026-11-27",
+      "equity": 0.9810645855155241
+     },
+     {
+      "date": "2026-11-30",
+      "equity": 0.9807263670581846
      }
     ],
     "benchmark": [
@@ -5434,6 +5486,18 @@
      {
       "date": "2026-11-20",
       "equity": 0.988917001397029
+     },
+     {
+      "date": "2026-11-23",
+      "equity": 0.9858362905330599
+     },
+     {
+      "date": "2026-11-27",
+      "equity": 1.0167719865575746
+     },
+     {
+      "date": "2026-11-30",
+      "equity": 1.0269127618327571
      }
     ],
     "method": "1 + 0.01 x cumulative net R"
@@ -5774,17 +5838,29 @@
      "n": 29,
      "win_rate": 0.3103448275862069,
      "mean_r": 0.02647835938456736
+    },
+    {
+     "date": "2026-11-24",
+     "n": 28,
+     "win_rate": 0.39285714285714285,
+     "mean_r": 0.19505796362616998
+    },
+    {
+     "date": "2026-11-29",
+     "n": 25,
+     "win_rate": 0.4,
+     "mean_r": 0.27774462623037366
     }
    ],
    "changepoint": {
-    "changepoint_index": 31,
-    "changepoint_date": "2026-04-30",
-    "statistic": 7.060604279091007,
-    "p_value": 0.7805,
+    "changepoint_index": 71,
+    "changepoint_date": "2026-07-02",
+    "statistic": 8.456120711748033,
+    "p_value": 0.5825,
     "significant": false,
-    "mean_before": 0.17867073089024268,
-    "mean_after": -0.11871885151712301,
-    "n": 124
+    "mean_before": -0.13250364673229365,
+    "mean_after": 0.13594462983113612,
+    "n": 128
    },
    "noise_band": [
     {
@@ -5793,8 +5869,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.8143041665456452,
-      0.21561796389647134
+      -0.8151247566327497,
+      0.11492118159464017
      ],
      "outside_band": null,
      "position": null
@@ -5805,8 +5881,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.8830662975266722,
-      0.27915946763577537
+      -0.8341983019561301,
+      0.16229920359834327
      ],
      "outside_band": null,
      "position": null
@@ -5817,8 +5893,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.96548710381171,
-      0.4914052522926719
+      -0.8694720592142773,
+      0.2509696010059854
      ],
      "outside_band": null,
      "position": null
@@ -5829,8 +5905,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -1.0559468051967877,
-      0.3669536944659487
+      -0.9789379165710012,
+      0.2485596235624812
      ],
      "outside_band": null,
      "position": null
@@ -5841,8 +5917,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -1.0316609650937367,
-      0.30616420907106306
+      -0.9482003073812303,
+      0.32296287763801723
      ],
      "outside_band": null,
      "position": null
@@ -5853,8 +5929,8 @@
      "real_win_rate": 0.2222222222222222,
      "real_mean_r": -0.27470062480012253,
      "band_mean_r": [
-      -1.0465157984960443,
-      0.27573923378468634
+      -0.9746311718632366,
+      0.25480106666656177
      ],
      "outside_band": false,
      "position": "inside"
@@ -5865,8 +5941,8 @@
      "real_win_rate": 0.15384615384615385,
      "real_mean_r": -0.4005254380822127,
      "band_mean_r": [
-      -1.0686424468020814,
-      0.09253481145410034
+      -0.9833502809819604,
+      0.1443960138246621
      ],
      "outside_band": false,
      "position": "inside"
@@ -5877,8 +5953,8 @@
      "real_win_rate": 0.23529411764705882,
      "real_mean_r": -0.1466775957335398,
      "band_mean_r": [
-      -0.9866562568881864,
-      0.03419248896661721
+      -0.9493858534812497,
+      0.13163970026613014
      ],
      "outside_band": false,
      "position": "inside"
@@ -5889,8 +5965,8 @@
      "real_win_rate": 0.21052631578947367,
      "real_mean_r": -0.22885028400511778,
      "band_mean_r": [
-      -0.8571798566241942,
-      0.3688608625399046
+      -0.8810172369314583,
+      0.506466075909429
      ],
      "outside_band": false,
      "position": "inside"
@@ -5901,8 +5977,8 @@
      "real_win_rate": 0.2727272727272727,
      "real_mean_r": -0.005036081748657934,
      "band_mean_r": [
-      -0.7789514312554847,
-      0.6333098323834508
+      -0.7310258028176078,
+      0.7307577458529173
      ],
      "outside_band": false,
      "position": "inside"
@@ -5913,8 +5989,8 @@
      "real_win_rate": 0.2727272727272727,
      "real_mean_r": -0.005036081748657934,
      "band_mean_r": [
-      -0.7573747641316083,
-      0.7161761497984006
+      -0.7136022184268288,
+      0.7277480021583019
      ],
      "outside_band": false,
      "position": "inside"
@@ -5925,8 +6001,8 @@
      "real_win_rate": 0.2608695652173913,
      "real_mean_r": -0.0194551729115097,
      "band_mean_r": [
-      -0.7682649453303649,
-      0.531248699016989
+      -0.6492960502662235,
+      0.685759318609681
      ],
      "outside_band": false,
      "position": "inside"
@@ -5937,8 +6013,8 @@
      "real_win_rate": 0.2608695652173913,
      "real_mean_r": -0.0194551729115097,
      "band_mean_r": [
-      -0.7382285235913207,
-      0.4798913738594771
+      -0.692453221112973,
+      0.5940324859163839
      ],
      "outside_band": false,
      "position": "inside"
@@ -5949,8 +6025,8 @@
      "real_win_rate": 0.3333333333333333,
      "real_mean_r": 0.041656054827792444,
      "band_mean_r": [
-      -0.7482081617561482,
-      0.4045643908240212
+      -0.6598829709865155,
+      0.5536022586964409
      ],
      "outside_band": false,
      "position": "inside"
@@ -5961,8 +6037,8 @@
      "real_win_rate": 0.4,
      "real_mean_r": 0.1276728015466492,
      "band_mean_r": [
-      -0.7465959653319406,
-      0.34589258696000147
+      -0.6987561337654137,
+      0.5370889380611914
      ],
      "outside_band": false,
      "position": "inside"
@@ -5973,8 +6049,8 @@
      "real_win_rate": 0.45161290322580644,
      "real_mean_r": 0.1857812595957313,
      "band_mean_r": [
-      -0.7490401100528171,
-      0.3972621306477111
+      -0.7218527109459515,
+      0.4805976221139218
      ],
      "outside_band": false,
      "position": "inside"
@@ -5985,8 +6061,8 @@
      "real_win_rate": 0.40540540540540543,
      "real_mean_r": 0.0242720180918738,
      "band_mean_r": [
-      -0.7136545396873945,
-      0.345925175396167
+      -0.6768710464411842,
+      0.37535135310083073
      ],
      "outside_band": false,
      "position": "inside"
@@ -5997,8 +6073,8 @@
      "real_win_rate": 0.42857142857142855,
      "real_mean_r": 0.06648622924571392,
      "band_mean_r": [
-      -0.6857491753378833,
-      0.28839081998350247
+      -0.605906487625578,
+      0.42475031603928365
      ],
      "outside_band": false,
      "position": "inside"
@@ -6009,8 +6085,8 @@
      "real_win_rate": 0.4722222222222222,
      "real_mean_r": 0.13875953892792084,
      "band_mean_r": [
-      -0.5722360695369949,
-      0.4017434242598405
+      -0.5688872816787973,
+      0.4252749383201975
      ],
      "outside_band": false,
      "position": "inside"
@@ -6021,8 +6097,8 @@
      "real_win_rate": 0.4634146341463415,
      "real_mean_r": 0.12984534675840168,
      "band_mean_r": [
-      -0.5164557154678532,
-      0.32152446542243823
+      -0.49921469210175495,
+      0.43214981223796906
      ],
      "outside_band": false,
      "position": "inside"
@@ -6033,8 +6109,8 @@
      "real_win_rate": 0.46153846153846156,
      "real_mean_r": 0.13842530037386047,
      "band_mean_r": [
-      -0.5096715129837533,
-      0.4220930626478688
+      -0.4848930303108662,
+      0.5068855261560716
      ],
      "outside_band": false,
      "position": "inside"
@@ -6045,8 +6121,8 @@
      "real_win_rate": 0.5135135135135135,
      "real_mean_r": 0.21729394996023677,
      "band_mean_r": [
-      -0.4018088421703,
-      0.4506296811820775
+      -0.45119822442239244,
+      0.48594188306922836
      ],
      "outside_band": false,
      "position": "inside"
@@ -6057,8 +6133,8 @@
      "real_win_rate": 0.5142857142857142,
      "real_mean_r": 0.16092318920742643,
      "band_mean_r": [
-      -0.42568182289344264,
-      0.3943315558499941
+      -0.4707049460207183,
+      0.5094918043696511
      ],
      "outside_band": false,
      "position": "inside"
@@ -6069,8 +6145,8 @@
      "real_win_rate": 0.5,
      "real_mean_r": 0.1458139719941215,
      "band_mean_r": [
-      -0.48022100878613416,
-      0.2600834065826703
+      -0.5002630224525152,
+      0.4356093491559181
      ],
      "outside_band": false,
      "position": "inside"
@@ -6081,8 +6157,8 @@
      "real_win_rate": 0.4444444444444444,
      "real_mean_r": -0.04820562255760313,
      "band_mean_r": [
-      -0.5601607999207646,
-      0.18836688924806283
+      -0.5087614971798468,
+      0.25421790491076784
      ],
      "outside_band": false,
      "position": "inside"
@@ -6093,8 +6169,8 @@
      "real_win_rate": 0.41025641025641024,
      "real_mean_r": -0.11560172431925868,
      "band_mean_r": [
-      -0.6086992505327663,
-      0.18573670199064055
+      -0.5733175783330527,
+      0.223215048032417
      ],
      "outside_band": false,
      "position": "inside"
@@ -6105,8 +6181,8 @@
      "real_win_rate": 0.4,
      "real_mean_r": -0.16848636779960038,
      "band_mean_r": [
-      -0.6151869112415603,
-      0.14337539621753415
+      -0.5982352639685125,
+      0.14303729889804628
      ],
      "outside_band": false,
      "position": "inside"
@@ -6117,8 +6193,8 @@
      "real_win_rate": 0.3877551020408163,
      "real_mean_r": -0.18556721607674323,
      "band_mean_r": [
-      -0.6124872556619868,
-      0.09130114777395848
+      -0.585591908725094,
+      0.1283916906159348
      ],
      "outside_band": false,
      "position": "inside"
@@ -6129,8 +6205,8 @@
      "real_win_rate": 0.3829787234042553,
      "real_mean_r": -0.16369776078047146,
      "band_mean_r": [
-      -0.5661969391659735,
-      0.13646998202876684
+      -0.5664427253027847,
+      0.1642545241799577
      ],
      "outside_band": false,
      "position": "inside"
@@ -6141,8 +6217,8 @@
      "real_win_rate": 0.35555555555555557,
      "real_mean_r": -0.17507718318940693,
      "band_mean_r": [
-      -0.5126482218161191,
-      0.16456190280420596
+      -0.533383874401789,
+      0.21973156499545085
      ],
      "outside_band": false,
      "position": "inside"
@@ -6153,8 +6229,8 @@
      "real_win_rate": 0.32558139534883723,
      "real_mean_r": -0.22711052524678138,
      "band_mean_r": [
-      -0.5252793732467523,
-      0.13614680829296605
+      -0.4967120509076139,
+      0.167549985245985
      ],
      "outside_band": false,
      "position": "inside"
@@ -6165,8 +6241,8 @@
      "real_win_rate": 0.3684210526315789,
      "real_mean_r": -0.1277428303731155,
      "band_mean_r": [
-      -0.503394046701915,
-      0.11396193240121223
+      -0.526106918074005,
+      0.17065180130592808
      ],
      "outside_band": false,
      "position": "inside"
@@ -6177,8 +6253,8 @@
      "real_win_rate": 0.39473684210526316,
      "real_mean_r": -0.06820454496694246,
      "band_mean_r": [
-      -0.535381518253494,
-      0.12443013789904737
+      -0.5284282656153411,
+      0.1571126516925649
      ],
      "outside_band": false,
      "position": "inside"
@@ -6189,8 +6265,8 @@
      "real_win_rate": 0.41025641025641024,
      "real_mean_r": 0.03835085832685582,
      "band_mean_r": [
-      -0.48841249444066,
-      0.18923214898306454
+      -0.5149012141397554,
+      0.1925992623509308
      ],
      "outside_band": false,
      "position": "inside"
@@ -6201,8 +6277,8 @@
      "real_win_rate": 0.4117647058823529,
      "real_mean_r": 0.03433434291347231,
      "band_mean_r": [
-      -0.4815080245541995,
-      0.20103793504698883
+      -0.46613995127435054,
+      0.13993918180717635
      ],
      "outside_band": false,
      "position": "inside"
@@ -6213,8 +6289,8 @@
      "real_win_rate": 0.37142857142857144,
      "real_mean_r": -0.05035356591316608,
      "band_mean_r": [
-      -0.5481114609334146,
-      0.1263337694333951
+      -0.5320841933309552,
+      0.09369144680310523
      ],
      "outside_band": false,
      "position": "inside"
@@ -6225,8 +6301,8 @@
      "real_win_rate": 0.36363636363636365,
      "real_mean_r": -0.05057997481943484,
      "band_mean_r": [
-      -0.5677019104389729,
-      0.05085333269588452
+      -0.5960839686464974,
+      0.04866119888493922
      ],
      "outside_band": false,
      "position": "inside"
@@ -6237,8 +6313,8 @@
      "real_win_rate": 0.3157894736842105,
      "real_mean_r": -0.1801990306752904,
      "band_mean_r": [
-      -0.55896433718678,
-      0.035731741880564036
+      -0.6257200933252163,
+      0.023380969091501787
      ],
      "outside_band": false,
      "position": "inside"
@@ -6249,8 +6325,8 @@
      "real_win_rate": 0.34210526315789475,
      "real_mean_r": -0.15471800285315984,
      "band_mean_r": [
-      -0.5963801146443967,
-      0.03991762825421132
+      -0.6053262773695527,
+      -0.0031220030989305503
      ],
      "outside_band": false,
      "position": "inside"
@@ -6261,8 +6337,8 @@
      "real_win_rate": 0.37142857142857144,
      "real_mean_r": -0.08948400863385009,
      "band_mean_r": [
-      -0.6038832523021472,
-      0.06002052373417655
+      -0.5978820980233276,
+      0.041000746172250475
      ],
      "outside_band": false,
      "position": "inside"
@@ -6273,8 +6349,8 @@
      "real_win_rate": 0.3939393939393939,
      "real_mean_r": -0.04210835704979954,
      "band_mean_r": [
-      -0.6045721514651562,
-      0.04198847957665817
+      -0.6066395124432304,
+      -0.0009596204926534499
      ],
      "outside_band": false,
      "position": "inside"
@@ -6285,11 +6361,11 @@
      "real_win_rate": 0.4,
      "real_mean_r": 0.0236272235517631,
      "band_mean_r": [
-      -0.5988840000670788,
-      0.0469184189350617
+      -0.5932725610188346,
+      0.021239032985367477
      ],
-     "outside_band": false,
-     "position": "inside"
+     "outside_band": true,
+     "position": "above"
     },
     {
      "date": "2026-09-15",
@@ -6297,8 +6373,8 @@
      "real_win_rate": 0.4,
      "real_mean_r": 0.023436848683941185,
      "band_mean_r": [
-      -0.5662308482981177,
-      0.11462756286612825
+      -0.5626888739848878,
+      0.10270090824431045
      ],
      "outside_band": false,
      "position": "inside"
@@ -6309,8 +6385,8 @@
      "real_win_rate": 0.35714285714285715,
      "real_mean_r": -0.08100270813839794,
      "band_mean_r": [
-      -0.5751671431007376,
-      0.15720390979631566
+      -0.5567786889747879,
+      0.15905074378079967
      ],
      "outside_band": false,
      "position": "inside"
@@ -6321,8 +6397,8 @@
      "real_win_rate": 0.3793103448275862,
      "real_mean_r": -0.0822863125292318,
      "band_mean_r": [
-      -0.5754360451810175,
-      0.14761116356161516
+      -0.5647758755920822,
+      0.1264803135044676
      ],
      "outside_band": false,
      "position": "inside"
@@ -6333,8 +6409,8 @@
      "real_win_rate": 0.3793103448275862,
      "real_mean_r": -0.0822863125292318,
      "band_mean_r": [
-      -0.5558196418738877,
-      0.15003062614448034
+      -0.5778153581026714,
+      0.12888494752930682
      ],
      "outside_band": false,
      "position": "inside"
@@ -6345,8 +6421,8 @@
      "real_win_rate": 0.37037037037037035,
      "real_mean_r": -0.07280317944223517,
      "band_mean_r": [
-      -0.5355062895483406,
-      0.1449389908319133
+      -0.5691678305062225,
+      0.13020989206669026
      ],
      "outside_band": false,
      "position": "inside"
@@ -6357,8 +6433,8 @@
      "real_win_rate": 0.3225806451612903,
      "real_mean_r": -0.10766024205059462,
      "band_mean_r": [
-      -0.5539787347793875,
-      0.1836553361362098
+      -0.5458669389972626,
+      0.14903280257918736
      ],
      "outside_band": false,
      "position": "inside"
@@ -6369,8 +6445,8 @@
      "real_win_rate": 0.27586206896551724,
      "real_mean_r": -0.2939171474814621,
      "band_mean_r": [
-      -0.6166539396495079,
-      0.1032956592202407
+      -0.6070867040717388,
+      0.14531013009137916
      ],
      "outside_band": false,
      "position": "inside"
@@ -6381,8 +6457,8 @@
      "real_win_rate": 0.25806451612903225,
      "real_mean_r": -0.2835823537348382,
      "band_mean_r": [
-      -0.6644388701890608,
-      0.04059681611035139
+      -0.62800468881626,
+      0.07568724512081816
      ],
      "outside_band": false,
      "position": "inside"
@@ -6393,8 +6469,8 @@
      "real_win_rate": 0.24242424242424243,
      "real_mean_r": -0.2606585559530647,
      "band_mean_r": [
-      -0.6582269829376919,
-      0.029680186816886115
+      -0.6349304923979501,
+      0.06556582219820323
      ],
      "outside_band": false,
      "position": "inside"
@@ -6405,8 +6481,8 @@
      "real_win_rate": 0.22857142857142856,
      "real_mean_r": -0.2917258599973994,
      "band_mean_r": [
-      -0.6413351742150764,
-      0.07815779618437455
+      -0.6503808582748427,
+      0.1194643621088013
      ],
      "outside_band": false,
      "position": "inside"
@@ -6417,8 +6493,8 @@
      "real_win_rate": 0.25,
      "real_mean_r": -0.19063314802210904,
      "band_mean_r": [
-      -0.6028053205381122,
-      0.12782790683541193
+      -0.6271762432337086,
+      0.21923573354349798
      ],
      "outside_band": false,
      "position": "inside"
@@ -6429,8 +6505,8 @@
      "real_win_rate": 0.2962962962962963,
      "real_mean_r": -0.10705825151197733,
      "band_mean_r": [
-      -0.5751705330586419,
-      0.18426070952887819
+      -0.6260996168702,
+      0.2451069547501877
      ],
      "outside_band": false,
      "position": "inside"
@@ -6441,8 +6517,8 @@
      "real_win_rate": 0.2962962962962963,
      "real_mean_r": -0.10705825151197733,
      "band_mean_r": [
-      -0.5565980243789598,
-      0.18660016156489628
+      -0.6290680511220981,
+      0.24041280973513546
      ],
      "outside_band": false,
      "position": "inside"
@@ -6453,8 +6529,32 @@
      "real_win_rate": 0.3103448275862069,
      "real_mean_r": 0.02647835938456736,
      "band_mean_r": [
-      -0.6021800137374442,
-      0.26859799376904564
+      -0.6493522769463159,
+      0.36693374279599933
+     ],
+     "outside_band": false,
+     "position": "inside"
+    },
+    {
+     "date": "2026-11-24",
+     "real_n": 28,
+     "real_win_rate": 0.39285714285714285,
+     "real_mean_r": 0.19505796362616998,
+     "band_mean_r": [
+      -0.5705539692290096,
+      0.47742565068362236
+     ],
+     "outside_band": false,
+     "position": "inside"
+    },
+    {
+     "date": "2026-11-29",
+     "real_n": 25,
+     "real_win_rate": 0.4,
+     "real_mean_r": 0.27774462623037366,
+     "band_mean_r": [
+      -0.5460857652182947,
+      0.6169031019608214
      ],
      "outside_band": false,
      "position": "inside"
@@ -6462,31 +6562,31 @@
    ],
    "verdict": {
     "verdict": "no edge ever distinguishable from noise",
-    "reason": "0/51 scored windows (0%) were ABOVE the random-entry noise band (edge needs >= 15% and whole-sample p < 0.05). CUSUM change-point test p=0.7805. Whole-sample mean R vs random-entry replicates: one-sided p=0.060. Calibration: the random-entry baseline itself sat above its own band in 2% and below in 0% of its windows (expected ~5% each). Rolling windows overlap, so these fractions are descriptive, not independent tests.",
+    "reason": "1/53 scored windows (2%) were ABOVE the random-entry noise band (edge needs >= 15% and whole-sample p < 0.05). CUSUM change-point test p=0.5825. Whole-sample mean R vs random-entry replicates: one-sided p=0.154. Calibration: the random-entry baseline itself sat above its own band in 2% and below in 0% of its windows (expected ~5% each). Rolling windows overlap, so these fractions are descriptive, not independent tests.",
     "changepoint": {
-     "changepoint_index": 31,
-     "statistic": 7.060604279091007,
-     "p_value": 0.7805,
+     "changepoint_index": 71,
+     "statistic": 8.456120711748033,
+     "p_value": 0.5825,
      "significant": false,
-     "mean_before": 0.17867073089024268,
-     "mean_after": -0.11871885151712301,
-     "n": 124
+     "mean_before": -0.13250364673229365,
+     "mean_after": 0.13594462983113612,
+     "n": 128
     },
     "band_summary": {
-     "n_scored_windows": 51,
-     "n_outside_band": 0,
-     "fraction_outside_band": 0.0,
-     "n_above_band": 0,
+     "n_scored_windows": 53,
+     "n_outside_band": 1,
+     "fraction_outside_band": 0.018867924528301886,
+     "n_above_band": 1,
      "n_below_band": 0,
-     "fraction_above_band": 0.0,
+     "fraction_above_band": 0.018867924528301886,
      "fraction_below_band": 0.0
     },
     "edge_threshold_fraction_above": 0.15,
-    "edge_p": 0.05970149253731343,
+    "edge_p": 0.15422885572139303,
     "replicate_mean_r_p5_p50_p95": [
-     -0.42944470960835174,
-     -0.2297074642822502,
-     -0.03418847916480994
+     -0.4206560406128608,
+     -0.19924524240843036,
+     0.05656071376300182
     ]
    },
    "hypotheses": []
@@ -6766,21 +6866,21 @@
    "MEAN_REVERSION": {
     "1": {
      "horizon_days": 1,
-     "n_trades": 126,
-     "mean_r": -0.007105737300590597,
+     "n_trades": 128,
+     "mean_r": -0.007529455892147207,
      "verdict": "no edge ever distinguishable from noise",
-     "changepoint_p_raw": 0.7015,
+     "changepoint_p_raw": 0.6835,
      "changepoint_significant_raw": false,
      "changepoint_date": "2026-07-02",
      "mean_r_before": -0.07099312543149491,
-     "mean_r_after": 0.07807744687394855,
-     "edge_p_raw": 0.04477611940298507,
-     "n_scored_windows": 51,
+     "mean_r_after": 0.07406669065844275,
+     "edge_p_raw": 0.05970149253731343,
+     "n_scored_windows": 53,
      "n_outside_band": 4,
-     "fraction_outside_band": 0.0784313725490196,
+     "fraction_outside_band": 0.07547169811320754,
      "n_above_band": 4,
      "n_below_band": 0,
-     "fraction_above_band": 0.0784313725490196,
+     "fraction_above_band": 0.07547169811320754,
      "fraction_below_band": 0.0,
      "changepoint_p_corrected": 1.0,
      "changepoint_significant_corrected": false,
@@ -6788,43 +6888,43 @@
     },
     "3": {
      "horizon_days": 3,
-     "n_trades": 126,
-     "mean_r": 0.04817981504996446,
+     "n_trades": 128,
+     "mean_r": 0.04689225970293042,
      "verdict": "no edge ever distinguishable from noise",
-     "changepoint_p_raw": 0.3135,
+     "changepoint_p_raw": 0.353,
      "changepoint_significant_raw": false,
      "changepoint_date": "2026-09-14",
      "mean_r_before": -0.04725667529815566,
-     "mean_r_after": 0.45378489902947505,
-     "edge_p_raw": 0.014925373134328358,
-     "n_scored_windows": 51,
-     "n_outside_band": 6,
-     "fraction_outside_band": 0.11764705882352941,
-     "n_above_band": 6,
+     "mean_r_after": 0.41624577393796053,
+     "edge_p_raw": 0.03980099502487562,
+     "n_scored_windows": 53,
+     "n_outside_band": 1,
+     "fraction_outside_band": 0.018867924528301886,
+     "n_above_band": 1,
      "n_below_band": 0,
-     "fraction_above_band": 0.11764705882352941,
+     "fraction_above_band": 0.018867924528301886,
      "fraction_below_band": 0.0,
      "changepoint_p_corrected": 1.0,
      "changepoint_significant_corrected": false,
-     "edge_p_corrected": 0.417910447761194
+     "edge_p_corrected": 1.0
     },
     "5": {
      "horizon_days": 5,
-     "n_trades": 124,
-     "mean_r": -0.041973152831351286,
+     "n_trades": 128,
+     "mean_r": -0.015057525735793142,
      "verdict": "no edge ever distinguishable from noise",
-     "changepoint_p_raw": 0.7805,
+     "changepoint_p_raw": 0.5825,
      "changepoint_significant_raw": false,
-     "changepoint_date": "2026-04-30",
-     "mean_r_before": 0.17867073089024268,
-     "mean_r_after": -0.11871885151712301,
-     "edge_p_raw": 0.05970149253731343,
-     "n_scored_windows": 51,
-     "n_outside_band": 0,
-     "fraction_outside_band": 0.0,
-     "n_above_band": 0,
+     "changepoint_date": "2026-07-02",
+     "mean_r_before": -0.13250364673229365,
+     "mean_r_after": 0.13594462983113612,
+     "edge_p_raw": 0.15422885572139303,
+     "n_scored_windows": 53,
+     "n_outside_band": 1,
+     "fraction_outside_band": 0.018867924528301886,
+     "n_above_band": 1,
      "n_below_band": 0,
-     "fraction_above_band": 0.0,
+     "fraction_above_band": 0.018867924528301886,
      "fraction_below_band": 0.0,
      "changepoint_p_corrected": 1.0,
      "changepoint_significant_corrected": false,
@@ -6832,26 +6932,25 @@
     },
     "10": {
      "horizon_days": 10,
-     "n_trades": 121,
-     "mean_r": -0.016441777404969132,
-     "verdict": "edge persists throughout",
-     "changepoint_p_raw": 0.113,
+     "n_trades": 126,
+     "mean_r": 0.06661433874731108,
+     "verdict": "no edge ever distinguishable from noise",
+     "changepoint_p_raw": 0.691,
      "changepoint_significant_raw": false,
-     "changepoint_date": "2026-07-31",
-     "mean_r_before": 0.17762177500836188,
-     "mean_r_after": -0.40942047104196416,
-     "edge_p_raw": 0.03980099502487562,
-     "n_scored_windows": 50,
-     "n_outside_band": 15,
-     "fraction_outside_band": 0.3,
-     "n_above_band": 15,
+     "changepoint_date": "2026-06-01",
+     "mean_r_before": 0.26994582553545304,
+     "mean_r_after": -0.06277842557241554,
+     "edge_p_raw": 0.029850746268656716,
+     "n_scored_windows": 53,
+     "n_outside_band": 4,
+     "fraction_outside_band": 0.07547169811320754,
+     "n_above_band": 4,
      "n_below_band": 0,
-     "fraction_above_band": 0.3,
+     "fraction_above_band": 0.07547169811320754,
      "fraction_below_band": 0.0,
      "changepoint_p_corrected": 1.0,
      "changepoint_significant_corrected": false,
-     "edge_p_corrected": 1.0,
-     "verdict_note": "edge verdict does NOT survive Bonferroni across 28 tests (edge p corrected=1.0)"
+     "edge_p_corrected": 0.835820895522388
     }
    },
    "PEAD": {
@@ -7099,7 +7198,7 @@
      "changepoint_date": "2026-03-06",
      "mean_r_before": -0.38949527749727136,
      "mean_r_after": -0.056699791580562146,
-     "edge_p_raw": 0.8208955223880597,
+     "edge_p_raw": 0.7860696517412935,
      "n_scored_windows": 42,
      "n_outside_band": 0,
      "fraction_outside_band": 0.0,
@@ -7121,13 +7220,13 @@
      "changepoint_date": "2026-04-22",
      "mean_r_before": -0.3326650711214198,
      "mean_r_after": -0.01393648536231954,
-     "edge_p_raw": 0.6616915422885572,
+     "edge_p_raw": 0.6716417910447762,
      "n_scored_windows": 42,
-     "n_outside_band": 2,
-     "fraction_outside_band": 0.047619047619047616,
-     "n_above_band": 1,
+     "n_outside_band": 1,
+     "fraction_outside_band": 0.023809523809523808,
+     "n_above_band": 0,
      "n_below_band": 1,
-     "fraction_above_band": 0.023809523809523808,
+     "fraction_above_band": 0.0,
      "fraction_below_band": 0.023809523809523808,
      "changepoint_p_corrected": 1.0,
      "changepoint_significant_corrected": false,
@@ -7143,7 +7242,7 @@
      "changepoint_date": "2026-02-25",
      "mean_r_before": 0.3321634228421962,
      "mean_r_after": -0.34771914694345357,
-     "edge_p_raw": 0.746268656716418,
+     "edge_p_raw": 0.7611940298507462,
      "n_scored_windows": 42,
      "n_outside_band": 1,
      "fraction_outside_band": 0.023809523809523808,
@@ -7165,7 +7264,7 @@
      "changepoint_date": "2026-04-22",
      "mean_r_before": -0.714405112730438,
      "mean_r_after": -0.045384475953518716,
-     "edge_p_raw": 0.9850746268656716,
+     "edge_p_raw": 0.9800995024875622,
      "n_scored_windows": 42,
      "n_outside_band": 18,
      "fraction_outside_band": 0.42857142857142855,
