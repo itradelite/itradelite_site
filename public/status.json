@@ -1,24 +1,24 @@
 {
   "schema": "itl.status.v2",
   "job": "status",
-  "generated_at_utc": "2026-12-07T22:29:45+00:00",
-  "generated_at_bne": "2026-12-08T08:29:45+10:00",
+  "generated_at_utc": "2026-12-07T23:21:28+00:00",
+  "generated_at_bne": "2026-12-08T09:21:28+10:00",
   "market_state": {
-    "now_syd": "2026-12-08T09:29:45.744862+11:00",
-    "now_bne": "2026-12-08T08:29:45.744862+10:00",
+    "now_syd": "2026-12-08T10:21:28.283455+11:00",
+    "now_bne": "2026-12-08T09:21:28.283455+10:00",
     "trading_day": true,
-    "phase": "pre_open",
+    "phase": "open",
     "session_date": "2026-12-08",
     "open_syd": "2026-12-08T10:00:00+11:00",
     "close_syd": "2026-12-08T16:00:00+11:00",
-    "minutes_to_close": null,
-    "minutes_since_open": null,
+    "minutes_to_close": 338.5286090833333,
+    "minutes_since_open": 21.471390916666667,
     "last_completed_session": "2026-12-07",
-    "next_session": "2026-12-08"
+    "next_session": "2026-12-09"
   },
-  "stale_after_utc": "2026-12-08T22:29:45+00:00",
-  "run_id": "47934623741.1",
-  "updated_by": "watchdog",
+  "stale_after_utc": "2026-12-08T23:21:28+00:00",
+  "run_id": "47943439339.1",
+  "updated_by": "live_check",
   "any_stale": false,
   "jobs": {
     "intraday_scan": {
@@ -34,16 +34,16 @@
       "health": "ok"
     },
     "live_check": {
-      "last_attempt_utc": "2026-12-07T04:19:59+00:00",
+      "last_attempt_utc": "2026-12-07T23:21:28+00:00",
       "last_status": "success",
-      "last_run_id": "47748443581.1",
-      "last_success_utc": "2026-12-07T04:19:59+00:00",
+      "last_run_id": "47943439339.1",
+      "last_success_utc": "2026-12-07T23:21:28+00:00",
       "detail": null,
       "expected_every": "trading_day@10:20,12:30,15:00 Sydney",
       "stale": false,
-      "stale_after_utc": "2026-12-08T11:15:00+11:00",
+      "stale_after_utc": "2026-12-09T11:15:00+11:00",
       "health": "ok",
-      "last_session": "2026-12-07"
+      "last_session": "2026-12-08"
     },
     "metrics": {
       "last_attempt_utc": "2026-12-07T06:24:12+00:00",
