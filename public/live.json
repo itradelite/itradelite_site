@@ -1,23 +1,23 @@
 {
   "schema": "itl.live.v2",
   "job": "live_check",
-  "generated_at_utc": "2026-12-10T23:21:09+00:00",
-  "generated_at_bne": "2026-12-11T09:21:09+10:00",
+  "generated_at_utc": "2026-12-11T01:31:05+00:00",
+  "generated_at_bne": "2026-12-11T11:31:05+10:00",
   "market_state": {
-    "now_syd": "2026-12-11T10:21:09.614364+11:00",
-    "now_bne": "2026-12-11T09:21:09.614364+10:00",
+    "now_syd": "2026-12-11T12:31:05.740041+11:00",
+    "now_bne": "2026-12-11T11:31:05.740041+10:00",
     "trading_day": true,
     "phase": "open",
     "session_date": "2026-12-11",
     "open_syd": "2026-12-11T10:00:00+11:00",
     "close_syd": "2026-12-11T16:00:00+11:00",
-    "minutes_to_close": 338.8397606,
-    "minutes_since_open": 21.160239400000002,
+    "minutes_to_close": 208.90433265000001,
+    "minutes_since_open": 151.09566734999999,
     "last_completed_session": "2026-12-10",
     "next_session": "2026-12-14"
   },
-  "stale_after_utc": "2026-12-11T02:21:09+00:00",
-  "run_id": "48671456458.1",
+  "stale_after_utc": "2026-12-11T04:31:05+00:00",
+  "run_id": "48690742203.1",
   "target_session": "2026-12-11",
   "phase": "open",
   "session_closed": false,
@@ -49,11 +49,11 @@
       "stop": 37.79,
       "original_score": 100.0,
       "price_decimals": 2,
-      "live_price": 39.04,
-      "live_time_utc": "2026-12-10T23:15:00+00:00",
+      "live_price": 39.03,
+      "live_time_utc": "2026-12-11T01:15:00+00:00",
       "live_bar_is_complete": true,
       "day_open": 38.68,
-      "day_high": 39.06,
+      "day_high": 39.255,
       "day_low": 38.61,
       "gap_pct_open": -0.92,
       "fill_status": "filled",
@@ -61,13 +61,13 @@
       "fill_time_utc": "2026-12-10T23:00:00+00:00",
       "signal_still_valid": true,
       "revalidated_score": 99.0,
-      "peak_since_fill": 39.04,
+      "peak_since_fill": 39.23,
       "trail_level": null,
       "effective_stop": 37.79,
       "trails": {
         "fixed_5d": {
           "policy_id": "fixed_5d",
-          "peak_since_fill": 39.04,
+          "peak_since_fill": 39.23,
           "trail_level": null,
           "effective_stop": 37.79,
           "exit_by_date": "2026-12-18",
@@ -76,8 +76,8 @@
         },
         "trail_2atr": {
           "policy_id": "trail_2atr",
-          "peak_since_fill": 39.04,
-          "trail_level": 36.9678,
+          "peak_since_fill": 39.23,
+          "trail_level": 37.1578,
           "effective_stop": 37.79,
           "exit_by_date": "2027-01-13",
           "exit_reason": null,
@@ -85,9 +85,9 @@
         },
         "trail_1pct": {
           "policy_id": "trail_1pct",
-          "peak_since_fill": 39.04,
-          "trail_level": 38.6496,
-          "effective_stop": 38.6496,
+          "peak_since_fill": 39.23,
+          "trail_level": 38.8377,
+          "effective_stop": 38.8377,
           "exit_by_date": "2027-01-13",
           "exit_reason": null,
           "status": "HOLD"
@@ -96,8 +96,8 @@
       "verdict": "HOLD",
       "reasons": [
         "Order (limit 39.04) filled at ~38.68 (simulator rule).",
-        "Peak since fill 39.04; trail not active yet; hard stop 37.79. Live 39.04.",
-        "Other tracked exit policies: trail_2atr HOLD (trail 36.97), exit by 2027-01-13; trail_1pct HOLD (trail 38.65), exit by 2027-01-13."
+        "Peak since fill 39.23; trail not active yet; hard stop 37.79. Live 39.03.",
+        "Other tracked exit policies: trail_2atr HOLD (trail 37.16), exit by 2027-01-13; trail_1pct HOLD (trail 38.84), exit by 2027-01-13."
       ]
     },
     {
@@ -110,14 +110,14 @@
       "stop": 534.0,
       "original_score": 70.0,
       "price_decimals": 2,
-      "live_price": 534.49,
-      "live_time_utc": "2026-12-10T23:15:00+00:00",
+      "live_price": 533.91,
+      "live_time_utc": "2026-12-11T01:15:00+00:00",
       "live_bar_is_complete": true,
       "day_open": 534.49,
-      "day_high": 534.49,
-      "day_low": 534.49,
+      "day_high": 534.88,
+      "day_low": 533.5,
       "gap_pct_open": -0.81,
-      "fill_status": "filled",
+      "fill_status": "stopped_out",
       "fill_price_est": 534.49,
       "fill_time_utc": "2026-12-10T23:00:00+00:00",
       "signal_still_valid": false,
@@ -132,33 +132,32 @@
           "trail_level": null,
           "effective_stop": 534.0,
           "exit_by_date": "2026-12-18",
-          "exit_reason": null,
-          "status": "HOLD"
+          "exit_reason": "stop",
+          "status": "EXIT"
         },
         "trail_2atr": {
           "policy_id": "trail_2atr",
           "peak_since_fill": 534.49,
-          "trail_level": 521.8658,
+          "trail_level": null,
           "effective_stop": 534.0,
           "exit_by_date": "2027-01-13",
-          "exit_reason": null,
-          "status": "HOLD"
+          "exit_reason": "stop",
+          "status": "EXIT"
         },
         "trail_1pct": {
           "policy_id": "trail_1pct",
           "peak_since_fill": 534.49,
-          "trail_level": 529.1451,
+          "trail_level": null,
           "effective_stop": 534.0,
           "exit_by_date": "2027-01-13",
-          "exit_reason": null,
-          "status": "HOLD"
+          "exit_reason": "stop",
+          "status": "EXIT"
         }
       },
-      "verdict": "HOLD",
+      "verdict": "EXIT",
       "reasons": [
-        "Order (limit 538.84) filled at ~534.49 (simulator rule).",
-        "Peak since fill 534.49; trail not active yet; hard stop 534.00. Live 534.49.",
-        "Other tracked exit policies: trail_2atr HOLD (trail 521.87), exit by 2027-01-13; trail_1pct HOLD (trail 529.15), exit by 2027-01-13."
+        "Filled ~534.49 then traded through the stop 534.00: position should be closed.",
+        "Other tracked exit policies: trail_2atr EXIT, exit by 2027-01-13; trail_1pct EXIT, exit by 2027-01-13."
       ]
     }
   ],
