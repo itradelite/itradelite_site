@@ -1,24 +1,24 @@
 {
   "schema": "itl.status.v2",
   "job": "status",
-  "generated_at_utc": "2026-12-11T04:17:10+00:00",
-  "generated_at_bne": "2026-12-11T14:17:10+10:00",
+  "generated_at_utc": "2026-12-11T06:20:19+00:00",
+  "generated_at_bne": "2026-12-11T16:20:19+10:00",
   "market_state": {
-    "now_syd": "2026-12-11T15:17:10.786089+11:00",
-    "now_bne": "2026-12-11T14:17:10.786089+10:00",
+    "now_syd": "2026-12-11T17:20:19.839726+11:00",
+    "now_bne": "2026-12-11T16:20:19.839726+10:00",
     "trading_day": true,
-    "phase": "open",
+    "phase": "post_close",
     "session_date": "2026-12-11",
     "open_syd": "2026-12-11T10:00:00+11:00",
     "close_syd": "2026-12-11T16:00:00+11:00",
-    "minutes_to_close": 42.82023185,
-    "minutes_since_open": 317.17976815000003,
-    "last_completed_session": "2026-12-10",
+    "minutes_to_close": null,
+    "minutes_since_open": null,
+    "last_completed_session": "2026-12-11",
     "next_session": "2026-12-14"
   },
-  "stale_after_utc": "2026-12-12T04:17:10+00:00",
-  "run_id": "48711899195.1",
-  "updated_by": "preclose_scan",
+  "stale_after_utc": "2026-12-12T06:20:19+00:00",
+  "run_id": "48726921044.1",
+  "updated_by": "night_scan",
   "any_stale": false,
   "jobs": {
     "intraday_scan": {
@@ -58,15 +58,15 @@
       "health": "ok"
     },
     "night_scan": {
-      "last_attempt_utc": "2026-12-10T06:21:19+00:00",
+      "last_attempt_utc": "2026-12-11T06:20:19+00:00",
       "last_status": "success",
-      "last_run_id": "48485930962.1",
-      "last_success_utc": "2026-12-10T06:21:19+00:00",
-      "last_session": "2026-12-10",
+      "last_run_id": "48726921044.1",
+      "last_success_utc": "2026-12-11T06:20:19+00:00",
+      "last_session": "2026-12-11",
       "detail": "ok",
       "expected_every": "trading_day@16:30 Sydney (retry 18:30); must land by close+3h30",
       "stale": false,
-      "stale_after_utc": "2026-12-11T19:30:00+11:00",
+      "stale_after_utc": "2026-12-14T19:30:00+11:00",
       "health": "ok"
     },
     "preclose_scan": {
