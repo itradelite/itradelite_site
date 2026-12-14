@@ -1,23 +1,23 @@
 {
   "schema": "itl.intraday.v2",
   "job": "intraday_scan",
-  "generated_at_utc": "2026-12-14T00:01:05+00:00",
-  "generated_at_bne": "2026-12-14T10:01:05+10:00",
+  "generated_at_utc": "2026-12-14T02:01:10+00:00",
+  "generated_at_bne": "2026-12-14T12:01:10+10:00",
   "market_state": {
-    "now_syd": "2026-12-14T11:01:05.724097+11:00",
-    "now_bne": "2026-12-14T10:01:05.724097+10:00",
+    "now_syd": "2026-12-14T13:01:10.183476+11:00",
+    "now_bne": "2026-12-14T12:01:10.183476+10:00",
     "trading_day": true,
     "phase": "open",
     "session_date": "2026-12-14",
     "open_syd": "2026-12-14T10:00:00+11:00",
     "close_syd": "2026-12-14T16:00:00+11:00",
-    "minutes_to_close": 298.90459838333334,
-    "minutes_since_open": 61.09540161666666,
+    "minutes_to_close": 178.8302754,
+    "minutes_since_open": 181.1697246,
     "last_completed_session": "2026-12-11",
     "next_session": "2026-12-15"
   },
-  "stale_after_utc": "2026-12-14T02:31:05+00:00",
-  "run_id": "49182180069.1",
+  "stale_after_utc": "2026-12-14T04:31:10+00:00",
+  "run_id": "49195490996.1",
   "session_closed": false,
   "market_open": true,
   "scanned_in_session": true,
@@ -51,15 +51,42 @@
     {
       "strategy": "Mean Reversion",
       "direction": "long",
-      "entry": 9.13,
-      "stop": 9.0729,
-      "target": 9.1571,
+      "entry": 5.565,
+      "stop": 5.5432,
+      "target": 5.6018,
       "score": 100,
-      "signal_time": "09:30 AEST 14 Dec",
-      "note": "Below BB lower (9.144), RSI2=0.0. ATR=0.0271. Mean reversion bounce setup.",
-      "symbol": "AGL.AX",
+      "signal_time": "11:00 AEST 14 Dec",
+      "note": "Below BB lower (5.591), RSI2=0.0. ATR=0.0368. Mean reversion bounce setup.",
+      "symbol": "TLC.AX",
+      "interval": "1h",
+      "bar_time_utc": "2026-12-14T01:00:00+00:00",
+      "bar_is_complete": true,
+      "bar_elapsed_fraction": 1.0,
+      "other_signals": [
+        {
+          "interval": "30m",
+          "strategy": "Mean Reversion",
+          "score": 100
+        },
+        {
+          "interval": "15m",
+          "strategy": "Mean Reversion",
+          "score": 100
+        }
+      ]
+    },
+    {
+      "strategy": "Trend Pullback",
+      "direction": "long",
+      "entry": 53.68,
+      "stop": 52.8329,
+      "target": 54.2757,
+      "score": 100,
+      "signal_time": "11:30 AEST 14 Dec",
+      "note": "Intraday pullback to EMA20 (53.529), RSI14=52.8, vol dry. ATR=0.3971. Stop below 52.8329.",
+      "symbol": "WTC.AX",
       "interval": "15m",
-      "bar_time_utc": "2026-12-13T23:30:00+00:00",
+      "bar_time_utc": "2026-12-14T01:30:00+00:00",
       "bar_is_complete": true,
       "bar_elapsed_fraction": 1.0
     },
@@ -67,450 +94,119 @@
       "strategy": "Trend Pullback",
       "direction": "long",
       "entry": 9.63,
-      "stop": 9.5814,
-      "target": 9.6729,
+      "stop": 9.5671,
+      "target": 9.6643,
       "score": 100,
-      "signal_time": "09:30 AEST 14 Dec",
-      "note": "Intraday pullback to EMA20 (9.630), RSI14=40.0, vol dry. ATR=0.0286. Stop below 9.5814.",
+      "signal_time": "11:30 AEST 14 Dec",
+      "note": "Intraday pullback to EMA20 (9.627), RSI14=43.8, vol dry. ATR=0.0229. Stop below 9.5671.",
       "symbol": "ARG.AX",
       "interval": "30m",
-      "bar_time_utc": "2026-12-13T23:30:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0,
-      "other_signals": [
-        {
-          "interval": "15m",
-          "strategy": "Trend Pullback",
-          "score": 100
-        }
-      ]
-    },
-    {
-      "strategy": "Trend Pullback",
-      "direction": "long",
-      "entry": 4.72,
-      "stop": 4.6018,
-      "target": 4.7773,
-      "score": 100,
-      "signal_time": "09:30 AEST 14 Dec",
-      "note": "Intraday pullback to EMA20 (4.715), RSI14=46.4, vol dry. ATR=0.0382. Stop below 4.6018.",
-      "symbol": "MEZ.AX",
-      "interval": "30m",
-      "bar_time_utc": "2026-12-13T23:30:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0,
-      "other_signals": [
-        {
-          "interval": "15m",
-          "strategy": "Trend Pullback",
-          "score": 100
-        }
-      ]
-    },
-    {
-      "strategy": "Mean Reversion",
-      "direction": "long",
-      "entry": 12.41,
-      "stop": 12.3429,
-      "target": 12.4871,
-      "score": 100,
-      "signal_time": "09:30 AEST 14 Dec",
-      "note": "Below BB lower (12.588), RSI2=0.0. ATR=0.0771. Mean reversion bounce setup.",
-      "symbol": "ORG.AX",
-      "interval": "30m",
-      "bar_time_utc": "2026-12-13T23:30:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0,
-      "other_signals": [
-        {
-          "interval": "15m",
-          "strategy": "Mean Reversion",
-          "score": 100
-        }
-      ]
-    },
-    {
-      "strategy": "Mean Reversion",
-      "direction": "long",
-      "entry": 6.53,
-      "stop": 6.4889,
-      "target": 6.6461,
-      "score": 100,
-      "signal_time": "09:00 AEST 14 Dec",
-      "note": "Below BB lower (6.536), RSI2=0.0. ATR=0.1161. Mean reversion bounce setup.",
-      "symbol": "PRU.AX",
-      "interval": "1h",
-      "bar_time_utc": "2026-12-13T23:00:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0,
-      "other_signals": [
-        {
-          "interval": "15m",
-          "strategy": "Mean Reversion",
-          "score": 100
-        }
-      ]
-    },
-    {
-      "strategy": "Mean Reversion",
-      "direction": "long",
-      "entry": 27.82,
-      "stop": 27.6729,
-      "target": 27.9471,
-      "score": 100,
-      "signal_time": "09:30 AEST 14 Dec",
-      "note": "Below BB lower (28.058), RSI2=0.0. ATR=0.1271. Mean reversion bounce setup.",
-      "symbol": "QBE.AX",
-      "interval": "30m",
-      "bar_time_utc": "2026-12-13T23:30:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0,
-      "other_signals": [
-        {
-          "interval": "15m",
-          "strategy": "Mean Reversion",
-          "score": 100
-        }
-      ]
-    },
-    {
-      "strategy": "Mean Reversion",
-      "direction": "long",
-      "entry": 9.075,
-      "stop": 8.9921,
-      "target": 9.1429,
-      "score": 100,
-      "signal_time": "09:30 AEST 14 Dec",
-      "note": "Below BB lower (9.285), RSI2=0.0. ATR=0.0679. Mean reversion bounce setup.",
-      "symbol": "STO.AX",
-      "interval": "30m",
-      "bar_time_utc": "2026-12-13T23:30:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0,
-      "other_signals": [
-        {
-          "interval": "15m",
-          "strategy": "Mean Reversion",
-          "score": 100
-        }
-      ]
-    },
-    {
-      "strategy": "Mean Reversion",
-      "direction": "long",
-      "entry": 20.9,
-      "stop": 20.8725,
-      "target": 20.9975,
-      "score": 100,
-      "signal_time": "09:30 AEST 14 Dec",
-      "note": "Below BB lower (20.998), RSI2=0.0. ATR=0.0975. Mean reversion bounce setup.",
-      "symbol": "SUN.AX",
-      "interval": "30m",
-      "bar_time_utc": "2026-12-13T23:30:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0,
-      "other_signals": [
-        {
-          "interval": "15m",
-          "strategy": "Mean Reversion",
-          "score": 100
-        }
-      ]
-    },
-    {
-      "strategy": "Mean Reversion",
-      "direction": "long",
-      "entry": 15.0,
-      "stop": 14.9414,
-      "target": 15.0586,
-      "score": 100,
-      "signal_time": "09:30 AEST 14 Dec",
-      "note": "Below BB lower (15.056), RSI2=0.0. ATR=0.0586. Mean reversion bounce setup.",
-      "symbol": "TCL.AX",
-      "interval": "30m",
-      "bar_time_utc": "2026-12-13T23:30:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0,
-      "other_signals": [
-        {
-          "interval": "15m",
-          "strategy": "Mean Reversion",
-          "score": 100
-        }
-      ]
-    },
-    {
-      "strategy": "Mean Reversion",
-      "direction": "long",
-      "entry": 31.875,
-      "stop": 31.7064,
-      "target": 32.0886,
-      "score": 100,
-      "signal_time": "09:30 AEST 14 Dec",
-      "note": "Below BB lower (32.525), RSI2=0.0. ATR=0.2136. Mean reversion bounce setup.",
-      "symbol": "WDS.AX",
-      "interval": "30m",
-      "bar_time_utc": "2026-12-13T23:30:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0,
-      "other_signals": [
-        {
-          "interval": "15m",
-          "strategy": "Mean Reversion",
-          "score": 100
-        }
-      ]
-    },
-    {
-      "strategy": "Mean Reversion",
-      "direction": "long",
-      "entry": 37.97,
-      "stop": 37.6314,
-      "target": 38.2486,
-      "score": 100,
-      "signal_time": "09:30 AEST 14 Dec",
-      "note": "Below BB lower (38.506), RSI2=0.9. ATR=0.2786. Mean reversion bounce setup.",
-      "symbol": "WOW.AX",
-      "interval": "30m",
-      "bar_time_utc": "2026-12-13T23:30:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0,
-      "other_signals": [
-        {
-          "interval": "15m",
-          "strategy": "Mean Reversion",
-          "score": 100
-        }
-      ]
-    },
-    {
-      "strategy": "Mean Reversion",
-      "direction": "long",
-      "entry": 67.58,
-      "stop": 67.0993,
-      "target": 67.8607,
-      "score": 100,
-      "signal_time": "09:30 AEST 14 Dec",
-      "note": "Below BB lower (67.809), RSI2=0.0. ATR=0.2807. Mean reversion bounce setup.",
-      "symbol": "ALL.AX",
-      "interval": "30m",
-      "bar_time_utc": "2026-12-13T23:30:00+00:00",
+      "bar_time_utc": "2026-12-14T01:30:00+00:00",
       "bar_is_complete": true,
       "bar_elapsed_fraction": 1.0
     },
     {
       "strategy": "Trend Pullback",
       "direction": "long",
-      "entry": 7.41,
-      "stop": 7.2707,
-      "target": 7.5139,
+      "entry": 5.86,
+      "stop": 5.7443,
+      "target": 5.9736,
       "score": 100,
-      "signal_time": "09:00 AEST 14 Dec",
-      "note": "Intraday pullback to EMA20 (7.386), RSI14=50.7, vol dry. ATR=0.0693. Stop below 7.2707.",
-      "symbol": "CEN.AX",
-      "interval": "1h",
-      "bar_time_utc": "2026-12-13T23:00:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0,
-      "other_signals": [
-        {
-          "interval": "30m",
-          "strategy": "Trend Pullback",
-          "score": 100
-        }
-      ]
-    },
-    {
-      "strategy": "Trend Pullback",
-      "direction": "long",
-      "entry": 7.93,
-      "stop": 7.5021,
-      "target": 8.1968,
-      "score": 100,
-      "signal_time": "09:00 AEST 14 Dec",
-      "note": "Intraday pullback to EMA20 (7.872), RSI14=49.8, vol dry. ATR=0.1779. Stop below 7.5021.",
-      "symbol": "GMD.AX",
-      "interval": "1h",
-      "bar_time_utc": "2026-12-13T23:00:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0,
-      "other_signals": [
-        {
-          "interval": "30m",
-          "strategy": "Trend Pullback",
-          "score": 100
-        }
-      ]
-    },
-    {
-      "strategy": "Trend Pullback",
-      "direction": "long",
-      "entry": 215.04,
-      "stop": 207.6393,
-      "target": 218.8211,
-      "score": 100,
-      "signal_time": "09:00 AEST 14 Dec",
-      "note": "Intraday pullback to EMA20 (215.015), RSI14=44.6, vol dry. ATR=2.5207. Stop below 207.6393.",
-      "symbol": "PME.AX",
-      "interval": "1h",
-      "bar_time_utc": "2026-12-13T23:00:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0,
-      "other_signals": [
-        {
-          "interval": "30m",
-          "strategy": "Trend Pullback",
-          "score": 100
-        }
-      ]
-    },
-    {
-      "strategy": "Trend Pullback",
-      "direction": "long",
-      "entry": 4.28,
-      "stop": 4.2529,
-      "target": 4.3057,
-      "score": 100,
-      "signal_time": "09:30 AEST 14 Dec",
-      "note": "Intraday pullback to EMA20 (4.275), RSI14=57.1, vol dry. ATR=0.0171. Stop below 4.2529.",
-      "symbol": "TPG.AX",
+      "signal_time": "11:00 AEST 14 Dec",
+      "note": "Intraday pullback to EMA20 (5.829), RSI14=55.6, vol dry. ATR=0.0757. Stop below 5.7443.",
+      "symbol": "MCY.AX",
       "interval": "30m",
-      "bar_time_utc": "2026-12-13T23:30:00+00:00",
+      "bar_time_utc": "2026-12-14T01:00:00+00:00",
       "bar_is_complete": true,
       "bar_elapsed_fraction": 1.0
     },
     {
       "strategy": "Trend Pullback",
       "direction": "long",
-      "entry": 53.9,
-      "stop": 52.3979,
-      "target": 54.5782,
+      "entry": 78.94,
+      "stop": 77.7179,
+      "target": 80.0232,
       "score": 100,
-      "signal_time": "09:30 AEST 14 Dec",
-      "note": "Intraday pullback to EMA20 (53.758), RSI14=50.2, vol dry. ATR=0.4521. Stop below 52.3979.",
-      "symbol": "WTC.AX",
+      "signal_time": "11:30 AEST 14 Dec",
+      "note": "Intraday pullback to EMA20 (78.605), RSI14=56.5, vol dry. ATR=0.7221. Stop below 77.7179.",
+      "symbol": "XRO.AX",
       "interval": "30m",
-      "bar_time_utc": "2026-12-13T23:30:00+00:00",
+      "bar_time_utc": "2026-12-14T01:30:00+00:00",
       "bar_is_complete": true,
       "bar_elapsed_fraction": 1.0
     },
     {
       "strategy": "Mean Reversion",
       "direction": "long",
-      "entry": 38.59,
-      "stop": 38.3861,
-      "target": 38.8539,
+      "entry": 5.195,
+      "stop": 5.1475,
+      "target": 5.2375,
       "score": 100,
-      "signal_time": "09:00 AEST 14 Dec",
-      "note": "Below BB lower (38.611), RSI2=0.0. ATR=0.2639. Mean reversion bounce setup.",
-      "symbol": "ANZ.AX",
+      "signal_time": "11:00 AEST 14 Dec",
+      "note": "Below BB lower (5.245), RSI2=0.0. ATR=0.0425. Mean reversion bounce setup.",
+      "symbol": "MPL.AX",
       "interval": "1h",
-      "bar_time_utc": "2026-12-13T23:00:00+00:00",
+      "bar_time_utc": "2026-12-14T01:00:00+00:00",
       "bar_is_complete": true,
       "bar_elapsed_fraction": 1.0
     },
     {
       "strategy": "Mean Reversion",
       "direction": "long",
-      "entry": 32.74,
-      "stop": 32.5704,
-      "target": 32.9496,
+      "entry": 7.095,
+      "stop": 7.0454,
+      "target": 7.1496,
       "score": 100,
-      "signal_time": "09:00 AEST 14 Dec",
-      "note": "Below BB lower (32.748), RSI2=0.0. ATR=0.2096. Mean reversion bounce setup.",
-      "symbol": "BSL.AX",
-      "interval": "1h",
-      "bar_time_utc": "2026-12-13T23:00:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0
-    },
-    {
-      "strategy": "Mean Reversion",
-      "direction": "long",
-      "entry": 166.85,
-      "stop": 165.8961,
-      "target": 167.9539,
-      "score": 100,
-      "signal_time": "09:00 AEST 14 Dec",
-      "note": "Below BB lower (167.144), RSI2=0.0. ATR=1.1039. Mean reversion bounce setup.",
-      "symbol": "CBA.AX",
-      "interval": "1h",
-      "bar_time_utc": "2026-12-13T23:00:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0
-    },
-    {
-      "strategy": "Trend Pullback",
-      "direction": "long",
-      "entry": 60.88,
-      "stop": 59.2618,
-      "target": 62.2123,
-      "score": 100,
-      "signal_time": "09:00 AEST 14 Dec",
-      "note": "Intraday pullback to EMA20 (60.756), RSI14=44.6, vol dry. ATR=0.8882. Stop below 59.2618.",
-      "symbol": "CDA.AX",
-      "interval": "1h",
-      "bar_time_utc": "2026-12-13T23:00:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0
-    },
-    {
-      "strategy": "Mean Reversion",
-      "direction": "long",
-      "entry": 7.21,
-      "stop": 7.1657,
-      "target": 7.2643,
-      "score": 100,
-      "signal_time": "09:00 AEST 14 Dec",
-      "note": "Below BB lower (7.220), RSI2=0.0. ATR=0.0543. Mean reversion bounce setup.",
+      "signal_time": "11:00 AEST 14 Dec",
+      "note": "Below BB lower (7.135), RSI2=0.0. ATR=0.0546. Mean reversion bounce setup.",
       "symbol": "NHF.AX",
       "interval": "1h",
-      "bar_time_utc": "2026-12-13T23:00:00+00:00",
-      "bar_is_complete": true,
-      "bar_elapsed_fraction": 1.0
-    },
-    {
-      "strategy": "Trend Pullback",
-      "direction": "long",
-      "entry": 41.45,
-      "stop": 40.4468,
-      "target": 41.9048,
-      "score": 100,
-      "signal_time": "09:00 AEST 14 Dec",
-      "note": "Intraday pullback to EMA20 (41.371), RSI14=50.4, vol dry. ATR=0.3032. Stop below 40.4468.",
-      "symbol": "SGH.AX",
-      "interval": "1h",
-      "bar_time_utc": "2026-12-13T23:00:00+00:00",
+      "bar_time_utc": "2026-12-14T01:00:00+00:00",
       "bar_is_complete": true,
       "bar_elapsed_fraction": 1.0
     },
     {
       "strategy": "Mean Reversion",
       "direction": "long",
-      "entry": 4.245,
-      "stop": 4.1914,
-      "target": 4.2836,
+      "entry": 47.27,
+      "stop": 46.9189,
+      "target": 47.6011,
       "score": 100,
-      "signal_time": "09:00 AEST 14 Dec",
-      "note": "Below BB lower (4.255), RSI2=12.5. ATR=0.0386. Mean reversion bounce setup.",
-      "symbol": "SGP.AX",
+      "signal_time": "11:00 AEST 14 Dec",
+      "note": "Below BB lower (47.304), RSI2=0.0. ATR=0.3311. Mean reversion bounce setup.",
+      "symbol": "SOL.AX",
       "interval": "1h",
-      "bar_time_utc": "2026-12-13T23:00:00+00:00",
+      "bar_time_utc": "2026-12-14T01:00:00+00:00",
       "bar_is_complete": true,
       "bar_elapsed_fraction": 1.0
     },
     {
       "strategy": "Mean Reversion",
       "direction": "long",
-      "entry": 85.03,
-      "stop": 84.9129,
-      "target": 85.3371,
+      "entry": 14.96,
+      "stop": 14.8757,
+      "target": 15.0443,
       "score": 100,
-      "signal_time": "09:00 AEST 14 Dec",
-      "note": "Below BB lower (85.080), RSI2=0.0. ATR=0.3071. Mean reversion bounce setup.",
-      "symbol": "VHY.AX",
+      "signal_time": "11:00 AEST 14 Dec",
+      "note": "Below BB lower (15.019), RSI2=10.0. ATR=0.0843. Mean reversion bounce setup.",
+      "symbol": "TCL.AX",
       "interval": "1h",
-      "bar_time_utc": "2026-12-13T23:00:00+00:00",
+      "bar_time_utc": "2026-12-14T01:00:00+00:00",
+      "bar_is_complete": true,
+      "bar_elapsed_fraction": 1.0
+    },
+    {
+      "strategy": "Mean Reversion",
+      "direction": "long",
+      "entry": 37.37,
+      "stop": 37.2818,
+      "target": 37.7682,
+      "score": 100,
+      "signal_time": "11:00 AEST 14 Dec",
+      "note": "Below BB lower (38.141), RSI2=0.0. ATR=0.3982. Mean reversion bounce setup.",
+      "symbol": "WOW.AX",
+      "interval": "1h",
+      "bar_time_utc": "2026-12-14T01:00:00+00:00",
       "bar_is_complete": true,
       "bar_elapsed_fraction": 1.0
     }
