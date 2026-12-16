@@ -1,23 +1,23 @@
 {
   "schema": "itl.live.v2",
   "job": "live_check",
-  "generated_at_utc": "2026-12-15T23:21:08+00:00",
-  "generated_at_bne": "2026-12-16T09:21:08+10:00",
+  "generated_at_utc": "2026-12-16T00:02:45+00:00",
+  "generated_at_bne": "2026-12-16T10:02:45+10:00",
   "market_state": {
-    "now_syd": "2026-12-16T10:21:08.112787+11:00",
-    "now_bne": "2026-12-16T09:21:08.112787+10:00",
+    "now_syd": "2026-12-16T11:02:45.951783+11:00",
+    "now_bne": "2026-12-16T10:02:45.951783+10:00",
     "trading_day": true,
     "phase": "open",
     "session_date": "2026-12-16",
     "open_syd": "2026-12-16T10:00:00+11:00",
     "close_syd": "2026-12-16T16:00:00+11:00",
-    "minutes_to_close": 338.86478688333335,
-    "minutes_since_open": 21.135213116666666,
+    "minutes_to_close": 297.23413695,
+    "minutes_since_open": 62.76586305,
     "last_completed_session": "2026-12-15",
     "next_session": "2026-12-17"
   },
-  "stale_after_utc": "2026-12-16T02:21:08+00:00",
-  "run_id": "49672783114.1",
+  "stale_after_utc": "2026-12-16T03:02:45+00:00",
+  "run_id": "49679569569.1",
   "target_session": "2026-12-16",
   "phase": "open",
   "session_closed": false,
@@ -49,12 +49,12 @@
       "stop": 10.3,
       "original_score": 100.0,
       "price_decimals": 2,
-      "live_price": 10.42,
-      "live_time_utc": "2026-12-15T23:15:00+00:00",
+      "live_price": 10.33,
+      "live_time_utc": "2026-12-15T23:45:00+00:00",
       "live_bar_is_complete": true,
       "day_open": 10.53,
       "day_high": 10.53,
-      "day_low": 10.42,
+      "day_low": 10.32,
       "gap_pct_open": -0.47,
       "fill_status": "filled",
       "fill_price_est": 10.53,
@@ -89,15 +89,15 @@
           "trail_level": 10.4247,
           "effective_stop": 10.4247,
           "exit_by_date": "2027-01-18",
-          "exit_reason": null,
-          "status": "HOLD"
+          "exit_reason": "trail",
+          "status": "EXIT"
         }
       },
       "verdict": "HOLD",
       "reasons": [
         "Order (limit 10.57) filled at ~10.53 (simulator rule).",
-        "Peak since fill 10.53; trail not active yet; hard stop 10.30. Live 10.42.",
-        "Other tracked exit policies: trail_2atr HOLD (trail 10.09), exit by 2027-01-18; trail_1pct HOLD (trail 10.42), exit by 2027-01-18."
+        "Peak since fill 10.53; trail not active yet; hard stop 10.30. Live 10.33.",
+        "Other tracked exit policies: trail_2atr HOLD (trail 10.09), exit by 2027-01-18; trail_1pct EXIT (trail 10.42), exit by 2027-01-18."
       ]
     }
   ],
