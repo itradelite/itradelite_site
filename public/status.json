@@ -1,24 +1,24 @@
 {
   "schema": "itl.status.v2",
   "job": "status",
-  "generated_at_utc": "2026-12-16T04:42:37+00:00",
-  "generated_at_bne": "2026-12-16T14:42:37+10:00",
+  "generated_at_utc": "2026-12-16T06:20:57+00:00",
+  "generated_at_bne": "2026-12-16T16:20:57+10:00",
   "market_state": {
-    "now_syd": "2026-12-16T15:42:37.151279+11:00",
-    "now_bne": "2026-12-16T14:42:37.151279+10:00",
+    "now_syd": "2026-12-16T17:20:57.630880+11:00",
+    "now_bne": "2026-12-16T16:20:57.630880+10:00",
     "trading_day": true,
-    "phase": "open",
+    "phase": "post_close",
     "session_date": "2026-12-16",
     "open_syd": "2026-12-16T10:00:00+11:00",
     "close_syd": "2026-12-16T16:00:00+11:00",
-    "minutes_to_close": 17.380812016666667,
-    "minutes_since_open": 342.61918798333335,
-    "last_completed_session": "2026-12-15",
+    "minutes_to_close": null,
+    "minutes_since_open": null,
+    "last_completed_session": "2026-12-16",
     "next_session": "2026-12-17"
   },
-  "stale_after_utc": "2026-12-17T04:42:37+00:00",
-  "run_id": "49720388350.1",
-  "updated_by": "watchdog",
+  "stale_after_utc": "2026-12-17T06:20:57+00:00",
+  "run_id": "49733302052.1",
+  "updated_by": "night_scan",
   "any_stale": false,
   "jobs": {
     "intraday_scan": {
@@ -58,15 +58,15 @@
       "health": "ok"
     },
     "night_scan": {
-      "last_attempt_utc": "2026-12-15T06:20:24+00:00",
+      "last_attempt_utc": "2026-12-16T06:20:57+00:00",
       "last_status": "success",
-      "last_run_id": "49477755445.1",
-      "last_success_utc": "2026-12-15T06:20:24+00:00",
-      "last_session": "2026-12-15",
+      "last_run_id": "49733302052.1",
+      "last_success_utc": "2026-12-16T06:20:57+00:00",
+      "last_session": "2026-12-16",
       "detail": "ok",
       "expected_every": "trading_day@16:30 Sydney (retry 18:30); must land by close+3h30",
       "stale": false,
-      "stale_after_utc": "2026-12-16T19:30:00+11:00",
+      "stale_after_utc": "2026-12-17T19:30:00+11:00",
       "health": "ok"
     },
     "preclose_scan": {
