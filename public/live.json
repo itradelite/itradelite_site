@@ -1,23 +1,23 @@
 {
   "schema": "itl.live.v2",
   "job": "live_check",
-  "generated_at_utc": "2026-12-16T23:21:06+00:00",
-  "generated_at_bne": "2026-12-17T09:21:06+10:00",
+  "generated_at_utc": "2026-12-17T01:31:13+00:00",
+  "generated_at_bne": "2026-12-17T11:31:13+10:00",
   "market_state": {
-    "now_syd": "2026-12-17T10:21:06.790710+11:00",
-    "now_bne": "2026-12-17T09:21:06.790710+10:00",
+    "now_syd": "2026-12-17T12:31:13.365189+11:00",
+    "now_bne": "2026-12-17T11:31:13.365189+10:00",
     "trading_day": true,
     "phase": "open",
     "session_date": "2026-12-17",
     "open_syd": "2026-12-17T10:00:00+11:00",
     "close_syd": "2026-12-17T16:00:00+11:00",
-    "minutes_to_close": 338.8868215,
-    "minutes_since_open": 21.1131785,
+    "minutes_to_close": 208.77724685,
+    "minutes_since_open": 151.22275315,
     "last_completed_session": "2026-12-16",
     "next_session": "2026-12-18"
   },
-  "stale_after_utc": "2026-12-17T02:21:06+00:00",
-  "run_id": "49930514946.1",
+  "stale_after_utc": "2026-12-17T04:31:13+00:00",
+  "run_id": "49951231134.1",
   "target_session": "2026-12-17",
   "phase": "open",
   "session_closed": false,
@@ -49,18 +49,18 @@
       "stop": 11.88,
       "original_score": 87.0,
       "price_decimals": 2,
-      "live_price": 12.25,
-      "live_time_utc": "2026-12-16T23:15:00+00:00",
+      "live_price": 12.245,
+      "live_time_utc": "2026-12-17T01:15:00+00:00",
       "live_bar_is_complete": true,
       "day_open": 12.28,
       "day_high": 12.29,
-      "day_low": 12.25,
+      "day_low": 12.21,
       "gap_pct_open": 0.9,
       "fill_status": "not_triggered",
       "fill_price_est": null,
       "fill_time_utc": null,
       "signal_still_valid": false,
-      "revalidated_score": 29.0,
+      "revalidated_score": 30.0,
       "peak_since_fill": null,
       "trail_level": null,
       "effective_stop": 11.88,
@@ -93,10 +93,9 @@
           "status": "n/a"
         }
       },
-      "verdict": "ENTER",
+      "verdict": "SKIP",
       "reasons": [
-        "Not filled yet: order (limit 12.17) is still live; last 12.25.",
-        "Re-validation says the setup weakened (failed gates: rsi_ok, bb_ok) but it is the first 30 min of the session; informational only."
+        "Not filled yet and the setup no longer qualifies on live data (failed gates: rsi_ok, bb_ok). Cancel / do not place the order."
       ]
     }
   ],
