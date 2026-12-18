@@ -1,24 +1,24 @@
 {
   "schema": "itl.status.v2",
   "job": "status",
-  "generated_at_utc": "2026-12-18T04:31:45+00:00",
-  "generated_at_bne": "2026-12-18T14:31:45+10:00",
+  "generated_at_utc": "2026-12-18T06:20:18+00:00",
+  "generated_at_bne": "2026-12-18T16:20:18+10:00",
   "market_state": {
-    "now_syd": "2026-12-18T15:31:45.607974+11:00",
-    "now_bne": "2026-12-18T14:31:45.607974+10:00",
+    "now_syd": "2026-12-18T17:20:18.887436+11:00",
+    "now_bne": "2026-12-18T16:20:18.887436+10:00",
     "trading_day": true,
-    "phase": "open",
+    "phase": "post_close",
     "session_date": "2026-12-18",
     "open_syd": "2026-12-18T10:00:00+11:00",
     "close_syd": "2026-12-18T16:00:00+11:00",
-    "minutes_to_close": 28.2398671,
-    "minutes_since_open": 331.7601329,
-    "last_completed_session": "2026-12-17",
+    "minutes_to_close": null,
+    "minutes_since_open": null,
+    "last_completed_session": "2026-12-18",
     "next_session": "2026-12-21"
   },
-  "stale_after_utc": "2026-12-19T04:31:45+00:00",
-  "run_id": "50225082196.1",
-  "updated_by": "intraday_scan",
+  "stale_after_utc": "2026-12-19T06:20:18+00:00",
+  "run_id": "50238557130.1",
+  "updated_by": "night_scan",
   "any_stale": false,
   "jobs": {
     "intraday_scan": {
@@ -58,15 +58,15 @@
       "health": "ok"
     },
     "night_scan": {
-      "last_attempt_utc": "2026-12-17T06:20:50+00:00",
+      "last_attempt_utc": "2026-12-18T06:20:18+00:00",
       "last_status": "success",
-      "last_run_id": "49990446054.1",
-      "last_success_utc": "2026-12-17T06:20:50+00:00",
-      "last_session": "2026-12-17",
+      "last_run_id": "50238557130.1",
+      "last_success_utc": "2026-12-18T06:20:18+00:00",
+      "last_session": "2026-12-18",
       "detail": "ok",
       "expected_every": "trading_day@16:30 Sydney (retry 18:30); must land by close+3h30",
       "stale": false,
-      "stale_after_utc": "2026-12-18T19:30:00+11:00",
+      "stale_after_utc": "2026-12-21T19:30:00+11:00",
       "health": "ok"
     },
     "preclose_scan": {
