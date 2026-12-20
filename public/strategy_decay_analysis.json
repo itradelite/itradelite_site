@@ -1,10 +1,10 @@
 {
  "schema": "itl.strategy_decay.v2",
- "generated_at_utc": "2026-12-13T09:56:53Z",
+ "generated_at_utc": "2026-12-20T01:37:40Z",
  "as_of": {
-  "data_asof": "2026-12-11",
+  "data_asof": "2026-12-18",
   "first_valid_for": "2026-02-06",
-  "last_valid_for": "2026-12-14",
+  "last_valid_for": "2026-12-21",
   "signal_timing_source": "git_history+file_date_rule_for_files_without_history"
  },
  "policy": {
@@ -21,10 +21,10 @@
   "config": "config/exit_policies.json default_policy_id"
  },
  "calibration": {
-  "fraction_above": 0.043478260869565216,
-  "fraction_below": 0.043478260869565216,
-  "fraction_outside": 0.08695652173913043,
-  "n_scored_windows": 46,
+  "fraction_above": 0.02127659574468085,
+  "fraction_below": 0.0,
+  "fraction_outside": 0.02127659574468085,
+  "n_scored_windows": 47,
   "expected_each_side": 0.05,
   "note": "A random-entry series compared with a band built from re-randomised versions of itself should sit outside a 5-95% band ~10% of the time (5% each side). v1 reported 54% here because replicate windows were paired with real windows by list index although they started on different dates. Rolling windows overlap, so the realised rate on one short history can still wander well away from 10%."
  },
@@ -56,12 +56,12 @@
  "archetypes": {
   "BASELINE_RANDOM": {
    "archetype": "BASELINE_RANDOM",
-   "n_trades": 71,
+   "n_trades": 75,
    "stats": {
-    "n": 71,
-    "mean_r": -0.24029431276652158,
-    "winrate": 0.3380281690140845,
-    "mean_r_gross": -0.1682428959744768
+    "n": 75,
+    "mean_r": -0.2518614917333849,
+    "winrate": 0.32,
+    "mean_r_gross": -0.1821200050938331
    },
    "trades": [
     {
@@ -773,6 +773,46 @@
      "ret": -0.08818610140756823,
      "r_gross": -1.7293241439285238,
      "exit_reason": "stop_gap"
+    },
+    {
+     "date": "2026-12-08",
+     "symbol": "QUAL.AX",
+     "r_5d": -0.1282991212081697,
+     "ret_5d": -0.0064139639076079,
+     "r": -0.1282991212081697,
+     "ret": -0.0064139639076079,
+     "r_gross": -0.102088731095417,
+     "exit_reason": "time"
+    },
+    {
+     "date": "2026-12-09",
+     "symbol": "AMC.AX",
+     "r_5d": -1.1799949640569614,
+     "ret_5d": -0.0589909525038719,
+     "r": -1.1799949640569614,
+     "ret": -0.0589909525038719,
+     "r_gross": -1.1540178766941045,
+     "exit_reason": "stop_gap"
+    },
+    {
+     "date": "2026-12-10",
+     "symbol": "JBH.AX",
+     "r_5d": -0.23566697024152958,
+     "ret_5d": -0.011781699157525423,
+     "r": -0.23566697024152958,
+     "ret": -0.011781699157525423,
+     "r_gross": -0.20999579918681724,
+     "exit_reason": "time"
+    },
+    {
+     "date": "2026-12-11",
+     "symbol": "NST.AX",
+     "r_5d": -0.2847546180741766,
+     "ret_5d": -0.014231654240337748,
+     "r": -0.2847546180741766,
+     "ret": -0.014231654240337748,
+     "r_gross": -0.24765236087329204,
+     "exit_reason": "time"
     }
    ],
    "equity_curve": {
@@ -1060,6 +1100,22 @@
      {
       "date": "2026-12-07",
       "equity": 0.8293910379357692
+     },
+     {
+      "date": "2026-12-08",
+      "equity": 0.8281080467236874
+     },
+     {
+      "date": "2026-12-09",
+      "equity": 0.8163080970831178
+     },
+     {
+      "date": "2026-12-10",
+      "equity": 0.8139514273807025
+     },
+     {
+      "date": "2026-12-11",
+      "equity": 0.8111038811999607
      }
     ],
     "benchmark": [
@@ -1069,283 +1125,299 @@
      },
      {
       "date": "2026-02-09",
-      "equity": 1.0189962065093157
+      "equity": 1.0189961037048096
      },
      {
       "date": "2026-02-10",
-      "equity": 1.020536464009861
+      "equity": 1.020536461937978
      },
      {
       "date": "2026-02-11",
-      "equity": 1.0354254180724152
+      "equity": 1.0354253136103988
      },
      {
       "date": "2026-02-12",
-      "equity": 1.0387626931009437
+      "equity": 1.03876248741422
      },
      {
       "date": "2026-02-13",
-      "equity": 1.0249004764840604
+      "equity": 1.0249003730838844
      },
      {
       "date": "2026-02-16",
-      "equity": 1.0273392427485974
+      "equity": 1.0273391391023792
      },
      {
       "date": "2026-02-17",
-      "equity": 1.0301630986102774
+      "equity": 1.0301628937911498
      },
      {
       "date": "2026-02-18",
-      "equity": 1.0367090164335497
+      "equity": 1.0367088109540172
      },
      {
       "date": "2026-02-19",
-      "equity": 1.0459504605487966
+      "equity": 1.0459503550249294
      },
      {
       "date": "2026-02-20",
-      "equity": 1.0453087118122426
+      "equity": 1.04530860635312
      },
      {
       "date": "2026-02-23",
-      "equity": 1.0387626931009437
+      "equity": 1.03876248741422
      },
      {
       "date": "2026-02-24",
-      "equity": 1.0396612018649354
+      "equity": 1.039661096975579
      },
      {
       "date": "2026-02-25",
-      "equity": 1.0514695400383718
+      "equity": 1.0514694339576955
      },
      {
       "date": "2026-02-26",
-      "equity": 1.058015659637697
+      "equity": 1.0580155528965958
      },
      {
       "date": "2026-02-27",
-      "equity": 1.060582654583913
+      "equity": 1.0605825475838329
      },
      {
       "date": "2026-03-02",
-      "equity": 1.0616095938056367
+      "equity": 1.0616093858139342
      },
      {
       "date": "2026-03-03",
-      "equity": 1.0468488684247617
+      "equity": 1.0468487628102559
      },
      {
       "date": "2026-03-04",
-      "equity": 1.027852661915446
+      "equity": 1.0278525582174298
      },
      {
       "date": "2026-03-05",
-      "equity": 1.0367090164335497
+      "equity": 1.0367088109540172
      },
      {
       "date": "2026-03-06",
-      "equity": 1.0257989852480518
+      "equity": 1.0257988817572272
      },
      {
       "date": "2026-03-09",
-      "equity": 0.9966628258594978
+      "equity": 0.9966627253081625
      },
      {
       "date": "2026-04-09",
-      "equity": 1.0415940146765847
+      "equity": 1.0415939095922309
      },
      {
       "date": "2026-04-10",
-      "equity": 1.039912917491048
+      "equity": 1.0399128125762966
      },
      {
       "date": "2026-04-13",
-      "equity": 1.0357742888680455
+      "equity": 1.0357741843708321
      },
      {
       "date": "2026-04-14",
-      "equity": 1.0426287222763486
+      "equity": 1.0426286170876051
      },
      {
       "date": "2026-04-15",
-      "equity": 1.0432752127501481
+      "equity": 1.0432751074961815
      },
      {
       "date": "2026-04-16",
-      "equity": 1.0396541397030805
+      "equity": 1.0396540348144367
      },
      {
       "date": "2026-04-17",
-      "equity": 1.039395563691166
+      "equity": 1.0393954588286094
      },
      {
       "date": "2026-04-20",
-      "equity": 1.0401714935029625
+      "equity": 1.0401713885621238
      },
      {
       "date": "2026-04-21",
-      "equity": 1.0391367859031986
+      "equity": 1.0391366810667495
      },
      {
       "date": "2026-04-22",
-      "equity": 1.02672150536235
+      "equity": 1.026721401778454
      },
      {
       "date": "2026-04-23",
-      "equity": 1.0211604564537515
+      "equity": 1.0211603534308988
      },
      {
       "date": "2026-07-31",
-      "equity": 1.0480127126984429
+      "equity": 1.0480126069665192
      },
      {
       "date": "2026-08-03",
-      "equity": 1.052454509841072
+      "equity": 1.0524544036610244
      },
      {
       "date": "2026-08-04",
-      "equity": 1.067347701200739
+      "equity": 1.0673475935181467
      },
      {
       "date": "2026-08-05",
-      "equity": 1.0762313963740238
+      "equity": 1.0762312877951732
      },
      {
       "date": "2026-08-06",
-      "equity": 1.0810651434995977
+      "equity": 1.0810650344330799
      },
      {
       "date": "2026-08-07",
-      "equity": 1.080934493505283
+      "equity": 1.0809343844519461
      },
      {
       "date": "2026-08-10",
-      "equity": 1.0774072463228583
+      "equity": 1.0774071376253787
      },
      {
       "date": "2026-08-11",
-      "equity": 1.0794974444558447
+      "equity": 1.079497335547489
      },
      {
       "date": "2026-08-12",
-      "equity": 1.073879797364381
+      "equity": 1.0738796890227784
      },
      {
       "date": "2026-08-13",
-      "equity": 1.0732266482808328
+      "equity": 1.073226540005125
      },
      {
       "date": "2026-08-14",
-      "equity": 1.0635591540296847
+      "equity": 1.0635590467293115
      },
      {
       "date": "2026-08-17",
-      "equity": 1.059117255999029
+      "equity": 1.0591171491467901
      },
      {
       "date": "2026-08-18",
-      "equity": 1.0601624559535487
+      "equity": 1.0601623489958616
      },
      {
       "date": "2026-08-19",
-      "equity": 1.0588560568984255
+      "equity": 1.0588559500725385
      },
      {
       "date": "2026-08-20",
-      "equity": 1.0619914549859317
+      "equity": 1.0619913478437204
      },
      {
       "date": "2026-08-21",
-      "equity": 1.0593784550996326
+      "equity": 1.0593783482210417
      },
      {
       "date": "2026-08-24",
-      "equity": 1.0651267521854113
+      "equity": 1.0651266447268861
      },
      {
       "date": "2026-08-25",
-      "equity": 1.0728346982978878
+      "equity": 1.0728345900617233
      },
      {
       "date": "2026-08-26",
-      "equity": 1.068784750250177
+      "equity": 1.0687846424226037
      },
      {
       "date": "2026-08-27",
-      "equity": 1.057549556955276
+      "equity": 1.057549450261199
      },
      {
       "date": "2026-08-28",
-      "equity": 1.065780002156986
+      "equity": 1.0657798946325558
      },
      {
       "date": "2026-08-31",
-      "equity": 1.06290590405811
+      "equity": 1.0629057968236417
      },
      {
       "date": "2026-09-01",
-      "equity": 1.0632978540410547
+      "equity": 1.0632977467670435
      },
      {
       "date": "2026-09-02",
-      "equity": 1.0536303597899068
+      "equity": 1.0536302534912299
      },
      {
       "date": "2026-09-03",
-      "equity": 1.0618607041035901
+      "equity": 1.0618605969745702
      },
      {
       "date": "2026-09-04",
-      "equity": 1.062513954075165
+      "equity": 1.06251384688024
      },
      {
       "date": "2026-09-07",
-      "equity": 1.0622526540865351
+      "equity": 1.062252546917972
      },
      {
       "date": "2026-09-08",
-      "equity": 1.0515399598808675
+      "equity": 1.0515398537930867
      },
      {
       "date": "2026-09-09",
-      "equity": 1.0518013607575238
+      "equity": 1.051801254643371
      },
      {
       "date": "2026-09-10",
-      "equity": 1.0392596675194732
+      "equity": 1.039259562670627
      },
      {
       "date": "2026-09-11",
-      "equity": 1.0314210714126815
+      "equity": 1.0314209673546557
      },
      {
       "date": "2026-10-20",
-      "equity": 1.0401680633100614
+      "equity": 1.0401679583695689
      },
      {
       "date": "2026-10-22",
-      "equity": 1.0389778872614641
+      "equity": 1.038977782441046
      },
      {
       "date": "2026-10-28",
-      "equity": 1.0441350813999908
+      "equity": 1.0441349760592737
      },
      {
       "date": "2026-10-29",
-      "equity": 1.050217923181637
+      "equity": 1.050217817227234
      },
      {
       "date": "2026-10-30",
-      "equity": 1.0518047909504247
+      "equity": 1.051804684835926
      },
      {
       "date": "2026-12-04",
-      "equity": 1.0857894271164215
+      "equity": 1.08578931757328
      },
      {
       "date": "2026-12-07",
-      "equity": 1.0843348235503727
+      "equity": 1.0843347141539834
+     },
+     {
+      "date": "2026-12-08",
+      "equity": 1.0834090666042506
+     },
+     {
+      "date": "2026-12-09",
+      "equity": 1.077722917116459
+     },
+     {
+      "date": "2026-12-10",
+      "equity": 1.078780828855587
+     },
+     {
+      "date": "2026-12-11",
+      "equity": 1.0527303323856585
      }
     ],
     "method": "1 + 0.01 x cumulative net R"
@@ -1716,17 +1788,23 @@
      "n": 5,
      "win_rate": null,
      "mean_r": null
+    },
+    {
+     "date": "2026-12-08",
+     "n": 8,
+     "win_rate": 0.375,
+     "mean_r": -0.23581456872784398
     }
    ],
    "changepoint": {
     "changepoint_index": 13,
     "changepoint_date": "2026-02-25",
-    "statistic": 8.014408298522048,
-    "p_value": 0.1805,
+    "statistic": 8.176348804058135,
+    "p_value": 0.1605,
     "significant": false,
     "mean_before": 0.3321634228421962,
-    "mean_after": -0.38089796712655766,
-    "n": 71
+    "mean_after": -0.38589999671794467,
+    "n": 75
    },
    "noise_band": [
     {
@@ -1735,8 +1813,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.4562112708822151,
-      0.4658255524916233
+      -0.5104751041895279,
+      0.2955099515549364
      ],
      "outside_band": null,
      "position": null
@@ -1747,8 +1825,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.5434808807430361,
-      0.385019367951025
+      -0.5079543749279789,
+      0.3887237138358082
      ],
      "outside_band": null,
      "position": null
@@ -1759,8 +1837,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.5459705114601259,
-      0.41600943356903636
+      -0.5308300031584952,
+      0.3811171742627809
      ],
      "outside_band": null,
      "position": null
@@ -1771,8 +1849,8 @@
      "real_win_rate": 0.5454545454545454,
      "real_mean_r": 0.41030123470774205,
      "band_mean_r": [
-      -0.4367479722997677,
-      0.27394250694345795
+      -0.4918367342880676,
+      0.39504506976886755
      ],
      "outside_band": true,
      "position": "above"
@@ -1783,11 +1861,11 @@
      "real_win_rate": 0.5333333333333333,
      "real_mean_r": 0.27184346217930205,
      "band_mean_r": [
-      -0.4505085359549845,
-      0.22035198456581379
+      -0.5130554341065205,
+      0.3363751065811855
      ],
-     "outside_band": true,
-     "position": "above"
+     "outside_band": false,
+     "position": "inside"
     },
     {
      "date": "2026-03-03",
@@ -1795,8 +1873,8 @@
      "real_win_rate": 0.4444444444444444,
      "real_mean_r": 0.01906894392441659,
      "band_mean_r": [
-      -0.5149406395550926,
-      0.12839800090592962
+      -0.5391851570038884,
+      0.17428679043470918
      ],
      "outside_band": false,
      "position": "inside"
@@ -1807,8 +1885,8 @@
      "real_win_rate": 0.38095238095238093,
      "real_mean_r": -0.11913199307025779,
      "band_mean_r": [
-      -0.575995248572011,
-      0.11404341850450112
+      -0.6212033641104435,
+      0.12848419982397286
      ],
      "outside_band": false,
      "position": "inside"
@@ -1819,8 +1897,8 @@
      "real_win_rate": 0.36363636363636365,
      "real_mean_r": -0.16086503954349166,
      "band_mean_r": [
-      -0.5658778786767462,
-      0.05841480544138144
+      -0.5828362640646636,
+      0.09366155406947473
      ],
      "outside_band": false,
      "position": "inside"
@@ -1831,8 +1909,8 @@
      "real_win_rate": 0.36363636363636365,
      "real_mean_r": -0.16086503954349166,
      "band_mean_r": [
-      -0.5799880613428208,
-      0.0638497031910858
+      -0.6141742571138524,
+      0.010901574012937136
      ],
      "outside_band": false,
      "position": "inside"
@@ -1843,8 +1921,8 @@
      "real_win_rate": 0.36363636363636365,
      "real_mean_r": -0.16086503954349166,
      "band_mean_r": [
-      -0.5858496450866584,
-      0.0762965315867222
+      -0.5965520809386451,
+      0.07062840632415893
      ],
      "outside_band": false,
      "position": "inside"
@@ -1855,8 +1933,8 @@
      "real_win_rate": 0.36363636363636365,
      "real_mean_r": -0.16086503954349166,
      "band_mean_r": [
-      -0.5434686503670713,
-      0.07875823718325328
+      -0.5553687976158792,
+      0.10005170363802082
      ],
      "outside_band": false,
      "position": "inside"
@@ -1867,8 +1945,8 @@
      "real_win_rate": 0.36363636363636365,
      "real_mean_r": -0.16086503954349166,
      "band_mean_r": [
-      -0.5035178298359766,
-      0.1579561162423821
+      -0.5041110640969403,
+      0.16577355067232455
      ],
      "outside_band": false,
      "position": "inside"
@@ -1879,8 +1957,8 @@
      "real_win_rate": 0.36363636363636365,
      "real_mean_r": -0.16086503954349166,
      "band_mean_r": [
-      -0.5062708623899268,
-      0.14582188967138776
+      -0.5038939914273421,
+      0.16576816629889785
      ],
      "outside_band": false,
      "position": "inside"
@@ -1891,8 +1969,8 @@
      "real_win_rate": 0.4166666666666667,
      "real_mean_r": -0.013716438370633263,
      "band_mean_r": [
-      -0.49966850332902074,
-      0.15445037514045307
+      -0.5177098098845752,
+      0.17661003900270644
      ],
      "outside_band": false,
      "position": "inside"
@@ -1903,8 +1981,8 @@
      "real_win_rate": 0.3793103448275862,
      "real_mean_r": -0.15315834757929075,
      "band_mean_r": [
-      -0.5037145355468182,
-      0.1655799514927504
+      -0.512390351106927,
+      0.19187873830759103
      ],
      "outside_band": false,
      "position": "inside"
@@ -1915,8 +1993,8 @@
      "real_win_rate": 0.3870967741935484,
      "real_mean_r": -0.15187086590918192,
      "band_mean_r": [
-      -0.5135738986353692,
-      0.17009935854411432
+      -0.5526034026080737,
+      0.2588090207866489
      ],
      "outside_band": false,
      "position": "inside"
@@ -1927,8 +2005,8 @@
      "real_win_rate": 0.3793103448275862,
      "real_mean_r": -0.1850640585117068,
      "band_mean_r": [
-      -0.5110081697115623,
-      0.16566407188951526
+      -0.5616243589679109,
+      0.22994527598711417
      ],
      "outside_band": false,
      "position": "inside"
@@ -1939,8 +2017,8 @@
      "real_win_rate": 0.34615384615384615,
      "real_mean_r": -0.34255299556480295,
      "band_mean_r": [
-      -0.4802074999257141,
-      0.1782952833405504
+      -0.54343007196855,
+      0.24006710088406502
      ],
      "outside_band": false,
      "position": "inside"
@@ -1951,8 +2029,8 @@
      "real_win_rate": 0.3181818181818182,
      "real_mean_r": -0.45127748187638067,
      "band_mean_r": [
-      -0.5121600078531549,
-      0.20172294814754904
+      -0.5758868667974294,
+      0.22925315442452476
      ],
      "outside_band": false,
      "position": "inside"
@@ -1963,8 +2041,8 @@
      "real_win_rate": 0.2777777777777778,
      "real_mean_r": -0.5273579417880412,
      "band_mean_r": [
-      -0.552277694581872,
-      0.16391980663601952
+      -0.5756023188713573,
+      0.24567177490272976
      ],
      "outside_band": false,
      "position": "inside"
@@ -1975,8 +2053,8 @@
      "real_win_rate": 0.3333333333333333,
      "real_mean_r": -0.3838688006756473,
      "band_mean_r": [
-      -0.4982518158336044,
-      0.2513020000517179
+      -0.543768093316224,
+      0.2951118410155787
      ],
      "outside_band": false,
      "position": "inside"
@@ -1987,8 +2065,8 @@
      "real_win_rate": 0.4166666666666667,
      "real_mean_r": -0.2427515970849831,
      "band_mean_r": [
-      -0.4411387784368152,
-      0.3430542323846184
+      -0.4905098698683307,
+      0.3713389070432631
      ],
      "outside_band": false,
      "position": "inside"
@@ -1999,8 +2077,8 @@
      "real_win_rate": 0.45454545454545453,
      "real_mean_r": -0.17052364995803587,
      "band_mean_r": [
-      -0.3770574429595043,
-      0.4384936179261369
+      -0.463051024825242,
+      0.555230295563283
      ],
      "outside_band": false,
      "position": "inside"
@@ -2011,8 +2089,8 @@
      "real_win_rate": 0.45454545454545453,
      "real_mean_r": -0.17052364995803587,
      "band_mean_r": [
-      -0.325823079343204,
-      0.5952514881324388
+      -0.387117272757304,
+      0.5890825230327799
      ],
      "outside_band": false,
      "position": "inside"
@@ -2023,8 +2101,8 @@
      "real_win_rate": 0.45454545454545453,
      "real_mean_r": -0.17052364995803587,
      "band_mean_r": [
-      -0.41045143044143373,
-      0.673445882227927
+      -0.4182545717395715,
+      0.533718921053807
      ],
      "outside_band": false,
      "position": "inside"
@@ -2035,8 +2113,8 @@
      "real_win_rate": 0.45454545454545453,
      "real_mean_r": -0.17052364995803587,
      "band_mean_r": [
-      -0.34063179541394095,
-      0.7626114016533472
+      -0.4189414870793776,
+      0.5555714703414544
      ],
      "outside_band": false,
      "position": "inside"
@@ -2047,8 +2125,8 @@
      "real_win_rate": 0.45454545454545453,
      "real_mean_r": -0.17052364995803587,
      "band_mean_r": [
-      -0.5651392969859346,
-      0.43423005415842925
+      -0.581704359229992,
+      0.34844393670637375
      ],
      "outside_band": false,
      "position": "inside"
@@ -2059,8 +2137,8 @@
      "real_win_rate": 0.45454545454545453,
      "real_mean_r": -0.17052364995803587,
      "band_mean_r": [
-      -0.5954710869247677,
-      0.3968759179739745
+      -0.6066576683528468,
+      0.29882772156260995
      ],
      "outside_band": false,
      "position": "inside"
@@ -2071,8 +2149,8 @@
      "real_win_rate": 0.3333333333333333,
      "real_mean_r": -0.5650662776222236,
      "band_mean_r": [
-      -0.6402981429092747,
-      0.4280831715892504
+      -0.6020613320580314,
+      0.25922831382376244
      ],
      "outside_band": false,
      "position": "inside"
@@ -2083,8 +2161,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.6508046641207129,
-      0.43553353696311436
+      -0.6101755864683459,
+      0.1499357711216054
      ],
      "outside_band": null,
      "position": null
@@ -2095,8 +2173,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.6516100980767165,
-      0.32414139533591935
+      -0.5815122477755805,
+      0.19205102996732246
      ],
      "outside_band": null,
      "position": null
@@ -2107,8 +2185,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.6421529598564849,
-      0.23219700631934465
+      -0.5992207659501286,
+      0.160249952996324
      ],
      "outside_band": null,
      "position": null
@@ -2119,8 +2197,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.4869245592563171,
-      0.32328693698120886
+      -0.5453773942229777,
+      0.23918874959277303
      ],
      "outside_band": null,
      "position": null
@@ -2131,8 +2209,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.503759501245993,
-      0.346189643493806
+      -0.5108992336846755,
+      0.2882795174562827
      ],
      "outside_band": null,
      "position": null
@@ -2143,8 +2221,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.4358562711955337,
-      0.4088227472244877
+      -0.4546269710741906,
+      0.3719842652918883
      ],
      "outside_band": null,
      "position": null
@@ -2155,8 +2233,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.30098295339917613,
-      0.49061959656559806
+      -0.35266155556122414,
+      0.4685522560946638
      ],
      "outside_band": null,
      "position": null
@@ -2167,8 +2245,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.28827588837701745,
-      0.5937756294971386
+      -0.3379257707210888,
+      0.532579032327333
      ],
      "outside_band": null,
      "position": null
@@ -2179,8 +2257,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.32886730590736823,
-      0.529529871231924
+      -0.34274457864322116,
+      0.5161019205049785
      ],
      "outside_band": null,
      "position": null
@@ -2191,8 +2269,8 @@
      "real_win_rate": 0.45454545454545453,
      "real_mean_r": -0.08026385108310767,
      "band_mean_r": [
-      -0.3701554531017051,
-      0.4453388956025087
+      -0.3345242813498025,
+      0.40637488353157597
      ],
      "outside_band": false,
      "position": "inside"
@@ -2203,8 +2281,8 @@
      "real_win_rate": 0.3333333333333333,
      "real_mean_r": -0.2551928683909758,
      "band_mean_r": [
-      -0.327156937208217,
-      0.4512477901414385
+      -0.30325355346955724,
+      0.5170355174783211
      ],
      "outside_band": false,
      "position": "inside"
@@ -2215,8 +2293,8 @@
      "real_win_rate": 0.3888888888888889,
      "real_mean_r": -0.15027736387237764,
      "band_mean_r": [
-      -0.28656661122492555,
-      0.4057678404070714
+      -0.3017093210353166,
+      0.468609851750421
      ],
      "outside_band": false,
      "position": "inside"
@@ -2227,8 +2305,8 @@
      "real_win_rate": 0.3333333333333333,
      "real_mean_r": -0.28074349134485815,
      "band_mean_r": [
-      -0.28997575209823967,
-      0.3620942978401368
+      -0.33318714856278964,
+      0.36980720366407727
      ],
      "outside_band": false,
      "position": "inside"
@@ -2239,11 +2317,11 @@
      "real_win_rate": 0.2692307692307692,
      "real_mean_r": -0.31643301605110447,
      "band_mean_r": [
-      -0.3115062255247757,
-      0.25248865308453244
+      -0.36851618950599135,
+      0.2588979883281076
      ],
-     "outside_band": true,
-     "position": "below"
+     "outside_band": false,
+     "position": "inside"
     },
     {
      "date": "2026-09-09",
@@ -2251,11 +2329,11 @@
      "real_win_rate": 0.2413793103448276,
      "real_mean_r": -0.3605948968044737,
      "band_mean_r": [
-      -0.35327265843304256,
-      0.2128359073581896
+      -0.37262872890448073,
+      0.20343120238738596
      ],
-     "outside_band": true,
-     "position": "below"
+     "outside_band": false,
+     "position": "inside"
     },
     {
      "date": "2026-09-14",
@@ -2263,8 +2341,8 @@
      "real_win_rate": 0.25806451612903225,
      "real_mean_r": -0.3189641212359109,
      "band_mean_r": [
-      -0.3581407960333089,
-      0.19059801399656925
+      -0.35446833979032655,
+      0.17192823873332308
      ],
      "outside_band": false,
      "position": "inside"
@@ -2275,8 +2353,8 @@
      "real_win_rate": 0.25806451612903225,
      "real_mean_r": -0.3189641212359109,
      "band_mean_r": [
-      -0.3275882279419741,
-      0.19921560821544237
+      -0.3477221071928145,
+      0.1604892624744041
      ],
      "outside_band": false,
      "position": "inside"
@@ -2287,8 +2365,8 @@
      "real_win_rate": 0.25806451612903225,
      "real_mean_r": -0.3189641212359109,
      "band_mean_r": [
-      -0.33961032875089686,
-      0.17566519780950915
+      -0.3351265233978778,
+      0.13525232501878992
      ],
      "outside_band": false,
      "position": "inside"
@@ -2299,8 +2377,8 @@
      "real_win_rate": 0.25806451612903225,
      "real_mean_r": -0.3189641212359109,
      "band_mean_r": [
-      -0.36708427867270477,
-      0.15873768308008807
+      -0.35793079268380934,
+      0.10704556382137359
      ],
      "outside_band": false,
      "position": "inside"
@@ -2311,8 +2389,8 @@
      "real_win_rate": 0.25806451612903225,
      "real_mean_r": -0.3189641212359109,
      "band_mean_r": [
-      -0.3418425514303895,
-      0.16057550930254763
+      -0.371296645360568,
+      0.12381448826884404
      ],
      "outside_band": false,
      "position": "inside"
@@ -2323,8 +2401,8 @@
      "real_win_rate": 0.25806451612903225,
      "real_mean_r": -0.3189641212359109,
      "band_mean_r": [
-      -0.35137720870820394,
-      0.14717064602040464
+      -0.37367113041892125,
+      0.1214192924421891
      ],
      "outside_band": false,
      "position": "inside"
@@ -2335,8 +2413,8 @@
      "real_win_rate": 0.23333333333333334,
      "real_mean_r": -0.36747338652564043,
      "band_mean_r": [
-      -0.39724082961827023,
-      0.094237616529883
+      -0.4088185228228087,
+      0.052570562211650795
      ],
      "outside_band": false,
      "position": "inside"
@@ -2347,8 +2425,8 @@
      "real_win_rate": 0.2222222222222222,
      "real_mean_r": -0.3774127659332874,
      "band_mean_r": [
-      -0.4821659375998656,
-      0.051524286452689735
+      -0.46174922048308764,
+      -0.004564357908809533
      ],
      "outside_band": false,
      "position": "inside"
@@ -2359,8 +2437,8 @@
      "real_win_rate": 0.3076923076923077,
      "real_mean_r": -0.257946182780111,
      "band_mean_r": [
-      -0.4898983489640106,
-      0.026337808175580752
+      -0.46204888420934603,
+      -0.0008339728742621309
      ],
      "outside_band": false,
      "position": "inside"
@@ -2371,8 +2449,8 @@
      "real_win_rate": 0.25,
      "real_mean_r": -0.2963747028967028,
      "band_mean_r": [
-      -0.4890938370657831,
-      0.056826738496391034
+      -0.4286543320799763,
+      0.009111651150289864
      ],
      "outside_band": false,
      "position": "inside"
@@ -2383,8 +2461,8 @@
      "real_win_rate": 0.2857142857142857,
      "real_mean_r": -0.24912291032092113,
      "band_mean_r": [
-      -0.47639492895165664,
-      0.03632722329865295
+      -0.4490871747941109,
+      0.014997240137829245
      ],
      "outside_band": false,
      "position": "inside"
@@ -2395,8 +2473,8 @@
      "real_win_rate": 0.2222222222222222,
      "real_mean_r": -0.35302675516117676,
      "band_mean_r": [
-      -0.5050826473482025,
-      0.038587631359626146
+      -0.4810934903258376,
+      0.003526183379655495
      ],
      "outside_band": false,
      "position": "inside"
@@ -2407,8 +2485,8 @@
      "real_win_rate": 0.26666666666666666,
      "real_mean_r": -0.21092405495746377,
      "band_mean_r": [
-      -0.5015092295621284,
-      0.04623668743479652
+      -0.49121864384925923,
+      0.004970490958400065
      ],
      "outside_band": false,
      "position": "inside"
@@ -2419,8 +2497,8 @@
      "real_win_rate": 0.4,
      "real_mean_r": -0.08322157252752617,
      "band_mean_r": [
-      -0.5081735160307287,
-      0.09199657366634412
+      -0.4690992561776895,
+      0.035909302463087434
      ],
      "outside_band": false,
      "position": "inside"
@@ -2431,8 +2509,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.4628151350639442,
-      0.18483474906509534
+      -0.4311895385667056,
+      0.1932285961684013
      ],
      "outside_band": null,
      "position": null
@@ -2443,8 +2521,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.4072335065879963,
-      0.31581442530671483
+      -0.3915854464767188,
+      0.31890692237742324
      ],
      "outside_band": null,
      "position": null
@@ -2455,48 +2533,60 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.4018163492588123,
-      0.41586855491316693
+      -0.3475408681666045,
+      0.3180783607786694
      ],
      "outside_band": null,
      "position": null
+    },
+    {
+     "date": "2026-12-08",
+     "real_n": 8,
+     "real_win_rate": 0.375,
+     "real_mean_r": -0.23581456872784398,
+     "band_mean_r": [
+      -0.40510905905643546,
+      0.36181234519390704
+     ],
+     "outside_band": false,
+     "position": "inside"
     }
    ],
    "verdict": {
     "verdict": "no edge ever distinguishable from noise",
-    "reason": "2/46 scored windows (4%) were ABOVE the random-entry noise band (edge needs >= 15% and whole-sample p < 0.05). CUSUM change-point test p=0.1805. Whole-sample mean R vs random-entry replicates: one-sided p=0.896. 2/46 windows (4%) were BELOW the band, i.e. worse than random entry -- not edge. Rolling windows overlap, so these fractions are descriptive, not independent tests.",
+    "reason": "1/47 scored windows (2%) were ABOVE the random-entry noise band (edge needs >= 15% and whole-sample p < 0.05). CUSUM change-point test p=0.1605. Whole-sample mean R vs random-entry replicates: one-sided p=0.905. Rolling windows overlap, so these fractions are descriptive, not independent tests.",
     "changepoint": {
      "changepoint_index": 13,
-     "statistic": 8.014408298522048,
-     "p_value": 0.1805,
+     "statistic": 8.176348804058135,
+     "p_value": 0.1605,
      "significant": false,
      "mean_before": 0.3321634228421962,
-     "mean_after": -0.38089796712655766,
-     "n": 71
+     "mean_after": -0.38589999671794467,
+     "n": 75
     },
     "band_summary": {
-     "n_scored_windows": 46,
-     "n_outside_band": 4,
-     "fraction_outside_band": 0.08695652173913043,
-     "n_above_band": 2,
-     "n_below_band": 2,
-     "fraction_above_band": 0.043478260869565216,
-     "fraction_below_band": 0.043478260869565216
+     "n_scored_windows": 47,
+     "n_outside_band": 1,
+     "fraction_outside_band": 0.02127659574468085,
+     "n_above_band": 1,
+     "n_below_band": 0,
+     "fraction_above_band": 0.02127659574468085,
+     "fraction_below_band": 0.0
     },
     "edge_threshold_fraction_above": 0.15,
-    "edge_p": 0.8955223880597015,
+    "edge_p": 0.9054726368159204,
     "replicate_mean_r_p5_p50_p95": [
-     -0.27520188362312714,
-     -0.12070013908742258,
-     0.059988293918361836
+     -0.27757328736777803,
+     -0.1289930146641532,
+     0.051813582583151795
     ]
    },
    "hypotheses": [],
    "calibration": {
-    "fraction_above": 0.043478260869565216,
-    "fraction_below": 0.043478260869565216,
-    "fraction_outside": 0.08695652173913043,
-    "n_scored_windows": 46,
+    "fraction_above": 0.02127659574468085,
+    "fraction_below": 0.0,
+    "fraction_outside": 0.02127659574468085,
+    "n_scored_windows": 47,
     "expected_each_side": 0.05,
     "note": "A random-entry series compared with a band built from re-randomised versions of itself should sit outside a 5-95% band ~10% of the time (5% each side). v1 reported 54% here because replicate windows were paired with real windows by list index although they started on different dates. Rolling windows overlap, so the realised rate on one short history can still wander well away from 10%."
    }
@@ -2762,59 +2852,59 @@
      },
      {
       "date": "2026-02-11",
-      "equity": 1.0354254180724152
+      "equity": 1.0354253136103988
      },
      {
       "date": "2026-02-12",
-      "equity": 1.0387626931009437
+      "equity": 1.03876248741422
      },
      {
       "date": "2026-02-13",
-      "equity": 1.0249004764840604
+      "equity": 1.0249003730838844
      },
      {
       "date": "2026-02-18",
-      "equity": 1.0367090164335497
+      "equity": 1.0367088109540172
      },
      {
       "date": "2026-02-20",
-      "equity": 1.0453087118122426
+      "equity": 1.04530860635312
      },
      {
       "date": "2026-02-24",
-      "equity": 1.0396612018649354
+      "equity": 1.039661096975579
      },
      {
       "date": "2026-03-05",
-      "equity": 1.0367090164335497
+      "equity": 1.0367088109540172
      },
      {
       "date": "2026-04-22",
-      "equity": 1.02672150536235
+      "equity": 1.026721401778454
      },
      {
       "date": "2026-08-19",
-      "equity": 1.0588560568984255
+      "equity": 1.0588559500725385
      },
      {
       "date": "2026-08-20",
-      "equity": 1.0619914549859317
+      "equity": 1.0619913478437204
      },
      {
       "date": "2026-08-24",
-      "equity": 1.0651267521854113
+      "equity": 1.0651266447268861
      },
      {
       "date": "2026-09-01",
-      "equity": 1.0632978540410547
+      "equity": 1.0632977467670435
      },
      {
       "date": "2026-09-09",
-      "equity": 1.0518013607575238
+      "equity": 1.051801254643371
      },
      {
       "date": "2026-12-07",
-      "equity": 1.0843348235503727
+      "equity": 1.0843347141539834
      }
     ],
     "method": "1 + 0.01 x cumulative net R"
@@ -3204,8 +3294,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      0.2171768198714525,
-      0.43794868985685853
+      0.22595574443154462,
+      0.44141562725218864
      ],
      "outside_band": null,
      "position": null
@@ -3216,8 +3306,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      0.2179745871039384,
-      0.5755781141910238
+      0.1758802421804884,
+      0.4448605446299632
      ],
      "outside_band": null,
      "position": null
@@ -3228,8 +3318,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.3096851634693223,
-      0.579337429708648
+      -0.4449855276000867,
+      0.3418774918236028
      ],
      "outside_band": null,
      "position": null
@@ -3240,11 +3330,11 @@
      "real_win_rate": 0.625,
      "real_mean_r": 0.6208558016057836,
      "band_mean_r": [
-      -0.43195816167774304,
-      0.6202970010215402
+      -0.32331238852655036,
+      0.6796308847541921
      ],
-     "outside_band": true,
-     "position": "above"
+     "outside_band": false,
+     "position": "inside"
     },
     {
      "date": "2026-02-26",
@@ -3252,8 +3342,8 @@
      "real_win_rate": 0.6666666666666666,
      "real_mean_r": 0.588111050996457,
      "band_mean_r": [
-      -0.4282611768350923,
-      0.6444592930903914
+      -0.5835475457417317,
+      0.7049649338618852
      ],
      "outside_band": false,
      "position": "inside"
@@ -3264,8 +3354,8 @@
      "real_win_rate": 0.6666666666666666,
      "real_mean_r": 0.588111050996457,
      "band_mean_r": [
-      -0.4522248762153561,
-      0.6700436975721382
+      -0.5642045685907497,
+      0.6958511452561461
      ],
      "outside_band": false,
      "position": "inside"
@@ -3276,8 +3366,8 @@
      "real_win_rate": 0.6,
      "real_mean_r": 0.42001684804228506,
      "band_mean_r": [
-      -0.5507680716332614,
-      0.5562778230293667
+      -0.5936248639527969,
+      0.6489047432350349
      ],
      "outside_band": false,
      "position": "inside"
@@ -3288,8 +3378,8 @@
      "real_win_rate": 0.6,
      "real_mean_r": 0.42001684804228506,
      "band_mean_r": [
-      -0.7173150137233336,
-      0.4666481058056081
+      -0.7103664821088831,
+      0.5251624315941449
      ],
      "outside_band": false,
      "position": "inside"
@@ -3300,8 +3390,8 @@
      "real_win_rate": 0.6,
      "real_mean_r": 0.42001684804228506,
      "band_mean_r": [
-      -0.7842808440374289,
-      0.4646628756990233
+      -0.7375484737024868,
+      0.47704291727657067
      ],
      "outside_band": false,
      "position": "inside"
@@ -3312,11 +3402,11 @@
      "real_win_rate": 0.6,
      "real_mean_r": 0.42001684804228506,
      "band_mean_r": [
-      -0.7943309889835477,
-      0.3994328883481328
+      -0.8030226314984608,
+      0.4622668173218756
      ],
-     "outside_band": true,
-     "position": "above"
+     "outside_band": false,
+     "position": "inside"
     },
     {
      "date": "2026-03-28",
@@ -3324,11 +3414,11 @@
      "real_win_rate": 0.6,
      "real_mean_r": 0.42001684804228506,
      "band_mean_r": [
-      -0.7931171582238732,
-      0.41975513032560696
+      -0.7881056093310606,
+      0.46491636530099956
      ],
-     "outside_band": true,
-     "position": "above"
+     "outside_band": false,
+     "position": "inside"
     },
     {
      "date": "2026-04-02",
@@ -3336,8 +3426,8 @@
      "real_win_rate": 0.6,
      "real_mean_r": 0.42001684804228506,
      "band_mean_r": [
-      -0.8610203020649196,
-      0.5500912530742454
+      -0.8408900252319109,
+      0.7090908985351865
      ],
      "outside_band": false,
      "position": "inside"
@@ -3348,8 +3438,8 @@
      "real_win_rate": 0.6,
      "real_mean_r": 0.42001684804228506,
      "band_mean_r": [
-      -0.945008506997444,
-      0.5427711142867537
+      -0.9284299170703052,
+      0.538482381012619
      ],
      "outside_band": false,
      "position": "inside"
@@ -3360,8 +3450,8 @@
      "real_win_rate": 0.6,
      "real_mean_r": 0.42001684804228506,
      "band_mean_r": [
-      -0.9281947589705662,
-      0.5496275355004516
+      -0.9618523860266888,
+      0.5187421038680624
      ],
      "outside_band": false,
      "position": "inside"
@@ -3372,8 +3462,8 @@
      "real_win_rate": 0.6,
      "real_mean_r": 0.42001684804228506,
      "band_mean_r": [
-      -0.8759784243715365,
-      0.5615749848566168
+      -0.845998431413247,
+      0.5367020873912167
      ],
      "outside_band": false,
      "position": "inside"
@@ -3384,8 +3474,8 @@
      "real_win_rate": 0.5,
      "real_mean_r": 0.23092064684833175,
      "band_mean_r": [
-      -0.9258897404916393,
-      0.4528794281496681
+      -0.8789376323509467,
+      0.422346206283729
      ],
      "outside_band": false,
      "position": "inside"
@@ -3396,8 +3486,8 @@
      "real_win_rate": 0.375,
      "real_mean_r": -0.08882503326225388,
      "band_mean_r": [
-      -0.9798105294473972,
-      0.1883501538916555
+      -0.9693329814620767,
+      0.24919995368601805
      ],
      "outside_band": false,
      "position": "inside"
@@ -3408,8 +3498,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.9853555754262824,
-      0.22057013073994372
+      -0.7619032968524558,
+      0.14442581015687272
      ],
      "outside_band": null,
      "position": null
@@ -3420,8 +3510,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -1.076958252725459,
-      0.08084534976269755
+      -0.9802070097422887,
+      0.19913910858376993
      ],
      "outside_band": null,
      "position": null
@@ -3432,8 +3522,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.9500608747089928,
-      0.07530799811641063
+      -1.1207015100556088,
+      -0.6331614295155675
      ],
      "outside_band": null,
      "position": null
@@ -3443,10 +3533,7 @@
      "real_n": 2,
      "real_win_rate": null,
      "real_mean_r": null,
-     "band_mean_r": [
-      -0.26654159308639075,
-      0.13994380674121573
-     ],
+     "band_mean_r": null,
      "outside_band": null,
      "position": null
     },
@@ -3455,10 +3542,7 @@
      "real_n": 1,
      "real_win_rate": null,
      "real_mean_r": null,
-     "band_mean_r": [
-      0.1828681338703511,
-      0.1828681338703511
-     ],
+     "band_mean_r": null,
      "outside_band": null,
      "position": null
     },
@@ -3816,7 +3900,7 @@
    ],
    "verdict": {
     "verdict": "no edge ever distinguishable from noise",
-    "reason": "Only 18 trades (< 30): too few to call an edge, even though 3/14 overlapping windows (21%) sat ABOVE the random-entry band -- suggestive at most. CUSUM change-point test p=0.0270. Whole-sample mean R vs random-entry replicates: one-sided p=0.388. Calibration: the random-entry baseline itself sat above its own band in 4% and below in 4% of its windows (expected ~5% each). Rolling windows overlap, so these fractions are descriptive, not independent tests.",
+    "reason": "0/14 scored windows (0%) were ABOVE the random-entry noise band (edge needs >= 15% and whole-sample p < 0.05). CUSUM change-point test p=0.0270. Whole-sample mean R vs random-entry replicates: one-sided p=0.468. Calibration: the random-entry baseline itself sat above its own band in 2% and below in 0% of its windows (expected ~5% each). Rolling windows overlap, so these fractions are descriptive, not independent tests.",
     "changepoint": {
      "changepoint_index": 8,
      "statistic": 5.982138252791153,
@@ -3828,19 +3912,19 @@
     },
     "band_summary": {
      "n_scored_windows": 14,
-     "n_outside_band": 3,
-     "fraction_outside_band": 0.21428571428571427,
-     "n_above_band": 3,
+     "n_outside_band": 0,
+     "fraction_outside_band": 0.0,
+     "n_above_band": 0,
      "n_below_band": 0,
-     "fraction_above_band": 0.21428571428571427,
+     "fraction_above_band": 0.0,
      "fraction_below_band": 0.0
     },
     "edge_threshold_fraction_above": 0.15,
-    "edge_p": 0.3880597014925373,
+    "edge_p": 0.46766169154228854,
     "replicate_mean_r_p5_p50_p95": [
-     -0.5395147600317186,
-     -0.1624436975083986,
-     0.3220161301203724
+     -0.5620457917907599,
+     -0.10016920652385375,
+     0.3919268242743445
     ]
    },
    "hypotheses": [
@@ -3848,7 +3932,7 @@
      "changepoint_date": "2026-02-24",
      "axjo_volatility_context": {
       "annualized_vol_before": 0.16672222252351365,
-      "annualized_vol_after": 0.16662175433317597,
+      "annualized_vol_after": 0.16662175433317594,
       "axjo_return_before_window": 0.009025252621229995,
       "axjo_return_after_window": -0.07125671147931534
      },
@@ -3889,12 +3973,12 @@
   },
   "MEAN_REVERSION": {
    "archetype": "MEAN_REVERSION",
-   "n_trades": 128,
+   "n_trades": 134,
    "stats": {
-    "n": 128,
-    "mean_r": -0.015057525735793142,
-    "winrate": 0.3671875,
-    "mean_r_gross": 0.03415739584997748
+    "n": 134,
+    "mean_r": -0.04379233828627089,
+    "winrate": 0.35074626865671643,
+    "mean_r_gross": 0.004821263877594273
    },
    "trades": [
     {
@@ -5176,6 +5260,66 @@
      "ret": -0.001039427175695479,
      "r_gross": 0.0,
      "exit_reason": "stop_at_fill"
+    },
+    {
+     "date": "2026-12-09",
+     "symbol": "GYG.AX",
+     "r_5d": -0.02775616404101061,
+     "ret_5d": -0.0014305014627608375,
+     "r": -0.02775616404101061,
+     "ret": -0.0014305014627608375,
+     "r_gross": 5.322833385082405e-07,
+     "exit_reason": "time"
+    },
+    {
+     "date": "2026-12-09",
+     "symbol": "WOW.AX",
+     "r_5d": -0.3176345567725337,
+     "ret_5d": -0.008840881358436112,
+     "r": -0.3176345567725337,
+     "ret": -0.008840881358436112,
+     "r_gross": -0.2792802415452561,
+     "exit_reason": "stop"
+    },
+    {
+     "date": "2026-12-10",
+     "symbol": "WOW.AX",
+     "r_5d": -0.8091166407706405,
+     "ret_5d": -0.025973185326965655,
+     "r": -0.8091166407706405,
+     "ret": -0.025973185326965655,
+     "r_gross": -0.7759989013671884,
+     "exit_reason": "stop"
+    },
+    {
+     "date": "2026-12-11",
+     "symbol": "WOW.AX",
+     "r_5d": -0.7529989013671866,
+     "ret_5d": -0.024327957097915433,
+     "r": -0.7529989013671866,
+     "ret": -0.024327957097915433,
+     "r_gross": -0.7199989013671881,
+     "exit_reason": "stop"
+    },
+    {
+     "date": "2026-12-14",
+     "symbol": "REH.AX",
+     "r_5d": -0.9910929814473393,
+     "ret_5d": -0.03327279670579876,
+     "r": -0.9910929814473393,
+     "ret": -0.03327279670579876,
+     "r_gross": -0.9508197972031902,
+     "exit_reason": "stop"
+    },
+    {
+     "date": "2026-12-15",
+     "symbol": "REH.AX",
+     "r_5d": -1.042210791780066,
+     "ret_5d": -0.033396809902344754,
+     "r": -1.042210791780066,
+     "ret": -0.033396809902344754,
+     "r_gross": -1.0,
+     "exit_reason": "stop"
     }
    ],
    "equity_curve": {
@@ -5555,6 +5699,26 @@
      {
       "date": "2026-11-30",
       "equity": 0.9807263670581846
+     },
+     {
+      "date": "2026-12-09",
+      "equity": 0.9772724598500492
+     },
+     {
+      "date": "2026-12-10",
+      "equity": 0.9691812934423428
+     },
+     {
+      "date": "2026-12-11",
+      "equity": 0.961651304428671
+     },
+     {
+      "date": "2026-12-14",
+      "equity": 0.9517403746141976
+     },
+     {
+      "date": "2026-12-15",
+      "equity": 0.941318266696397
      }
     ],
     "benchmark": [
@@ -5564,375 +5728,395 @@
      },
      {
       "date": "2026-02-20",
-      "equity": 1.0147021507782572
+      "equity": 1.0147022501521406
      },
      {
       "date": "2026-02-23",
-      "equity": 1.0083477990060674
+      "equity": 1.0083477998236012
      },
      {
       "date": "2026-02-24",
-      "equity": 1.0092199995005364
+      "equity": 1.0092200983375306
      },
      {
       "date": "2026-02-25",
-      "equity": 1.0206825904139232
+      "equity": 1.020682690373495
      },
      {
       "date": "2026-03-04",
-      "equity": 0.9977572127190846
+      "equity": 0.9977573104334815
      },
      {
       "date": "2026-03-10",
-      "equity": 0.9788187294920014
+      "equity": 0.9788188253516763
      },
      {
       "date": "2026-03-11",
-      "equity": 0.9851730812641912
+      "equity": 0.9851731777461734
      },
      {
       "date": "2026-03-13",
-      "equity": 0.9707200746649065
+      "equity": 0.9707202676654895
      },
      {
       "date": "2026-03-16",
-      "equity": 0.9674806127340685
+      "equity": 0.9674807074833556
      },
      {
       "date": "2026-03-17",
-      "equity": 0.9710938888673978
+      "equity": 0.9710939839705477
      },
      {
       "date": "2026-03-20",
-      "equity": 0.9500372883829181
+      "equity": 0.95003738142391
      },
      {
       "date": "2026-03-23",
-      "equity": 0.9435583645212421
+      "equity": 0.9435584569277269
      },
      {
       "date": "2026-03-26",
-      "equity": 0.9607524467593873
+      "equity": 0.960752540849758
      },
      {
       "date": "2026-03-27",
-      "equity": 0.9606277767358685
+      "equity": 0.9606278708140297
      },
      {
       "date": "2026-03-30",
-      "equity": 0.9538501540747168
+      "equity": 0.9538502474891181
      },
      {
       "date": "2026-03-31",
-      "equity": 0.9563608888688668
+      "equity": 0.9563609825291545
      },
      {
       "date": "2026-04-01",
-      "equity": 0.977953776115946
+      "equity": 0.9779538718909124
      },
      {
       "date": "2026-04-10",
-      "equity": 1.0094643449119107
+      "equity": 1.0094644437728346
      },
      {
       "date": "2026-04-20",
-      "equity": 1.0097153498375029
+      "equity": 1.0097154487230087
      },
      {
       "date": "2026-04-21",
-      "equity": 1.0087109383990038
+      "equity": 1.0087110371861434
      },
      {
       "date": "2026-04-22",
-      "equity": 0.9966591763454055
+      "equity": 0.9966592739522674
      },
      {
       "date": "2026-04-24",
-      "equity": 0.9908843002441985
+      "equity": 0.9908843972855034
      },
      {
       "date": "2026-04-27",
-      "equity": 0.9876202568711742
+      "equity": 0.9876203535928181
      },
      {
       "date": "2026-04-29",
-      "equity": 0.9817199272741873
+      "equity": 0.9817200234179881
      },
      {
       "date": "2026-04-30",
-      "equity": 0.9766983597518547
+      "equity": 0.9766984554038731
      },
      {
       "date": "2026-05-04",
-      "equity": 0.9804646088441287
+      "equity": 0.980464704864991
      },
      {
       "date": "2026-05-05",
-      "equity": 0.9783304304053833
+      "equity": 0.9783305262172369
      },
      {
       "date": "2026-05-06",
-      "equity": 0.9916376088230728
+      "equity": 0.9916377059381523
      },
      {
       "date": "2026-05-07",
-      "equity": 1.0013041875123336
+      "equity": 1.0013042855741001
      },
      {
       "date": "2026-05-08",
-      "equity": 0.9874948033753944
+      "equity": 0.9874949000847522
      },
      {
       "date": "2026-05-11",
-      "equity": 0.9838542036469654
+      "equity": 0.9838542999997846
      },
      {
       "date": "2026-05-15",
-      "equity": 0.9754429433877634
+      "equity": 0.9754430389168338
      },
      {
       "date": "2026-05-18",
-      "equity": 0.9632657278383854
+      "equity": 0.9632658221748918
      },
      {
       "date": "2026-05-19",
-      "equity": 0.9725556522382088
+      "equity": 0.9725557474845151
      },
      {
       "date": "2026-05-20",
-      "equity": 0.9613826522592647
+      "equity": 0.9613827464113539
      },
      {
       "date": "2026-05-22",
-      "equity": 0.9794601974056295
+      "equity": 0.9794602933281259
      },
      {
       "date": "2026-05-28",
-      "equity": 0.9730577600234258
+      "equity": 0.9730578553189055
      },
      {
       "date": "2026-06-01",
-      "equity": 0.9881224625904237
+      "equity": 0.9881225593612507
      },
      {
       "date": "2026-06-02",
-      "equity": 0.9874948033753944
+      "equity": 0.9874949000847522
      },
      {
       "date": "2026-06-05",
-      "equity": 0.9758196956112333
+      "equity": 0.9758197911772005
      },
      {
       "date": "2026-06-10",
-      "equity": 0.9788325381906002
+      "equity": 0.9788326340516273
      },
      {
       "date": "2026-06-11",
-      "equity": 0.9761962519666378
+      "equity": 0.9761963475694827
      },
      {
       "date": "2026-06-16",
-      "equity": 1.0087109383990038
+      "equity": 1.0087110371861434
      },
      {
       "date": "2026-06-17",
-      "equity": 1.014234711640586
+      "equity": 1.0142348109686912
      },
      {
       "date": "2026-06-19",
-      "equity": 0.9994210139991803
+      "equity": 0.99942111187652
      },
      {
       "date": "2026-06-22",
-      "equity": 0.997789139213717
+      "equity": 0.9977892369312407
      },
      {
       "date": "2026-06-23",
-      "equity": 0.9947761007662849
+      "equity": 0.9947761981887294
      },
      {
       "date": "2026-06-24",
-      "equity": 0.996533624915593
+      "equity": 0.9965337225101591
      },
      {
       "date": "2026-06-25",
-      "equity": 0.9915120573932604
+      "equity": 0.9915121544960441
      },
      {
       "date": "2026-06-26",
-      "equity": 0.9923909174019472
+      "equity": 0.9923910145908013
      },
      {
       "date": "2026-06-29",
-      "equity": 0.9991921421649591
+      "equity": 0.9991922400198845
      },
      {
       "date": "2026-07-01",
-      "equity": 0.9880322653463853
+      "equity": 0.9880323621083789
      },
      {
       "date": "2026-07-02",
-      "equity": 0.9881589919845891
+      "equity": 0.9881590887589935
      },
      {
       "date": "2026-07-03",
-      "equity": 1.0017284377416216
+      "equity": 1.0017285358449368
      },
      {
       "date": "2026-07-10",
-      "equity": 0.996655748654264
+      "equity": 0.9966558462607902
      },
      {
       "date": "2026-07-21",
-      "equity": 0.9950071271492236
+      "equity": 0.9950072245942936
      },
      {
       "date": "2026-07-27",
-      "equity": 1.0074352496901613
+      "equity": 1.0074353483523675
      },
      {
       "date": "2026-07-30",
-      "equity": 1.0152977855646215
+      "equity": 1.0152978849968377
      },
      {
       "date": "2026-07-31",
-      "equity": 1.0173269787204038
+      "equity": 1.017327078351347
      },
      {
       "date": "2026-08-07",
-      "equity": 1.049284812243321
+      "equity": 1.0492849150040242
      },
      {
       "date": "2026-08-11",
-      "equity": 1.0478898398827534
+      "equity": 1.047889942506841
      },
      {
       "date": "2026-08-17",
-      "equity": 1.0281063818222684
+      "equity": 1.0281064825088821
      },
      {
       "date": "2026-08-18",
-      "equity": 1.0291209784001594
+      "equity": 1.0291210791861367
      },
      {
       "date": "2026-08-19",
-      "equity": 1.0278528306118282
+      "equity": 1.0278529312736107
      },
      {
       "date": "2026-08-20",
-      "equity": 1.0308964244774363
+      "equity": 1.0308965254372902
      },
      {
       "date": "2026-08-21",
-      "equity": 1.0283599330327085
+      "equity": 1.0283600337441536
      },
      {
       "date": "2026-08-24",
-      "equity": 1.0339399204090116
+      "equity": 1.0339400216669274
      },
      {
       "date": "2026-08-25",
-      "equity": 1.041422178434828
+      "equity": 1.0414222804255118
      },
      {
       "date": "2026-09-04",
-      "equity": 1.0314036248323493
+      "equity": 1.0314037258418753
      },
      {
       "date": "2026-09-07",
-      "equity": 1.0311499756878764
+      "equity": 1.0311500766725616
      },
      {
       "date": "2026-09-09",
-      "equity": 1.0210046954471936
+      "equity": 1.0210047954383106
      },
      {
       "date": "2026-09-10",
-      "equity": 1.0088302220507288
+      "equity": 1.0088303208495504
      },
      {
       "date": "2026-09-11",
-      "equity": 1.001221139452676
+      "equity": 1.0012212375063094
      },
      {
       "date": "2026-09-14",
-      "equity": 1.0010944128144723
+      "equity": 1.0010945108556948
      },
      {
       "date": "2026-09-21",
-      "equity": 1.0002066408088175
+      "equity": 1.000206738763097
      },
      {
       "date": "2026-09-23",
-      "equity": 1.0046452070349934
+      "equity": 1.0046453054239595
      },
      {
       "date": "2026-10-07",
-      "equity": 1.001239942786938
+      "equity": 1.001240040842413
      },
      {
       "date": "2026-10-08",
-      "equity": 0.9931530400437569
+      "equity": 0.9931531373072486
      },
      {
       "date": "2026-10-09",
-      "equity": 0.9998279299046955
+      "equity": 0.9998280278218862
      },
      {
       "date": "2026-10-12",
-      "equity": 1.007273070932151
+      "equity": 1.0072731695784742
      },
      {
       "date": "2026-10-16",
-      "equity": 1.009712020080394
+      "equity": 1.0097121189655736
      },
      {
       "date": "2026-10-21",
-      "equity": 1.0112523265453623
+      "equity": 1.0112524255813904
      },
      {
       "date": "2026-10-22",
-      "equity": 1.0085566922976352
+      "equity": 1.008556791069669
      },
      {
       "date": "2026-10-23",
-      "equity": 1.008813377397119
+      "equity": 1.0088134761942908
      },
      {
       "date": "2026-10-26",
-      "equity": 1.0106105648296364
+      "equity": 1.010610663802814
      },
      {
       "date": "2026-11-09",
-      "equity": 1.0362833838754553
+      "equity": 1.036283485362876
      },
      {
       "date": "2026-11-16",
-      "equity": 1.0416746523709095
+      "equity": 1.041674754386319
      },
      {
       "date": "2026-11-18",
-      "equity": 1.0157450502915741
+      "equity": 1.0157451497675927
      },
      {
       "date": "2026-11-19",
-      "equity": 1.0106105648296364
+      "equity": 1.010610663802814
      },
      {
       "date": "2026-11-20",
-      "equity": 0.988917001397029
+      "equity": 0.9889170982456683
      },
      {
       "date": "2026-11-23",
-      "equity": 0.9858362905330599
+      "equity": 0.9858363870799928
      },
      {
       "date": "2026-11-27",
-      "equity": 1.0167719865575746
+      "equity": 1.0167720861341654
      },
      {
       "date": "2026-11-30",
-      "equity": 1.0269127618327571
+      "equity": 1.0269128624024748
+     },
+     {
+      "date": "2026-12-09",
+      "equity": 1.0461674785725212
+     },
+     {
+      "date": "2026-12-10",
+      "equity": 1.047194414939094
+     },
+     {
+      "date": "2026-12-11",
+      "equity": 1.0219066700329862
+     },
+     {
+      "date": "2026-12-14",
+      "equity": 1.0201095803585052
+     },
+     {
+      "date": "2026-12-15",
+      "equity": 1.0176706309714059
      }
     ],
     "method": "1 + 0.01 x cumulative net R"
@@ -6285,17 +6469,35 @@
      "n": 25,
      "win_rate": 0.4,
      "mean_r": 0.27774462623037366
+    },
+    {
+     "date": "2026-12-04",
+     "n": 26,
+     "win_rate": 0.38461538461538464,
+     "mean_r": 0.2657613003855918
+    },
+    {
+     "date": "2026-12-09",
+     "n": 26,
+     "win_rate": 0.3076923076923077,
+     "mean_r": 0.16007070174909593
+    },
+    {
+     "date": "2026-12-14",
+     "n": 29,
+     "win_rate": 0.27586206896551724,
+     "mean_r": 0.05546999041004581
     }
    ],
    "changepoint": {
-    "changepoint_index": 71,
-    "changepoint_date": "2026-07-02",
-    "statistic": 8.456120711748033,
-    "p_value": 0.5825,
+    "changepoint_index": 31,
+    "changepoint_date": "2026-04-30",
+    "statistic": 7.118818213648436,
+    "p_value": 0.8185,
     "significant": false,
-    "mean_before": -0.13250364673229365,
-    "mean_after": 0.13594462983113612,
-    "n": 128
+    "mean_before": 0.17867073089024268,
+    "mean_after": -0.11358467371419666,
+    "n": 134
    },
    "noise_band": [
     {
@@ -6304,8 +6506,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.8815398620703865,
-      -0.05266241715149002
+      -0.8847003019260774,
+      0.1786479121067247
      ],
      "outside_band": null,
      "position": null
@@ -6316,8 +6518,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -0.918260808105833,
-      0.09402431613273968
+      -1.0100164343500813,
+      0.05270222027800121
      ],
      "outside_band": null,
      "position": null
@@ -6328,8 +6530,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -1.0836073589867632,
-      0.3816891908404196
+      -1.0831088752109825,
+      0.2691570641164644
      ],
      "outside_band": null,
      "position": null
@@ -6340,8 +6542,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -1.0755371278891568,
-      0.19623498146495633
+      -1.0805589475955029,
+      0.4300522952201277
      ],
      "outside_band": null,
      "position": null
@@ -6352,8 +6554,8 @@
      "real_win_rate": null,
      "real_mean_r": null,
      "band_mean_r": [
-      -1.0803548103663576,
-      0.21930300378175563
+      -1.0490706978436373,
+      0.21897803806539057
      ],
      "outside_band": null,
      "position": null
@@ -6364,8 +6566,8 @@
      "real_win_rate": 0.2222222222222222,
      "real_mean_r": -0.27470062480012253,
      "band_mean_r": [
-      -1.0314873386469963,
-      0.16374944654501977
+      -1.0519554371792172,
+      0.13342787110101878
      ],
      "outside_band": false,
      "position": "inside"
@@ -6376,8 +6578,8 @@
      "real_win_rate": 0.15384615384615385,
      "real_mean_r": -0.4005254380822127,
      "band_mean_r": [
-      -1.046077948328631,
-      0.1104853638371381
+      -1.0969141141279055,
+      0.0731070114006588
      ],
      "outside_band": false,
      "position": "inside"
@@ -6388,8 +6590,8 @@
      "real_win_rate": 0.23529411764705882,
      "real_mean_r": -0.1466775957335398,
      "band_mean_r": [
-      -1.0070129726681798,
-      0.059615663267050485
+      -1.0221108409218775,
+      0.06401471163519581
      ],
      "outside_band": false,
      "position": "inside"
@@ -6400,8 +6602,8 @@
      "real_win_rate": 0.21052631578947367,
      "real_mean_r": -0.22885028400511778,
      "band_mean_r": [
-      -0.9008527909011719,
-      0.428902736711548
+      -0.8523459267947949,
+      0.5030402433584156
      ],
      "outside_band": false,
      "position": "inside"
@@ -6412,8 +6614,8 @@
      "real_win_rate": 0.2727272727272727,
      "real_mean_r": -0.005036081748657934,
      "band_mean_r": [
-      -0.7458257933033675,
-      0.6432748631845383
+      -0.7546699971265105,
+      0.6386926177715783
      ],
      "outside_band": false,
      "position": "inside"
@@ -6424,8 +6626,8 @@
      "real_win_rate": 0.2727272727272727,
      "real_mean_r": -0.005036081748657934,
      "band_mean_r": [
-      -0.7573698265539197,
-      0.6311092511623634
+      -0.7225966025035182,
+      0.5881903281953332
      ],
      "outside_band": false,
      "position": "inside"
@@ -6436,8 +6638,8 @@
      "real_win_rate": 0.2608695652173913,
      "real_mean_r": -0.0194551729115097,
      "band_mean_r": [
-      -0.6663176512733996,
-      0.5314288206919714
+      -0.6855616091359755,
+      0.539706075174792
      ],
      "outside_band": false,
      "position": "inside"
@@ -6448,8 +6650,8 @@
      "real_win_rate": 0.2608695652173913,
      "real_mean_r": -0.0194551729115097,
      "band_mean_r": [
-      -0.6701929008566797,
-      0.43587290107489435
+      -0.679695655341818,
+      0.5978954880210491
      ],
      "outside_band": false,
      "position": "inside"
@@ -6460,8 +6662,8 @@
      "real_win_rate": 0.3333333333333333,
      "real_mean_r": 0.041656054827792444,
      "band_mean_r": [
-      -0.6575021848538658,
-      0.4165201693523624
+      -0.6725747551787323,
+      0.47631703972504896
      ],
      "outside_band": false,
      "position": "inside"
@@ -6472,8 +6674,8 @@
      "real_win_rate": 0.4,
      "real_mean_r": 0.1276728015466492,
      "band_mean_r": [
-      -0.6592754137594912,
-      0.40608693627453696
+      -0.7417761634053018,
+      0.420976148300761
      ],
      "outside_band": false,
      "position": "inside"
@@ -6484,8 +6686,8 @@
      "real_win_rate": 0.45161290322580644,
      "real_mean_r": 0.1857812595957313,
      "band_mean_r": [
-      -0.6770414533443517,
-      0.38294657741387905
+      -0.7185538039762949,
+      0.3877661950151842
      ],
      "outside_band": false,
      "position": "inside"
@@ -6496,8 +6698,8 @@
      "real_win_rate": 0.40540540540540543,
      "real_mean_r": 0.0242720180918738,
      "band_mean_r": [
-      -0.6830386427070652,
-      0.3145273881969818
+      -0.7362911679417768,
+      0.3113104541330597
      ],
      "outside_band": false,
      "position": "inside"
@@ -6508,8 +6710,8 @@
      "real_win_rate": 0.42857142857142855,
      "real_mean_r": 0.06648622924571392,
      "band_mean_r": [
-      -0.6429553187713362,
-      0.3512313670885972
+      -0.6515247169943882,
+      0.3510130686768887
      ],
      "outside_band": false,
      "position": "inside"
@@ -6520,8 +6722,8 @@
      "real_win_rate": 0.4722222222222222,
      "real_mean_r": 0.13875953892792084,
      "band_mean_r": [
-      -0.5555996301050926,
-      0.3261215256094711
+      -0.5791061831471987,
+      0.3307055913163765
      ],
      "outside_band": false,
      "position": "inside"
@@ -6532,8 +6734,8 @@
      "real_win_rate": 0.4634146341463415,
      "real_mean_r": 0.12984534675840168,
      "band_mean_r": [
-      -0.49993103672651057,
-      0.3640895123667711
+      -0.5213354959715223,
+      0.4061544479255776
      ],
      "outside_band": false,
      "position": "inside"
@@ -6544,8 +6746,8 @@
      "real_win_rate": 0.46153846153846156,
      "real_mean_r": 0.13842530037386047,
      "band_mean_r": [
-      -0.4573790493261758,
-      0.43131322150800544
+      -0.45613547736807036,
+      0.41609144537794074
      ],
      "outside_band": false,
      "position": "inside"
@@ -6556,8 +6758,8 @@
      "real_win_rate": 0.5135135135135135,
      "real_mean_r": 0.21729394996023677,
      "band_mean_r": [
-      -0.4099183783759445,
-      0.4425661916507261
+      -0.415465853371731,
+      0.47942362300415725
      ],
      "outside_band": false,
      "position": "inside"
@@ -6568,8 +6770,8 @@
      "real_win_rate": 0.5142857142857142,
      "real_mean_r": 0.16092318920742643,
      "band_mean_r": [
-      -0.45060551374793245,
-      0.3903092061468105
+      -0.4534694638169606,
+      0.4295984289319569
      ],
      "outside_band": false,
      "position": "inside"
@@ -6580,8 +6782,8 @@
      "real_win_rate": 0.5,
      "real_mean_r": 0.1458139719941215,
      "band_mean_r": [
-      -0.4508740548543277,
-      0.3275759145048227
+      -0.4807016297427507,
+      0.3372459202371675
      ],
      "outside_band": false,
      "position": "inside"
@@ -6592,8 +6794,8 @@
      "real_win_rate": 0.4444444444444444,
      "real_mean_r": -0.04820562255760313,
      "band_mean_r": [
-      -0.5001393412015134,
-      0.22703394488709971
+      -0.5507900340275266,
+      0.1784440819058309
      ],
      "outside_band": false,
      "position": "inside"
@@ -6604,8 +6806,8 @@
      "real_win_rate": 0.41025641025641024,
      "real_mean_r": -0.11560172431925868,
      "band_mean_r": [
-      -0.5384173506282998,
-      0.21189795172207593
+      -0.5676409912790248,
+      0.15260405681045702
      ],
      "outside_band": false,
      "position": "inside"
@@ -6616,8 +6818,8 @@
      "real_win_rate": 0.4,
      "real_mean_r": -0.16848636779960038,
      "band_mean_r": [
-      -0.5809157065209023,
-      0.14963360708290915
+      -0.5732308694795581,
+      0.10279478398758286
      ],
      "outside_band": false,
      "position": "inside"
@@ -6628,8 +6830,8 @@
      "real_win_rate": 0.3877551020408163,
      "real_mean_r": -0.18556721607674323,
      "band_mean_r": [
-      -0.5644077769026463,
-      0.1789342754674135
+      -0.5937723992825077,
+      0.05983173926198472
      ],
      "outside_band": false,
      "position": "inside"
@@ -6640,8 +6842,8 @@
      "real_win_rate": 0.3829787234042553,
      "real_mean_r": -0.16369776078047146,
      "band_mean_r": [
-      -0.5356032138969393,
-      0.16698095473895974
+      -0.5696248061258429,
+      0.14274256969350196
      ],
      "outside_band": false,
      "position": "inside"
@@ -6652,8 +6854,8 @@
      "real_win_rate": 0.35555555555555557,
      "real_mean_r": -0.17507718318940693,
      "band_mean_r": [
-      -0.5133667183052764,
-      0.189990301456455
+      -0.5082060993207023,
+      0.1657186944176673
      ],
      "outside_band": false,
      "position": "inside"
@@ -6664,8 +6866,8 @@
      "real_win_rate": 0.32558139534883723,
      "real_mean_r": -0.22711052524678138,
      "band_mean_r": [
-      -0.5454532787367243,
-      0.18103451520119257
+      -0.48793753012936025,
+      0.10932602573776225
      ],
      "outside_band": false,
      "position": "inside"
@@ -6676,8 +6878,8 @@
      "real_win_rate": 0.3684210526315789,
      "real_mean_r": -0.1277428303731155,
      "band_mean_r": [
-      -0.49410378980264363,
-      0.15944933991192178
+      -0.4702048287018387,
+      0.1221681827801625
      ],
      "outside_band": false,
      "position": "inside"
@@ -6688,8 +6890,8 @@
      "real_win_rate": 0.39473684210526316,
      "real_mean_r": -0.06820454496694246,
      "band_mean_r": [
-      -0.5242773385304499,
-      0.1317250521412116
+      -0.49307637275111127,
+      0.09544283214192567
      ],
      "outside_band": false,
      "position": "inside"
@@ -6700,8 +6902,8 @@
      "real_win_rate": 0.41025641025641024,
      "real_mean_r": 0.03835085832685582,
      "band_mean_r": [
-      -0.5289011575117594,
-      0.17322495617023992
+      -0.501868665383761,
+      0.15117429911692734
      ],
      "outside_band": false,
      "position": "inside"
@@ -6712,8 +6914,8 @@
      "real_win_rate": 0.4117647058823529,
      "real_mean_r": 0.03433434291347231,
      "band_mean_r": [
-      -0.5273603681656056,
-      0.16670528682515431
+      -0.5163589784459012,
+      0.15998226369767263
      ],
      "outside_band": false,
      "position": "inside"
@@ -6724,8 +6926,8 @@
      "real_win_rate": 0.37142857142857144,
      "real_mean_r": -0.05035356591316608,
      "band_mean_r": [
-      -0.5787432102951515,
-      0.12290497540424548
+      -0.5291340183689133,
+      0.09208294227907948
      ],
      "outside_band": false,
      "position": "inside"
@@ -6736,8 +6938,8 @@
      "real_win_rate": 0.36363636363636365,
      "real_mean_r": -0.05057997481943484,
      "band_mean_r": [
-      -0.6347314292550733,
-      0.07996794824127618
+      -0.597543887893993,
+      0.04283047107581085
      ],
      "outside_band": false,
      "position": "inside"
@@ -6748,8 +6950,8 @@
      "real_win_rate": 0.3157894736842105,
      "real_mean_r": -0.1801990306752904,
      "band_mean_r": [
-      -0.6783412749663018,
-      0.050003124188362655
+      -0.6372362346114654,
+      0.005313815208386926
      ],
      "outside_band": false,
      "position": "inside"
@@ -6760,8 +6962,8 @@
      "real_win_rate": 0.34210526315789475,
      "real_mean_r": -0.15471800285315984,
      "band_mean_r": [
-      -0.6742481906443016,
-      0.04222947635042929
+      -0.6190008247712286,
+      0.018536982001512065
      ],
      "outside_band": false,
      "position": "inside"
@@ -6772,8 +6974,8 @@
      "real_win_rate": 0.37142857142857144,
      "real_mean_r": -0.08948400863385009,
      "band_mean_r": [
-      -0.6755428190002314,
-      0.02521741383449917
+      -0.6369143430642169,
+      0.01893447817111661
      ],
      "outside_band": false,
      "position": "inside"
@@ -6784,8 +6986,8 @@
      "real_win_rate": 0.3939393939393939,
      "real_mean_r": -0.04210835704979954,
      "band_mean_r": [
-      -0.6640957126905518,
-      0.02713684640965722
+      -0.6407470923627829,
+      0.03435865217179829
      ],
      "outside_band": false,
      "position": "inside"
@@ -6796,8 +6998,8 @@
      "real_win_rate": 0.4,
      "real_mean_r": 0.0236272235517631,
      "band_mean_r": [
-      -0.6539891536750981,
-      0.0351902499957347
+      -0.662812631557204,
+      0.0667219573968276
      ],
      "outside_band": false,
      "position": "inside"
@@ -6808,8 +7010,8 @@
      "real_win_rate": 0.4,
      "real_mean_r": 0.023436848683941185,
      "band_mean_r": [
-      -0.6125918265290995,
-      0.10610707776635854
+      -0.5659583804478661,
+      0.10941815922858182
      ],
      "outside_band": false,
      "position": "inside"
@@ -6820,8 +7022,8 @@
      "real_win_rate": 0.35714285714285715,
      "real_mean_r": -0.08100270813839794,
      "band_mean_r": [
-      -0.6301445870218538,
-      0.19021744471390786
+      -0.5950705265272193,
+      0.12946383041057222
      ],
      "outside_band": false,
      "position": "inside"
@@ -6832,8 +7034,8 @@
      "real_win_rate": 0.3793103448275862,
      "real_mean_r": -0.0822863125292318,
      "band_mean_r": [
-      -0.5950267479753143,
-      0.1810898487518199
+      -0.6346065946444002,
+      0.10680300502375353
      ],
      "outside_band": false,
      "position": "inside"
@@ -6844,8 +7046,8 @@
      "real_win_rate": 0.3793103448275862,
      "real_mean_r": -0.0822863125292318,
      "band_mean_r": [
-      -0.578264148693765,
-      0.14385593393197016
+      -0.6057757326572157,
+      0.14100086738323153
      ],
      "outside_band": false,
      "position": "inside"
@@ -6856,8 +7058,8 @@
      "real_win_rate": 0.37037037037037035,
      "real_mean_r": -0.07280317944223517,
      "band_mean_r": [
-      -0.5712293056768691,
-      0.18730873735316228
+      -0.6258358872868276,
+      0.1508889699647408
      ],
      "outside_band": false,
      "position": "inside"
@@ -6868,8 +7070,8 @@
      "real_win_rate": 0.3225806451612903,
      "real_mean_r": -0.10766024205059462,
      "band_mean_r": [
-      -0.5476049917656254,
-      0.24516252666882304
+      -0.6136857192209857,
+      0.15274306803893561
      ],
      "outside_band": false,
      "position": "inside"
@@ -6880,8 +7082,8 @@
      "real_win_rate": 0.27586206896551724,
      "real_mean_r": -0.2939171474814621,
      "band_mean_r": [
-      -0.5995462080090374,
-      0.18897385779997958
+      -0.6701809553845904,
+      0.10176875931044378
      ],
      "outside_band": false,
      "position": "inside"
@@ -6892,8 +7094,8 @@
      "real_win_rate": 0.25806451612903225,
      "real_mean_r": -0.2835823537348382,
      "band_mean_r": [
-      -0.6611655451293578,
-      0.1358677342873502
+      -0.7075930453617254,
+      0.03411983639439058
      ],
      "outside_band": false,
      "position": "inside"
@@ -6904,8 +7106,8 @@
      "real_win_rate": 0.24242424242424243,
      "real_mean_r": -0.2606585559530647,
      "band_mean_r": [
-      -0.66596813497603,
-      0.14386785769336286
+      -0.6860056061380747,
+      0.04151470237422459
      ],
      "outside_band": false,
      "position": "inside"
@@ -6916,8 +7118,8 @@
      "real_win_rate": 0.22857142857142856,
      "real_mean_r": -0.2917258599973994,
      "band_mean_r": [
-      -0.6711130602605068,
-      0.19802522095752342
+      -0.6783453369120143,
+      0.06574075563956114
      ],
      "outside_band": false,
      "position": "inside"
@@ -6928,8 +7130,8 @@
      "real_win_rate": 0.25,
      "real_mean_r": -0.19063314802210904,
      "band_mean_r": [
-      -0.6223088028274699,
-      0.25071193125255775
+      -0.6332275090183245,
+      0.25620260396973743
      ],
      "outside_band": false,
      "position": "inside"
@@ -6940,8 +7142,8 @@
      "real_win_rate": 0.2962962962962963,
      "real_mean_r": -0.10705825151197733,
      "band_mean_r": [
-      -0.6221797870746233,
-      0.2945051359117453
+      -0.6312410840797827,
+      0.2956214930262001
      ],
      "outside_band": false,
      "position": "inside"
@@ -6952,8 +7154,8 @@
      "real_win_rate": 0.2962962962962963,
      "real_mean_r": -0.10705825151197733,
      "band_mean_r": [
-      -0.6085696267452835,
-      0.2640083673406436
+      -0.6302577076551596,
+      0.2848196888880431
      ],
      "outside_band": false,
      "position": "inside"
@@ -6964,8 +7166,8 @@
      "real_win_rate": 0.3103448275862069,
      "real_mean_r": 0.02647835938456736,
      "band_mean_r": [
-      -0.5832516249246962,
-      0.310029898090436
+      -0.6178700639708459,
+      0.2979680554932581
      ],
      "outside_band": false,
      "position": "inside"
@@ -6976,8 +7178,8 @@
      "real_win_rate": 0.39285714285714285,
      "real_mean_r": 0.19505796362616998,
      "band_mean_r": [
-      -0.5322177665462563,
-      0.5313146775532958
+      -0.5800687726917882,
+      0.5303283055282104
      ],
      "outside_band": false,
      "position": "inside"
@@ -6988,8 +7190,44 @@
      "real_win_rate": 0.4,
      "real_mean_r": 0.27774462623037366,
      "band_mean_r": [
-      -0.5066344495274316,
-      0.651317600182651
+      -0.5095864737306961,
+      0.8640947357104797
+     ],
+     "outside_band": false,
+     "position": "inside"
+    },
+    {
+     "date": "2026-12-04",
+     "real_n": 26,
+     "real_win_rate": 0.38461538461538464,
+     "real_mean_r": 0.2657613003855918,
+     "band_mean_r": [
+      -0.5586315079698614,
+      0.7367391561863126
+     ],
+     "outside_band": false,
+     "position": "inside"
+    },
+    {
+     "date": "2026-12-09",
+     "real_n": 26,
+     "real_win_rate": 0.3076923076923077,
+     "real_mean_r": 0.16007070174909593,
+     "band_mean_r": [
+      -0.5661488103762005,
+      0.6917406031316443
+     ],
+     "outside_band": false,
+     "position": "inside"
+    },
+    {
+     "date": "2026-12-14",
+     "real_n": 29,
+     "real_win_rate": 0.27586206896551724,
+     "real_mean_r": 0.05546999041004581,
+     "band_mean_r": [
+      -0.5958057113241441,
+      0.678826263883213
      ],
      "outside_band": false,
      "position": "inside"
@@ -6997,18 +7235,18 @@
    ],
    "verdict": {
     "verdict": "no edge ever distinguishable from noise",
-    "reason": "0/53 scored windows (0%) were ABOVE the random-entry noise band (edge needs >= 15% and whole-sample p < 0.05). CUSUM change-point test p=0.5825. Whole-sample mean R vs random-entry replicates: one-sided p=0.114. Calibration: the random-entry baseline itself sat above its own band in 4% and below in 4% of its windows (expected ~5% each). Rolling windows overlap, so these fractions are descriptive, not independent tests.",
+    "reason": "0/56 scored windows (0%) were ABOVE the random-entry noise band (edge needs >= 15% and whole-sample p < 0.05). CUSUM change-point test p=0.8185. Whole-sample mean R vs random-entry replicates: one-sided p=0.144. Calibration: the random-entry baseline itself sat above its own band in 2% and below in 0% of its windows (expected ~5% each). Rolling windows overlap, so these fractions are descriptive, not independent tests.",
     "changepoint": {
-     "changepoint_index": 71,
-     "statistic": 8.456120711748033,
-     "p_value": 0.5825,
+     "changepoint_index": 31,
+     "statistic": 7.118818213648436,
+     "p_value": 0.8185,
      "significant": false,
-     "mean_before": -0.13250364673229365,
-     "mean_after": 0.13594462983113612,
-     "n": 128
+     "mean_before": 0.17867073089024268,
+     "mean_after": -0.11358467371419666,
+     "n": 134
     },
     "band_summary": {
-     "n_scored_windows": 53,
+     "n_scored_windows": 56,
      "n_outside_band": 0,
      "fraction_outside_band": 0.0,
      "n_above_band": 0,
@@ -7017,11 +7255,11 @@
      "fraction_below_band": 0.0
     },
     "edge_threshold_fraction_above": 0.15,
-    "edge_p": 0.11442786069651742,
+    "edge_p": 0.14427860696517414,
     "replicate_mean_r_p5_p50_p95": [
-     -0.3880775591725827,
-     -0.19819786726811145,
-     0.045309105558692844
+     -0.41099346104390433,
+     -0.20200756947823512,
+     0.05385027492881384
     ]
    },
    "hypotheses": []
@@ -7052,16 +7290,38 @@
   },
   "HIGH52W_MOMENTUM": {
    "archetype": "HIGH52W_MOMENTUM",
-   "n_trades": 0,
+   "n_trades": 1,
    "stats": {
-    "n": 0,
-    "mean_r": null,
-    "winrate": null
+    "n": 1,
+    "mean_r": -0.19313488493194977,
+    "winrate": 0.0,
+    "mean_r_gross": -0.10123765173037123
    },
-   "trades": [],
+   "trades": [
+    {
+     "date": "2026-12-11",
+     "symbol": "VTS.AX",
+     "r_5d": -0.19313488493194977,
+     "ret_5d": -0.0017489061725192332,
+     "r": -0.19313488493194977,
+     "ret": -0.0017489061725192332,
+     "r_gross": -0.10123765173037123,
+     "exit_reason": "stop"
+    }
+   ],
    "equity_curve": {
-    "strategy": [],
-    "benchmark": [],
+    "strategy": [
+     {
+      "date": "2026-12-11",
+      "equity": 0.9980686511506806
+     }
+    ],
+    "benchmark": [
+     {
+      "date": "2026-12-11",
+      "equity": 1.0
+     }
+    ],
     "method": "1 + 0.01 x cumulative net R"
    },
    "rolling_edge": [],
@@ -7069,7 +7329,7 @@
    "noise_band": [],
    "verdict": {
     "verdict": "insufficient data",
-    "reason": "Only 0 filled, closed trades in the entire history -- too few for a rolling-window/change-point analysis (minimum 10). 52-Week-High Momentum has essentially never had enough published, filled trades to form a testable track record.",
+    "reason": "Only 1 filled, closed trades in the entire history -- too few for a rolling-window/change-point analysis (minimum 10). 52-Week-High Momentum has essentially never had enough published, filled trades to form a testable track record.",
     "changepoint": null
    },
    "hypotheses": []
@@ -7177,7 +7437,7 @@
      "changepoint_date": null,
      "mean_r_before": null,
      "mean_r_after": null,
-     "edge_p_raw": 0.03482587064676617,
+     "edge_p_raw": 0.03980099502487562,
      "n_scored_windows": 14,
      "n_outside_band": 13,
      "fraction_outside_band": 0.9285714285714286,
@@ -7187,7 +7447,7 @@
      "fraction_below_band": 0.0,
      "changepoint_p_corrected": 1.0,
      "changepoint_significant_corrected": false,
-     "edge_p_corrected": 0.9751243781094527
+     "edge_p_corrected": 1.0
     },
     "3": {
      "horizon_days": 3,
@@ -7199,7 +7459,7 @@
      "changepoint_date": "2026-02-24",
      "mean_r_before": 0.7751878748153025,
      "mean_r_after": -0.3452348545246851,
-     "edge_p_raw": 0.11442786069651742,
+     "edge_p_raw": 0.12935323383084577,
      "n_scored_windows": 14,
      "n_outside_band": 10,
      "fraction_outside_band": 0.7142857142857143,
@@ -7221,13 +7481,13 @@
      "changepoint_date": "2026-02-24",
      "mean_r_before": 0.588111050996457,
      "mean_r_after": -0.7412530051793549,
-     "edge_p_raw": 0.3880597014925373,
+     "edge_p_raw": 0.46766169154228854,
      "n_scored_windows": 14,
-     "n_outside_band": 3,
-     "fraction_outside_band": 0.21428571428571427,
-     "n_above_band": 3,
+     "n_outside_band": 0,
+     "fraction_outside_band": 0.0,
+     "n_above_band": 0,
      "n_below_band": 0,
-     "fraction_above_band": 0.21428571428571427,
+     "fraction_above_band": 0.0,
      "fraction_below_band": 0.0,
      "changepoint_p_corrected": 0.756,
      "changepoint_significant_corrected": false,
@@ -7243,7 +7503,7 @@
      "changepoint_date": "2026-02-20",
      "mean_r_before": 0.5943705774369303,
      "mean_r_after": -1.1474347116328742,
-     "edge_p_raw": 0.7860696517412935,
+     "edge_p_raw": 0.7960199004975125,
      "n_scored_windows": 14,
      "n_outside_band": 0,
      "fraction_outside_band": 0.0,
@@ -7337,60 +7597,60 @@
    "MEAN_REVERSION": {
     "1": {
      "horizon_days": 1,
-     "n_trades": 128,
-     "mean_r": -0.007529455892147207,
+     "n_trades": 136,
+     "mean_r": -0.010423909037578697,
      "verdict": "no edge ever distinguishable from noise",
-     "changepoint_p_raw": 0.6835,
+     "changepoint_p_raw": 0.668,
      "changepoint_significant_raw": false,
-     "changepoint_date": "2026-07-02",
-     "mean_r_before": -0.07099312543149491,
-     "mean_r_after": 0.07406669065844275,
-     "edge_p_raw": 0.06467661691542288,
-     "n_scored_windows": 53,
-     "n_outside_band": 4,
-     "fraction_outside_band": 0.07547169811320754,
-     "n_above_band": 4,
+     "changepoint_date": "2026-07-31",
+     "mean_r_before": 0.047982418396044814,
+     "mean_r_after": -0.09644050034891519,
+     "edge_p_raw": 0.014925373134328358,
+     "n_scored_windows": 56,
+     "n_outside_band": 7,
+     "fraction_outside_band": 0.125,
+     "n_above_band": 7,
      "n_below_band": 0,
-     "fraction_above_band": 0.07547169811320754,
+     "fraction_above_band": 0.125,
      "fraction_below_band": 0.0,
      "changepoint_p_corrected": 1.0,
      "changepoint_significant_corrected": false,
-     "edge_p_corrected": 1.0
+     "edge_p_corrected": 0.417910447761194
     },
     "3": {
      "horizon_days": 3,
-     "n_trades": 128,
-     "mean_r": 0.04689225970293042,
+     "n_trades": 136,
+     "mean_r": 0.019888018596326665,
      "verdict": "no edge ever distinguishable from noise",
-     "changepoint_p_raw": 0.353,
+     "changepoint_p_raw": 0.5265,
      "changepoint_significant_raw": false,
-     "changepoint_date": "2026-09-14",
-     "mean_r_before": -0.04725667529815566,
-     "mean_r_after": 0.41624577393796053,
-     "edge_p_raw": 0.029850746268656716,
-     "n_scored_windows": 53,
-     "n_outside_band": 2,
-     "fraction_outside_band": 0.03773584905660377,
-     "n_above_band": 2,
+     "changepoint_date": "2026-04-30",
+     "mean_r_before": 0.2834064181414219,
+     "mean_r_after": -0.06119456587908721,
+     "edge_p_raw": 0.03482587064676617,
+     "n_scored_windows": 56,
+     "n_outside_band": 3,
+     "fraction_outside_band": 0.05357142857142857,
+     "n_above_band": 3,
      "n_below_band": 0,
-     "fraction_above_band": 0.03773584905660377,
+     "fraction_above_band": 0.05357142857142857,
      "fraction_below_band": 0.0,
      "changepoint_p_corrected": 1.0,
      "changepoint_significant_corrected": false,
-     "edge_p_corrected": 0.835820895522388
+     "edge_p_corrected": 0.9751243781094527
     },
     "5": {
      "horizon_days": 5,
-     "n_trades": 128,
-     "mean_r": -0.015057525735793142,
+     "n_trades": 134,
+     "mean_r": -0.04379233828627089,
      "verdict": "no edge ever distinguishable from noise",
-     "changepoint_p_raw": 0.5825,
+     "changepoint_p_raw": 0.8185,
      "changepoint_significant_raw": false,
-     "changepoint_date": "2026-07-02",
-     "mean_r_before": -0.13250364673229365,
-     "mean_r_after": 0.13594462983113612,
-     "edge_p_raw": 0.11442786069651742,
-     "n_scored_windows": 53,
+     "changepoint_date": "2026-04-30",
+     "mean_r_before": 0.17867073089024268,
+     "mean_r_after": -0.11358467371419666,
+     "edge_p_raw": 0.14427860696517414,
+     "n_scored_windows": 56,
      "n_outside_band": 0,
      "fraction_outside_band": 0.0,
      "n_above_band": 0,
@@ -7403,26 +7663,26 @@
     },
     "10": {
      "horizon_days": 10,
-     "n_trades": 128,
-     "mean_r": 0.0953901720276686,
+     "n_trades": 133,
+     "mean_r": 0.06238261764965274,
      "verdict": "edge persists throughout",
-     "changepoint_p_raw": 0.364,
+     "changepoint_p_raw": 0.707,
      "changepoint_significant_raw": false,
-     "changepoint_date": "2026-11-09",
-     "mean_r_before": -0.01632967694768129,
-     "mean_r_after": 1.7711879066579168,
-     "edge_p_raw": 0.024875621890547265,
-     "n_scored_windows": 53,
-     "n_outside_band": 13,
-     "fraction_outside_band": 0.24528301886792453,
-     "n_above_band": 13,
+     "changepoint_date": "2026-06-01",
+     "mean_r_before": 0.26994582553545304,
+     "mean_r_after": -0.05869592028373068,
+     "edge_p_raw": 0.01990049751243781,
+     "n_scored_windows": 56,
+     "n_outside_band": 10,
+     "fraction_outside_band": 0.17857142857142858,
+     "n_above_band": 10,
      "n_below_band": 0,
-     "fraction_above_band": 0.24528301886792453,
+     "fraction_above_band": 0.17857142857142858,
      "fraction_below_band": 0.0,
      "changepoint_p_corrected": 1.0,
      "changepoint_significant_corrected": false,
-     "edge_p_corrected": 0.6965174129353234,
-     "verdict_note": "edge verdict does NOT survive Bonferroni across 28 tests (edge p corrected=0.6965174129353234)"
+     "edge_p_corrected": 0.5572139303482587,
+     "verdict_note": "edge verdict does NOT survive Bonferroni across 28 tests (edge p corrected=0.5572139303482587)"
     }
    },
    "PEAD": {
@@ -7506,9 +7766,9 @@
    "HIGH52W_MOMENTUM": {
     "1": {
      "horizon_days": 1,
-     "n_trades": 0,
+     "n_trades": 1,
      "verdict": "insufficient data",
-     "mean_r": null,
+     "mean_r": -0.19313488493194977,
      "changepoint_p_raw": null,
      "changepoint_significant_raw": null,
      "changepoint_date": null,
@@ -7525,9 +7785,9 @@
     },
     "3": {
      "horizon_days": 3,
-     "n_trades": 0,
+     "n_trades": 1,
      "verdict": "insufficient data",
-     "mean_r": null,
+     "mean_r": -0.19313488493194977,
      "changepoint_p_raw": null,
      "changepoint_significant_raw": null,
      "changepoint_date": null,
@@ -7544,9 +7804,9 @@
     },
     "5": {
      "horizon_days": 5,
-     "n_trades": 0,
+     "n_trades": 1,
      "verdict": "insufficient data",
-     "mean_r": null,
+     "mean_r": -0.19313488493194977,
      "changepoint_p_raw": null,
      "changepoint_significant_raw": null,
      "changepoint_date": null,
@@ -7563,9 +7823,9 @@
     },
     "10": {
      "horizon_days": 10,
-     "n_trades": 0,
+     "n_trades": 1,
      "verdict": "insufficient data",
-     "mean_r": null,
+     "mean_r": -0.19313488493194977,
      "changepoint_p_raw": null,
      "changepoint_significant_raw": null,
      "changepoint_date": null,
@@ -7641,9 +7901,9 @@
     },
     "10": {
      "horizon_days": 10,
-     "n_trades": 2,
+     "n_trades": 3,
      "verdict": "insufficient data",
-     "mean_r": -0.6853200071982708,
+     "mean_r": 0.21755798852781252,
      "changepoint_p_raw": null,
      "changepoint_significant_raw": null,
      "changepoint_date": null,
@@ -7662,16 +7922,16 @@
    "BASELINE_RANDOM": {
     "1": {
      "horizon_days": 1,
-     "n_trades": 74,
-     "mean_r": -0.15830813466205002,
+     "n_trades": 78,
+     "mean_r": -0.16471247021628074,
      "verdict": "no edge ever distinguishable from noise",
-     "changepoint_p_raw": 0.552,
+     "changepoint_p_raw": 0.6165,
      "changepoint_significant_raw": false,
      "changepoint_date": "2026-03-06",
      "mean_r_before": -0.38949527749727136,
-     "mean_r_after": -0.06670568184054713,
-     "edge_p_raw": 0.835820895522388,
-     "n_scored_windows": 47,
+     "mean_r_after": -0.08189775174433678,
+     "edge_p_raw": 0.8009950248756219,
+     "n_scored_windows": 48,
      "n_outside_band": 0,
      "fraction_outside_band": 0.0,
      "n_above_band": 0,
@@ -7684,66 +7944,66 @@
     },
     "3": {
      "horizon_days": 3,
-     "n_trades": 73,
-     "mean_r": -0.1905743136518774,
+     "n_trades": 77,
+     "mean_r": -0.2034570023526493,
      "verdict": "no edge ever distinguishable from noise",
-     "changepoint_p_raw": 0.7975,
+     "changepoint_p_raw": 0.891,
      "changepoint_significant_raw": false,
      "changepoint_date": "2026-04-22",
      "mean_r_before": -0.3326650711214198,
-     "mean_r_after": -0.07967421026101516,
-     "edge_p_raw": 0.7810945273631841,
-     "n_scored_windows": 47,
+     "mean_r_after": -0.1115757090059682,
+     "edge_p_raw": 0.8905472636815921,
+     "n_scored_windows": 48,
      "n_outside_band": 1,
-     "fraction_outside_band": 0.02127659574468085,
+     "fraction_outside_band": 0.020833333333333332,
      "n_above_band": 0,
      "n_below_band": 1,
      "fraction_above_band": 0.0,
-     "fraction_below_band": 0.02127659574468085,
+     "fraction_below_band": 0.020833333333333332,
      "changepoint_p_corrected": 1.0,
      "changepoint_significant_corrected": false,
      "edge_p_corrected": 1.0
     },
     "5": {
      "horizon_days": 5,
-     "n_trades": 71,
-     "mean_r": -0.24029431276652158,
+     "n_trades": 75,
+     "mean_r": -0.2518614917333849,
      "verdict": "no edge ever distinguishable from noise",
-     "changepoint_p_raw": 0.1805,
+     "changepoint_p_raw": 0.1605,
      "changepoint_significant_raw": false,
      "changepoint_date": "2026-02-25",
      "mean_r_before": 0.3321634228421962,
-     "mean_r_after": -0.38089796712655766,
-     "edge_p_raw": 0.8955223880597015,
-     "n_scored_windows": 46,
-     "n_outside_band": 4,
-     "fraction_outside_band": 0.08695652173913043,
-     "n_above_band": 2,
-     "n_below_band": 2,
-     "fraction_above_band": 0.043478260869565216,
-     "fraction_below_band": 0.043478260869565216,
+     "mean_r_after": -0.38589999671794467,
+     "edge_p_raw": 0.9054726368159204,
+     "n_scored_windows": 47,
+     "n_outside_band": 1,
+     "fraction_outside_band": 0.02127659574468085,
+     "n_above_band": 1,
+     "n_below_band": 0,
+     "fraction_above_band": 0.02127659574468085,
+     "fraction_below_band": 0.0,
      "changepoint_p_corrected": 1.0,
      "changepoint_significant_corrected": false,
      "edge_p_corrected": 1.0
     },
     "10": {
      "horizon_days": 10,
-     "n_trades": 70,
-     "mean_r": -0.36596307813767925,
+     "n_trades": 72,
+     "mean_r": -0.3514665471712989,
      "verdict": "no edge ever distinguishable from noise",
-     "changepoint_p_raw": 0.1615,
+     "changepoint_p_raw": 0.14,
      "changepoint_significant_raw": false,
      "changepoint_date": "2026-04-22",
      "mean_r_before": -0.714405112730438,
-     "mean_r_after": -0.07253820690167183,
-     "edge_p_raw": 0.9950248756218906,
-     "n_scored_windows": 46,
-     "n_outside_band": 20,
-     "fraction_outside_band": 0.43478260869565216,
-     "n_above_band": 1,
-     "n_below_band": 19,
-     "fraction_above_band": 0.021739130434782608,
-     "fraction_below_band": 0.41304347826086957,
+     "mean_r_after": -0.06111569472398741,
+     "edge_p_raw": 0.9850746268656716,
+     "n_scored_windows": 47,
+     "n_outside_band": 15,
+     "fraction_outside_band": 0.3191489361702128,
+     "n_above_band": 0,
+     "n_below_band": 15,
+     "fraction_above_band": 0.0,
+     "fraction_below_band": 0.3191489361702128,
      "changepoint_p_corrected": 1.0,
      "changepoint_significant_corrected": false,
      "edge_p_corrected": 1.0
@@ -7755,8 +8015,8 @@
    "MOMENTUM": "Insufficient data at every tested horizon (1d=0, 3d=0, 5d=0, 10d=0 trades). Trade count doesn't change with holding-period horizon -- the same signals are just evaluated over a different forward window -- so Momentum Breakout's already-thin sample was expected to stay insufficient at every horizon, and it does.",
    "MEAN_REVERSION": "No edge distinguishable from noise at any tested horizon (1d/3d/5d/10d), before or after multiple-comparisons correction -- robust to the time-stop choice, not an artifact of one holding period.",
    "PEAD": "Insufficient data at every tested horizon (1d=0, 3d=0, 5d=0, 10d=0 trades). Trade count doesn't change with holding-period horizon -- the same signals are just evaluated over a different forward window -- so Post-Earnings Drift's already-thin sample was expected to stay insufficient at every horizon, and it does.",
-   "HIGH52W_MOMENTUM": "Insufficient data at every tested horizon (1d=0, 3d=0, 5d=0, 10d=0 trades). Trade count doesn't change with holding-period horizon -- the same signals are just evaluated over a different forward window -- so 52-Week-High Momentum's already-thin sample was expected to stay insufficient at every horizon, and it does.",
-   "GAP_FADE_CONTINUATION": "Insufficient data at every tested horizon (1d=3, 3d=3, 5d=3, 10d=2 trades). Trade count doesn't change with holding-period horizon -- the same signals are just evaluated over a different forward window -- so Gap Fade/Continuation's already-thin sample was expected to stay insufficient at every horizon, and it does.",
+   "HIGH52W_MOMENTUM": "Insufficient data at every tested horizon (1d=1, 3d=1, 5d=1, 10d=1 trades). Trade count doesn't change with holding-period horizon -- the same signals are just evaluated over a different forward window -- so 52-Week-High Momentum's already-thin sample was expected to stay insufficient at every horizon, and it does.",
+   "GAP_FADE_CONTINUATION": "Insufficient data at every tested horizon (1d=3, 3d=3, 5d=3, 10d=3 trades). Trade count doesn't change with holding-period horizon -- the same signals are just evaluated over a different forward window -- so Gap Fade/Continuation's already-thin sample was expected to stay insufficient at every horizon, and it does.",
    "BASELINE_RANDOM": "No edge distinguishable from noise at any tested horizon (1d/3d/5d/10d), before or after multiple-comparisons correction -- robust to the time-stop choice, not an artifact of one holding period."
   }
  }
