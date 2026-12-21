@@ -1,23 +1,23 @@
 {
   "schema": "itl.live.v2",
   "job": "live_check",
-  "generated_at_utc": "2026-12-20T23:21:14+00:00",
-  "generated_at_bne": "2026-12-21T09:21:14+10:00",
+  "generated_at_utc": "2026-12-21T01:31:17+00:00",
+  "generated_at_bne": "2026-12-21T11:31:17+10:00",
   "market_state": {
-    "now_syd": "2026-12-21T10:21:14.387455+11:00",
-    "now_bne": "2026-12-21T09:21:14.387455+10:00",
+    "now_syd": "2026-12-21T12:31:17.299227+11:00",
+    "now_bne": "2026-12-21T11:31:17.299227+10:00",
     "trading_day": true,
     "phase": "open",
     "session_date": "2026-12-21",
     "open_syd": "2026-12-21T10:00:00+11:00",
     "close_syd": "2026-12-21T16:00:00+11:00",
-    "minutes_to_close": 338.76020908333334,
-    "minutes_since_open": 21.239790916666667,
+    "minutes_to_close": 208.71167955,
+    "minutes_since_open": 151.28832045,
     "last_completed_session": "2026-12-18",
     "next_session": "2026-12-22"
   },
-  "stale_after_utc": "2026-12-21T02:21:14+00:00",
-  "run_id": "50694033179.1",
+  "stale_after_utc": "2026-12-21T04:31:17+00:00",
+  "run_id": "50707966989.1",
   "target_session": "2026-12-21",
   "phase": "open",
   "session_closed": false,
@@ -49,54 +49,55 @@
       "stop": 16.89,
       "original_score": 90.0,
       "price_decimals": 2,
-      "live_price": 17.67,
-      "live_time_utc": "2026-12-20T23:15:00+00:00",
+      "live_price": 17.31,
+      "live_time_utc": "2026-12-21T01:15:00+00:00",
       "live_bar_is_complete": true,
       "day_open": 17.51,
-      "day_high": 17.7,
-      "day_low": 17.505,
+      "day_high": 17.745,
+      "day_low": 17.26,
       "gap_pct_open": 0.06,
-      "fill_status": "not_triggered",
-      "fill_price_est": null,
-      "fill_time_utc": null,
-      "signal_still_valid": false,
-      "revalidated_score": 25.0,
-      "peak_since_fill": null,
+      "fill_status": "filled",
+      "fill_price_est": 17.5,
+      "fill_time_utc": "2026-12-20T23:15:00+00:00",
+      "signal_still_valid": true,
+      "revalidated_score": 91.0,
+      "peak_since_fill": 17.52,
       "trail_level": null,
       "effective_stop": 16.89,
       "trails": {
         "fixed_5d": {
           "policy_id": "fixed_5d",
-          "peak_since_fill": null,
+          "peak_since_fill": 17.52,
           "trail_level": null,
-          "effective_stop": null,
-          "exit_by_date": null,
+          "effective_stop": 16.89,
+          "exit_by_date": "2026-12-30",
           "exit_reason": null,
-          "status": "n/a"
+          "status": "HOLD"
         },
         "trail_2atr": {
           "policy_id": "trail_2atr",
-          "peak_since_fill": null,
-          "trail_level": null,
-          "effective_stop": null,
-          "exit_by_date": null,
+          "peak_since_fill": 17.52,
+          "trail_level": 16.5122,
+          "effective_stop": 16.89,
+          "exit_by_date": "2027-01-21",
           "exit_reason": null,
-          "status": "n/a"
+          "status": "HOLD"
         },
         "trail_1pct": {
           "policy_id": "trail_1pct",
-          "peak_since_fill": null,
-          "trail_level": null,
-          "effective_stop": null,
-          "exit_by_date": null,
-          "exit_reason": null,
-          "status": "n/a"
+          "peak_since_fill": 17.5,
+          "trail_level": 17.325,
+          "effective_stop": 17.325,
+          "exit_by_date": "2027-01-21",
+          "exit_reason": "trail",
+          "status": "EXIT"
         }
       },
-      "verdict": "ENTER",
+      "verdict": "HOLD",
       "reasons": [
-        "Not filled yet: order (limit 17.50) is still live; last 17.67.",
-        "Re-validation says the setup weakened (failed gates: rsi_ok, bb_ok) but it is the first 30 min of the session; informational only."
+        "Order (limit 17.50) filled at ~17.50 (simulator rule).",
+        "Peak since fill 17.52; trail not active yet; hard stop 16.89. Live 17.31.",
+        "Other tracked exit policies: trail_2atr HOLD (trail 16.51), exit by 2027-01-21; trail_1pct EXIT (trail 17.32), exit by 2027-01-21."
       ]
     },
     {
@@ -109,18 +110,18 @@
       "stop": 61.47,
       "original_score": 88.0,
       "price_decimals": 2,
-      "live_price": 62.92,
-      "live_time_utc": "2026-12-20T23:15:00+00:00",
+      "live_price": 62.945,
+      "live_time_utc": "2026-12-21T01:15:00+00:00",
       "live_bar_is_complete": true,
       "day_open": 62.9,
-      "day_high": 62.94,
-      "day_low": 62.88,
+      "day_high": 63.18,
+      "day_low": 62.82,
       "gap_pct_open": 0.24,
       "fill_status": "not_triggered",
       "fill_price_est": null,
       "fill_time_utc": null,
       "signal_still_valid": false,
-      "revalidated_score": 44.0,
+      "revalidated_score": 43.0,
       "peak_since_fill": null,
       "trail_level": null,
       "effective_stop": 61.47,
@@ -153,10 +154,9 @@
           "status": "n/a"
         }
       },
-      "verdict": "ENTER",
+      "verdict": "SKIP",
       "reasons": [
-        "Not filled yet: order (limit 62.75) is still live; last 62.92.",
-        "Re-validation says the setup weakened (failed gates: rsi_ok, bb_ok) but it is the first 30 min of the session; informational only."
+        "Not filled yet and the setup no longer qualifies on live data (failed gates: rsi_ok, bb_ok). Cancel / do not place the order."
       ]
     }
   ],
