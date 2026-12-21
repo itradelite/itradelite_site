@@ -1,24 +1,24 @@
 {
   "schema": "itl.status.v2",
   "job": "status",
-  "generated_at_utc": "2026-12-21T22:21:02+00:00",
-  "generated_at_bne": "2026-12-22T08:21:02+10:00",
+  "generated_at_utc": "2026-12-21T23:21:27+00:00",
+  "generated_at_bne": "2026-12-22T09:21:27+10:00",
   "market_state": {
-    "now_syd": "2026-12-22T09:21:02.207095+11:00",
-    "now_bne": "2026-12-22T08:21:02.207095+10:00",
+    "now_syd": "2026-12-22T10:21:27.844725+11:00",
+    "now_bne": "2026-12-22T09:21:27.844725+10:00",
     "trading_day": true,
-    "phase": "pre_open",
+    "phase": "open",
     "session_date": "2026-12-22",
     "open_syd": "2026-12-22T10:00:00+11:00",
     "close_syd": "2026-12-22T16:00:00+11:00",
-    "minutes_to_close": null,
-    "minutes_since_open": null,
+    "minutes_to_close": 338.53592125,
+    "minutes_since_open": 21.46407875,
     "last_completed_session": "2026-12-21",
-    "next_session": "2026-12-22"
+    "next_session": "2026-12-23"
   },
-  "stale_after_utc": "2026-12-22T22:21:02+00:00",
-  "run_id": "50913191925.1",
-  "updated_by": "watchdog",
+  "stale_after_utc": "2026-12-22T23:21:27+00:00",
+  "run_id": "50924009142.1",
+  "updated_by": "live_check",
   "any_stale": false,
   "jobs": {
     "intraday_scan": {
@@ -34,16 +34,16 @@
       "health": "ok"
     },
     "live_check": {
-      "last_attempt_utc": "2026-12-21T04:01:36+00:00",
+      "last_attempt_utc": "2026-12-21T23:21:27+00:00",
       "last_status": "success",
-      "last_run_id": "50725018881.1",
-      "last_success_utc": "2026-12-21T04:01:36+00:00",
+      "last_run_id": "50924009142.1",
+      "last_success_utc": "2026-12-21T23:21:27+00:00",
       "detail": null,
       "expected_every": "trading_day@10:20,12:30,15:00 Sydney",
       "stale": false,
-      "stale_after_utc": "2026-12-22T11:15:00+11:00",
+      "stale_after_utc": "2026-12-23T11:15:00+11:00",
       "health": "ok",
-      "last_session": "2026-12-21"
+      "last_session": "2026-12-22"
     },
     "metrics": {
       "last_attempt_utc": "2026-12-21T06:23:15+00:00",
