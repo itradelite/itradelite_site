@@ -1,29 +1,29 @@
 {
   "schema": "itl.live.v2",
   "job": "live_check",
-  "generated_at_utc": "2026-12-23T04:01:18+00:00",
-  "generated_at_bne": "2026-12-23T14:01:18+10:00",
+  "generated_at_utc": "2026-12-23T23:21:09+00:00",
+  "generated_at_bne": "2026-12-24T09:21:09+10:00",
   "market_state": {
-    "now_syd": "2026-12-23T15:01:18.028684+11:00",
-    "now_bne": "2026-12-23T14:01:18.028684+10:00",
+    "now_syd": "2026-12-24T10:21:09.260086+11:00",
+    "now_bne": "2026-12-24T09:21:09.260086+10:00",
     "trading_day": true,
     "phase": "open",
-    "session_date": "2026-12-23",
-    "open_syd": "2026-12-23T10:00:00+11:00",
-    "close_syd": "2026-12-23T16:00:00+11:00",
-    "minutes_to_close": 58.69952193333334,
-    "minutes_since_open": 301.3004780666667,
-    "last_completed_session": "2026-12-22",
-    "next_session": "2026-12-24"
+    "session_date": "2026-12-24",
+    "open_syd": "2026-12-24T10:00:00+11:00",
+    "close_syd": "2026-12-24T14:10:00+11:00",
+    "minutes_to_close": 228.84566523333334,
+    "minutes_since_open": 21.15433476666667,
+    "last_completed_session": "2026-12-23",
+    "next_session": "2026-12-29"
   },
-  "stale_after_utc": "2026-12-24T00:15:00+00:00",
-  "run_id": "51242896534.1",
-  "target_session": "2026-12-23",
+  "stale_after_utc": "2026-12-24T02:21:09+00:00",
+  "run_id": "51462392940.1",
+  "target_session": "2026-12-24",
   "phase": "open",
   "session_closed": false,
   "live_data": true,
-  "picks_signal_session": "2026-12-22",
-  "picks_valid_for": "2026-12-23",
+  "picks_signal_session": "2026-12-23",
+  "picks_valid_for": "2026-12-24",
   "picks_source": "site/public/today.json",
   "exit_policy": {
     "id": "fixed_5d",
@@ -37,69 +37,7 @@
     "trail_2atr",
     "trail_1pct"
   ],
-  "reason": null,
-  "items": [
-    {
-      "symbol": "REH.AX",
-      "strategy": "MEAN_REVERSION",
-      "order_type": "LIMIT",
-      "trigger": null,
-      "limit": 17.13,
-      "entry_ref": 17.13,
-      "stop": 16.5,
-      "original_score": 87.0,
-      "price_decimals": 2,
-      "live_price": 17.385,
-      "live_time_utc": "2026-12-23T03:45:00+00:00",
-      "live_bar_is_complete": true,
-      "day_open": 17.07,
-      "day_high": 17.41,
-      "day_low": 17.07,
-      "gap_pct_open": -0.41,
-      "fill_status": "filled",
-      "fill_price_est": 17.07,
-      "fill_time_utc": "2026-12-22T23:00:00+00:00",
-      "signal_still_valid": false,
-      "revalidated_score": 25.0,
-      "peak_since_fill": 17.41,
-      "trail_level": null,
-      "effective_stop": 16.5,
-      "trails": {
-        "fixed_5d": {
-          "policy_id": "fixed_5d",
-          "peak_since_fill": 17.41,
-          "trail_level": null,
-          "effective_stop": 16.5,
-          "exit_by_date": "2027-01-04",
-          "exit_reason": null,
-          "status": "HOLD"
-        },
-        "trail_2atr": {
-          "policy_id": "trail_2atr",
-          "peak_since_fill": 17.41,
-          "trail_level": 16.3672,
-          "effective_stop": 16.5,
-          "exit_by_date": "2027-01-25",
-          "exit_reason": null,
-          "status": "HOLD"
-        },
-        "trail_1pct": {
-          "policy_id": "trail_1pct",
-          "peak_since_fill": 17.41,
-          "trail_level": 17.2359,
-          "effective_stop": 17.2359,
-          "exit_by_date": "2027-01-25",
-          "exit_reason": "trail",
-          "status": "EXIT"
-        }
-      },
-      "verdict": "HOLD",
-      "reasons": [
-        "Order (limit 17.13) filled at ~17.07 (simulator rule).",
-        "Peak since fill 17.41; trail not active yet; hard stop 16.50. Live 17.39.",
-        "Other tracked exit policies: trail_2atr HOLD (trail 16.37), exit by 2027-01-25; trail_1pct EXIT (trail 17.24), exit by 2027-01-25."
-      ]
-    }
-  ],
+  "reason": "No recommended orders for 2026-12-24 (signal session 2026-12-23).",
+  "items": [],
   "fetch_failures": 0
 }
