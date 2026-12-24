@@ -1,24 +1,24 @@
 {
   "schema": "itl.status.v2",
   "job": "status",
-  "generated_at_utc": "2026-12-24T02:02:23+00:00",
-  "generated_at_bne": "2026-12-24T12:02:23+10:00",
+  "generated_at_utc": "2026-12-24T02:11:36+00:00",
+  "generated_at_bne": "2026-12-24T12:11:36+10:00",
   "market_state": {
-    "now_syd": "2026-12-24T13:02:23.166125+11:00",
-    "now_bne": "2026-12-24T12:02:23.166125+10:00",
+    "now_syd": "2026-12-24T13:11:36.006347+11:00",
+    "now_bne": "2026-12-24T12:11:36.006347+10:00",
     "trading_day": true,
     "phase": "open",
     "session_date": "2026-12-24",
     "open_syd": "2026-12-24T10:00:00+11:00",
     "close_syd": "2026-12-24T14:10:00+11:00",
-    "minutes_to_close": 67.61389791666666,
-    "minutes_since_open": 182.38610208333333,
+    "minutes_to_close": 58.39989421666667,
+    "minutes_since_open": 191.60010578333333,
     "last_completed_session": "2026-12-23",
     "next_session": "2026-12-29"
   },
-  "stale_after_utc": "2026-12-25T02:02:23+00:00",
-  "run_id": "51487532790.1",
-  "updated_by": "intraday_scan",
+  "stale_after_utc": "2026-12-25T02:11:36+00:00",
+  "run_id": "51489053587.1",
+  "updated_by": "live_check",
   "any_stale": false,
   "jobs": {
     "intraday_scan": {
@@ -34,10 +34,10 @@
       "health": "ok"
     },
     "live_check": {
-      "last_attempt_utc": "2026-12-24T01:31:43+00:00",
+      "last_attempt_utc": "2026-12-24T02:11:36+00:00",
       "last_status": "success",
-      "last_run_id": "51483039804.1",
-      "last_success_utc": "2026-12-24T01:31:43+00:00",
+      "last_run_id": "51489053587.1",
+      "last_success_utc": "2026-12-24T02:11:36+00:00",
       "detail": null,
       "expected_every": "trading_day@10:20,12:30,15:00 Sydney",
       "stale": false,
