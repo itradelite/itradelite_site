@@ -1,11 +1,11 @@
 {
   "schema": "itl.status.v2",
   "job": "status",
-  "generated_at_utc": "2026-12-24T04:30:58+00:00",
-  "generated_at_bne": "2026-12-24T14:30:58+10:00",
+  "generated_at_utc": "2026-12-24T04:33:22+00:00",
+  "generated_at_bne": "2026-12-24T14:33:22+10:00",
   "market_state": {
-    "now_syd": "2026-12-24T15:30:58.461673+11:00",
-    "now_bne": "2026-12-24T14:30:58.461673+10:00",
+    "now_syd": "2026-12-24T15:33:22.459631+11:00",
+    "now_bne": "2026-12-24T14:33:22.459631+10:00",
     "trading_day": true,
     "phase": "post_close",
     "session_date": "2026-12-24",
@@ -16,9 +16,9 @@
     "last_completed_session": "2026-12-24",
     "next_session": "2026-12-29"
   },
-  "stale_after_utc": "2026-12-25T04:30:58+00:00",
-  "run_id": "51508945638.1",
-  "updated_by": "night_scan",
+  "stale_after_utc": "2026-12-25T04:33:22+00:00",
+  "run_id": "51509713823.1",
+  "updated_by": "metrics",
   "any_stale": false,
   "jobs": {
     "intraday_scan": {
@@ -46,15 +46,15 @@
       "last_session": "2026-12-24"
     },
     "metrics": {
-      "last_attempt_utc": "2026-12-23T06:23:14+00:00",
+      "last_attempt_utc": "2026-12-24T04:33:22+00:00",
       "last_status": "success",
-      "last_run_id": "51264858330.1",
-      "last_success_utc": "2026-12-23T06:23:14+00:00",
-      "last_session": "2026-12-23",
+      "last_run_id": "51509713823.1",
+      "last_success_utc": "2026-12-24T04:33:22+00:00",
+      "last_session": "2026-12-24",
       "detail": "/home/runner/work/itradelite/itradelite/payload/public/r_results_5d.json missing; /home/runner/work/itradelite/itradelite/payload/public/r_summary_5d.json missing",
       "expected_every": "after each night scan; stale if >3 trading days old",
       "stale": false,
-      "stale_after_utc": "2026-12-31T17:40:00+11:00",
+      "stale_after_utc": "2027-01-04T19:30:00+11:00",
       "health": "ok"
     },
     "night_scan": {
